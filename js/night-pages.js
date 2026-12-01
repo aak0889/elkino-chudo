@@ -95,7 +95,12 @@
     '<h2>Отсчитывать дни вместе</h2>' +
     '<p class="pn-band-s">Каждый день новый пост: сказка, игра или вопрос.</p>' +
     '<nav><a href="https://t.me/elkinochudo" target="_blank" rel="noopener">Telegram</a>' +
+    '<a href="https://t.me/elkinokids" target="_blank" rel="noopener">Детям</a>' +
+    '<a href="https://www.instagram.com/elkino_chudo/" target="_blank" rel="noopener">Instagram</a>' +
     '<a href="https://max.ru/id772156961529_biz2" target="_blank" rel="noopener">MAX</a>' +
-    '<a href="https://vk.ru/club242860616" target="_blank" rel="noopener">ВКонтакте</a></nav>';
+    '<a href="https://max.ru/id772156961529_biz3" target="_blank" rel="noopener">MAX · детям</a>' +
+    '<a href="https://vk.com/club242860616" target="_blank" rel="noopener">ВКонтакте</a>' +
+    '<a href="https://vk.ru/club243013258" target="_blank" rel="noopener">ВК · детям</a>' +
+    '<a href="https://www.youtube.com/@elkinokids" target="_blank" rel="noopener">YouTube · детям</a></nav>';
   foot.parentNode.insertBefore(s, foot);
 })();

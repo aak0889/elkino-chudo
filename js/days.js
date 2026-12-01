@@ -2,7 +2,23 @@
 (function () {
   var D = window.ELK_DAYS || {}, strip = document.getElementById('strip');
   if (!strip) return;
-  var t = new Date(), today = t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2);
+  // Тот же московский календарный день, что и в отсчёте: лист «сегодня» не зависит от пояса гостя.
+  function moscowKey(now) {
+    try {
+      var fmt = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Europe/Moscow',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      });
+      var s = fmt.format(now);
+      if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+    } catch (e) {}
+    var shifted = new Date(now.getTime() + 3 * 3600000);
+    var m = shifted.getUTCMonth() + 1, d = shifted.getUTCDate();
+    return shifted.getUTCFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (d < 10 ? '0' : '') + d;
+  }
+  var today = moscowKey(new Date());
   var leaves = strip.querySelectorAll('.leaf[data-date]');
   for (var i = 0; i < leaves.length; i++) {
     var lf = leaves[i], k = lf.getAttribute('data-date');

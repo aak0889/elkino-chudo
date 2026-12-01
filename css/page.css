@@ -38,7 +38,7 @@ p{margin:0}
 .ct b{display:block;font-weight:600}
 .ct small{display:block;font-size:13.5px;color:var(--ink-2)}
 .ct:hover{border-color:var(--berry)}
-.ct-tg svg{fill:#2a8bd0}.ct-max svg{fill:#6b4fe0}.ct-vk svg{fill:#2f6fd6}.ct-mail svg{fill:var(--berry)}
+.ct-tg svg{fill:#2a8bd0}.ct-max svg{fill:#6b4fe0}.ct-vk svg{fill:#2f6fd6}.ct-ig svg{fill:#a85b78}.ct-yt svg{fill:#9a2f39}.ct-mail svg{fill:var(--berry)}
 .todo{display:inline-block;padding:2px 9px;border-radius:999px;background:#fbe3c6;color:#8a4a12;font-size:13px;font-weight:500}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 28px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;font:600 16.5px/1.2 var(--sans)}
 .btn-red{color:#fff;background:linear-gradient(180deg,#d0545c,#9a2f39);box-shadow:0 10px 26px -10px rgba(179,58,68,.8)}

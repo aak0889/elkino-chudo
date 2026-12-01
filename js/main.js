@@ -13,35 +13,89 @@
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
   window.ElkStore = store;
 
-  /* ---------- отсчёт ---------- */
+  /* ---------- отсчёт ----------
+     Дни считаем по календарю Европы/Москвы, а не как floor(разница / сутки):
+     после полуночи такой пол срезал текущий день, и 1 декабря показывало 30.
+     1 декабря — 31, 2 декабря — 30, 31 декабря — 1, 1 января — праздник.
+     Часы, минуты и секунды — остаток до ближайшей московской полуночи,
+     когда число дней уменьшится на один. Пояс гостя на это не влияет. */
   var elD = document.getElementById('c-days'), elU = document.getElementById('c-days-unit');
   var elH = document.getElementById('c-h'), elM = document.getElementById('c-m'), elS = document.getElementById('c-s');
   var elL = document.getElementById('count-label');
+  function moscowParts(now) {
+    try {
+      var fmt = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Europe/Moscow',
+        hourCycle: 'h23',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+      });
+      var map = {};
+      fmt.formatToParts(now).forEach(function (part) {
+        if (part.type !== 'literal') map[part.type] = part.value;
+      });
+      var hour = parseInt(map.hour, 10);
+      if (hour === 24) hour = 0;
+      if (map.year && map.month && map.day && map.hour != null && map.minute != null && map.second != null) {
+        return {
+          y: parseInt(map.year, 10),
+          m: parseInt(map.month, 10),
+          d: parseInt(map.day, 10),
+          h: hour,
+          mi: parseInt(map.minute, 10),
+          s: parseInt(map.second, 10)
+        };
+      }
+    } catch (e) {}
+    // Москва без перехода на летнее время: постоянный UTC+3.
+    var shifted = new Date(now.getTime() + 3 * 3600000);
+    return {
+      y: shifted.getUTCFullYear(),
+      m: shifted.getUTCMonth() + 1,
+      d: shifted.getUTCDate(),
+      h: shifted.getUTCHours(),
+      mi: shifted.getUTCMinutes(),
+      s: shifted.getUTCSeconds()
+    };
+  }
+  function moscowKey(now) {
+    var part = moscowParts(now);
+    return part.y + '-' + (part.m < 10 ? '0' : '') + part.m + '-' + (part.d < 10 ? '0' : '') + part.d;
+  }
+  function celebrate() {
+    elL.textContent = 'Новый год наступил';
+    elD.textContent = '1';
+    elU.textContent = 'января';
+    elH.textContent = elM.textContent = elS.textContent = '00';
+  }
   function tick() {
-    var now = new Date();
-    if (now.getMonth() === 0 && now.getDate() === 1) {
-      elL.textContent = 'Новый год наступил';
-      elD.textContent = '1'; elU.textContent = 'января';
-      elH.textContent = elM.textContent = elS.textContent = '00';
-      return;
-    }
-    var target = new Date(now.getFullYear() + 1, 0, 1, 0, 0, 0);
-    var diff = Math.max(0, Math.floor((target - now) / 1000));
-    var d = Math.floor(diff / 86400), h = Math.floor((diff % 86400) / 3600), m = Math.floor((diff % 3600) / 60), s = diff % 60;
-    elL.textContent = plural(d, 'до Нового года остался', 'до Нового года осталось', 'до Нового года осталось');
-    elD.textContent = d; elU.textContent = plural(d, 'день', 'дня', 'дней');
-    elH.textContent = pad(h); elM.textContent = pad(m); elS.textContent = pad(s);
+    var part = moscowParts(new Date());
+    if (part.m === 1 && part.d === 1) { celebrate(); return; }
+    var days = Math.round((Date.UTC(part.y + 1, 0, 1) - Date.UTC(part.y, part.m - 1, part.d)) / 86400000);
+    if (days <= 0) { celebrate(); return; }
+    var left = 86400 - (part.h * 3600 + part.mi * 60 + part.s);
+    if (left === 86400) left = 0;
+    var h = Math.floor(left / 3600), m = Math.floor((left % 3600) / 60), s = left % 60;
+    elL.textContent = plural(days, 'до Нового года остался', 'до Нового года осталось', 'до Нового года осталось');
+    elD.textContent = String(days);
+    elU.textContent = plural(days, 'день', 'дня', 'дней');
+    elH.textContent = pad(h);
+    elM.textContent = pad(m);
+    elS.textContent = pad(s);
   }
   if (elD) { tick(); setInterval(tick, 1000); }
 
   /* ---------- ближайший пост ---------- */
-  var today = new Date(); today.setHours(0, 0, 0, 0);
+  var todayKey = moscowKey(new Date());
   var leaves = document.querySelectorAll('.leaf[data-date]'), next = null;
   for (var i = 0; i < leaves.length; i++) {
-    var p = leaves[i].getAttribute('data-date').split('-');
-    var dt = new Date(+p[0], +p[1] - 1, +p[2]);
-    if (dt < today) leaves[i].classList.add('is-past');
-    else if (+dt === +today) { leaves[i].classList.add('is-today'); if (!next) next = leaves[i]; }
+    var key = leaves[i].getAttribute('data-date');
+    if (key < todayKey) leaves[i].classList.add('is-past');
+    else if (key === todayKey) { leaves[i].classList.add('is-today'); if (!next) next = leaves[i]; }
     else { if (!leaves[i].parentNode.querySelector('.is-next')) leaves[i].classList.add('is-next'); if (!next) next = leaves[i]; }
   }
   if (next) {
