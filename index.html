@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&text=0123456789&display=swap">
 <link rel="preload" as="image" href="img/night/sky-m.webp" media="(max-width: 899px)">
 <link rel="preload" as="image" href="img/night/sky-d.webp" media="(min-width: 900px)">
-<link rel="stylesheet" href="css/style.css?v=20261110">
+<link rel="stylesheet" href="css/style.css?v=20261201">
 <link rel="stylesheet" href="css/night.css?v=20261110">
 <link rel="stylesheet" href="css/light.css?v=20261113">
 <link rel="stylesheet" href="css/depth.css?v=20261111">
@@ -182,11 +182,12 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
     <div class="count hn-count" id="count">
       <p class="count-label" id="count-label">до Нового года осталось</p>
       <div class="count-row">
-        <span class="cell cell-days"><b class="num" id="c-days">52</b><small id="c-days-unit">дня</small></span>
-        <span class="cell"><b id="c-h">00</b><small>час</small></span>
-        <span class="cell"><b id="c-m">00</b><small>мин</small></span>
-        <span class="cell"><b id="c-s">00</b><small>сек</small></span>
+        <span class="cell cell-days"><b class="num" id="c-days">—</b><small id="c-days-unit"></small></span>
+        <span class="cell"><b id="c-h">—</b><small>час</small></span>
+        <span class="cell"><b id="c-m">—</b><small>мин</small></span>
+        <span class="cell"><b id="c-s">—</b><small>сек</small></span>
       </div>
+      <noscript><p class="count-fallback">Точное число дней страница считает сама, по московскому календарю. Новый год — 1 января.</p></noscript>
     </div>
 
     <!-- подписка на «окошко дня»: только ссылки на каналы, данные на сайте не собираем -->
@@ -196,7 +197,10 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
         <p>Каждое утро новое окошко календаря и пост отсчёта. Выберите, где удобнее читать:</p>
         <div class="daily-links">
           <a class="daily-a daily-tg" href="https://t.me/elkinochudo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.2 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.9-1.4-1.6ZM9 14.6l9-5.7c.4-.3.8-.1.5.2l-7.4 6.7-.3 3.2L9 14.6Z"/></svg>Telegram</a>
+          <a class="daily-a daily-tg" href="https://t.me/elkinokids" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.2 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.9-1.4-1.6ZM9 14.6l9-5.7c.4-.3.8-.1.5.2l-7.4 6.7-.3 3.2L9 14.6Z"/></svg>Детям</a>
+          <a class="daily-a daily-ig" href="https://www.instagram.com/elkino_chudo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3ZM12 8a4 4 0 1 0 .01 0Zm0 1.7a2.3 2.3 0 1 1-.01 0ZM16.9 6.4a1 1 0 1 0 .01 0Z"/></svg>Instagram</a>
           <a class="daily-a daily-max" href="https://max.ru/id772156961529_biz2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.3 14.1L2.5 21.5l5-1.2A9.5 9.5 0 1 0 12 2.5Zm0 4.2a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6Z"/></svg>MAX</a>
+          <a class="daily-a daily-vk" href="https://vk.com/club242860616" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 18.2C6.3 18.2 2.6 13.7 2.4 6.3h3.3c.1 5.4 2.5 7.7 4.4 8.2V6.3h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6h-3.4c-.7-2.3-2.5-4-4.9-4.3v4.3h-.4Z"/></svg>ВКонтакте</a>
         </div>
       </div>
     </details>
@@ -514,12 +518,28 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
           <p>Ане: пусть гирлянда включится с первого раза.</p>
         </div>
       </li>
+      <li class="leaf" data-date="2026-11-14">
+        <img src="img/bylo/otkrytka.webp" alt="Открытка со снегирём на заснеженной ветке, рядом карандаши, краски и красная лента" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">48</span><span class="leaf-d">дней до НГ<br><time datetime="2026-11-14">14 ноября</time></span></p>
+          <h3>Открытка за один вечер</h3>
+          <p>Сложенный лист, карандаши и одна строка с именем. Этого хватает.</p>
+        </div>
+      </li>
       <li class="leaf" data-date="2026-11-15">
         <img src="img/p1511.webp" alt="Гирлянда из сушёных апельсиновых долек на еловых ветках" width="560" height="700" loading="lazy">
         <div class="leaf-body">
           <p class="leaf-top"><span class="leaf-n">47</span><span class="leaf-d">дней до НГ<br><time datetime="2026-11-15">15 ноября</time></span></p>
           <h3>Запах Нового года дома</h3>
           <p>Корица, апельсин, хвоя. Без свечей.</p>
+        </div>
+      </li>
+      <li class="leaf" data-date="2026-11-16">
+        <img src="img/r-kids.webp" alt="Красные вязаные варежки и еловая веточка на зелёном бархате" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">46</span><span class="leaf-d">дней до НГ<br><time datetime="2026-11-16">16 ноября</time></span></p>
+          <h3>Варежки у двери</h3>
+          <p>Повесьте пару вечером, чтобы утром не искать её в прихожей.</p>
         </div>
       </li>
       <li class="leaf" data-date="2026-11-17">
@@ -538,6 +558,14 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
           <p>Опрос: живая, искусственная или веточка в вазе.</p>
         </div>
       </li>
+      <li class="leaf" data-date="2026-11-19">
+        <img src="img/r-gifts.webp" alt="Зелёная бархатная коробочка с золотым бантом на бархате" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">43</span><span class="leaf-d">дня до НГ<br><time datetime="2026-11-19">19 ноября</time></span></p>
+          <h3>Подарок размером с ладонь</h3>
+          <p>Иногда он помещается в записку, прогулку или банку печенья.</p>
+        </div>
+      </li>
       <li class="leaf" data-date="2026-11-20">
         <img src="img/p2011.webp" alt="Старинный компас на бархате и красной варежке" width="560" height="700" loading="lazy">
         <div class="leaf-body">
@@ -546,12 +574,28 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
           <p>Сказка про навигатор, который вёл не туда, и про страх опоздать.</p>
         </div>
       </li>
+      <li class="leaf" data-date="2026-11-21">
+        <img src="img/r-cards.webp" alt="Золотая стеклянная звезда на еловой ветке" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">41</span><span class="leaf-d">день до НГ<br><time datetime="2026-11-21">21 ноября</time></span></p>
+          <h3>Звезду вешают последней</h3>
+          <p>Договоритесь заранее, кому в этом году достанется верхушка.</p>
+        </div>
+      </li>
       <li class="leaf" data-date="2026-11-22">
         <img src="img/p2211.webp" alt="Конверт из крафтовой бумаги с сургучной печатью" width="560" height="700" loading="lazy">
         <div class="leaf-body">
           <p class="leaf-top"><span class="leaf-n">40</span><span class="leaf-d">дней до НГ<br><time datetime="2026-11-22">22 ноября</time></span></p>
           <h3>Пора писать письмо</h3>
           <p>40 календарных дней до Нового года: садимся за письмо Деду Морозу.</p>
+        </div>
+      </li>
+      <li class="leaf" data-date="2026-11-23">
+        <img src="img/s-home.webp" alt="Три зелёные кружки с зефиром на бархатном пледе, за ними огни ёлки" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">39</span><span class="leaf-d">дней до НГ<br><time datetime="2026-11-23">23 ноября</time></span></p>
+          <h3>Три кружки на один вечер</h3>
+          <p>Какао или чай и горсть зефира. Третья кружка ждёт того, кто задерживается.</p>
         </div>
       </li>
       <li class="leaf" data-date="2026-11-24">
@@ -570,12 +614,28 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
           <p>Продолжите фразу. У кого-то это запах мандаринов, у кого-то «Ирония судьбы» фоном.</p>
         </div>
       </li>
+      <li class="leaf" data-date="2026-11-26">
+        <img src="img/s-events.webp" alt="Деревянные сани на вечернем снегу" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">36</span><span class="leaf-d">дней до НГ<br><time datetime="2026-11-26">26 ноября</time></span></p>
+          <h3>Сани пока просто стоят</h3>
+          <p>Если снег уже лёг, хватит пологого двора. Если нет — выберите место заранее.</p>
+        </div>
+      </li>
       <li class="leaf" data-date="2026-11-27">
         <img src="img/p2711.webp" alt="Два латунных колокольчика с зелёными атласными бантами" width="560" height="700" loading="lazy">
         <div class="leaf-body">
           <p class="leaf-top"><span class="leaf-n">35</span><span class="leaf-d">дней до НГ<br><time datetime="2026-11-27">27 ноября</time></span></p>
           <h3>Поздравления для чата</h3>
           <p>Десять коротких и тёплых. Копируйте и подписывайте своим именем.</p>
+        </div>
+      </li>
+      <li class="leaf" data-date="2026-11-28">
+        <img src="img/r-past.webp" alt="Зелёные шторы, гирлянда из звёзд и два светящихся фонарика на подоконнике" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">34</span><span class="leaf-d">дня до НГ<br><time datetime="2026-11-28">28 ноября</time></span></p>
+          <h3>Окно, которое светится раньше ёлки</h3>
+          <p>Гирлянда вдоль шторы или фонарик на подоконнике. Праздник можно начать с окна.</p>
         </div>
       </li>
       <li class="leaf" data-date="2026-11-29">
@@ -586,12 +646,44 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
           <p>Три схемы для вырезания с детьми: от простой до кружевной.</p>
         </div>
       </li>
+      <li class="leaf" data-date="2026-11-30">
+        <img src="img/s-gifts.webp" alt="Несколько зелёных коробок с золотыми лентами под ёлкой" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">32</span><span class="leaf-d">дня до НГ<br><time datetime="2026-11-30">30 ноября</time></span></p>
+          <h3>Коробки, которые можно только трогать</h3>
+          <p>Завернуть можно раньше подарка. Трогать можно, открывать — в свой день.</p>
+        </div>
+      </li>
       <li class="leaf" data-date="2026-12-01">
         <img src="img/p0112.webp" alt="Окно с гирляндой, за стеклом идёт снег и светятся окна домика" width="560" height="700" loading="lazy">
         <div class="leaf-body">
           <p class="leaf-top"><span class="leaf-n">31</span><span class="leaf-d">день до НГ<br><time datetime="2026-12-01">1 декабря</time></span></p>
           <h3>Декабрь начался</h3>
           <p>Дела на каждую неделю до праздника. А на сайте открывается первое окошко календаря.</p>
+        </div>
+      </li>
+      <li class="leaf" data-date="2026-12-02">
+        <img src="img/s-post.webp" alt="Крафтовый конверт с сургучной печатью, перо и еловая ветка" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">30</span><span class="leaf-d">дней до НГ<br><time datetime="2026-12-02">2 декабря</time></span></p>
+          <h3>Теперь одна фраза от вас</h3>
+          <p>Детское письмо уже начато. Взрослому хватит одного предложения.</p>
+        </div>
+      </li>
+      <li class="leaf" data-date="2026-12-03">
+        <img src="img/r-food.webp" alt="Печенье-звёзды с зелёной глазурью на золотом блюде" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">29</span><span class="leaf-d">дней до НГ<br><time datetime="2026-12-03">3 декабря</time></span></p>
+          <h3>Звёзды, которые можно повесить</h3>
+          <p>Имбирное печенье с дырочкой: часть съедается, часть едет на ёлку.</p>
+        </div>
+      </li>
+      <li class="leaf" data-date="2026-12-04">
+        <img src="img/s-time.webp" alt="Старинные часы без пяти двенадцать среди золотых блёсток" width="560" height="700" loading="lazy">
+        <div class="leaf-body">
+          <p class="leaf-top"><span class="leaf-n">28</span><span class="leaf-d">дней до НГ<br><time datetime="2026-12-04">4 декабря</time></span></p>
+          <h3>Без пяти двенадцать — пока только на картинке</h3>
+          <p>На часах всегда без пяти. На самом деле впереди ещё недели.</p>
         </div>
       </li>
     </ol>
@@ -709,11 +801,19 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.2 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.9-1.4-1.6ZM9 14.6l9-5.7c.4-.3.8-.1.5.2l-7.4 6.7-.3 3.2L9 14.6Z"/></svg>
           <span>Telegram</span>
         </a>
+        <a class="soc" href="https://t.me/elkinokids" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.2 2.9 11.4c-1.3.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.9-1.4-1.6ZM9 14.6l9-5.7c.4-.3.8-.1.5.2l-7.4 6.7-.3 3.2L9 14.6Z"/></svg>
+          <span>Детям</span>
+        </a>
+        <a class="soc" href="https://www.instagram.com/elkino_chudo/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3ZM12 8a4 4 0 1 0 .01 0Zm0 1.7a2.3 2.3 0 1 1-.01 0ZM16.9 6.4a1 1 0 1 0 .01 0Z"/></svg>
+          <span>Instagram</span>
+        </a>
         <a class="soc" href="https://max.ru/id772156961529_biz2" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.3 14.1L2.5 21.5l5-1.2A9.5 9.5 0 1 0 12 2.5Zm0 4.2a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6Z"/></svg>
           <span>MAX</span>
         </a>
-        <a class="soc" href="https://vk.ru/club242860616" target="_blank" rel="noopener">
+        <a class="soc" href="https://vk.com/club242860616" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 18.2C6.3 18.2 2.6 13.7 2.4 6.3h3.3c.1 5.4 2.5 7.7 4.4 8.2V6.3h3.1v4.7c1.9-.2 3.9-2.4 4.5-4.7h3.1c-.5 2.9-2.6 5-4.1 5.9 1.5.7 3.9 2.6 4.8 6h-3.4c-.7-2.3-2.5-4-4.9-4.3v4.3h-.4Z"/></svg>
           <span>ВКонтакте</span>
         </a>
@@ -765,9 +865,9 @@ ym(114100831,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
 </div>
 
 <script src="js/days-data.js?v=20261113" defer></script>
-<script src="js/days-editorial.js?v=20261122" defer></script>
-<script src="js/main.js?v=20261113" defer></script>
-<script src="js/days.js?v=20261113" defer></script>
+<script src="js/days-editorial.js?v=20261201" defer></script>
+<script src="js/main.js?v=20261201" defer></script>
+<script src="js/days.js?v=20261201" defer></script>
 <script src="js/games.js?v=20261110" defer></script>
 <script src="js/night.js?v=20261110" defer></script>
 <script src="js/depth.js?v=20261111" defer></script>
