@@ -529,18 +529,24 @@
     { k: 'craft', h: 'Фотозона из того, что есть дома', f: 'Плед, гирлянда, коробки и бумажные звёзды: собираем фон для праздничных фото за полчаса.', p: 'Видео и шаблоны надписей для печати.' },
     { k: 'card',  h: 'Желание под бой курантов', f: 'Маленькая открытка для желания и семейная традиция: что с ней делать, когда бьют часы.', p: 'Открытки-желания с именем для каждого гостя.' }
   ];
-  /* Механика: декабрь по локальной дате посетителя. Будущие шары заперты, сегодняшний светится,
-     прошедшие доступны, открытые «распакованы» (хранится в localStorage). ?day=N — имитация N декабря
-     для проверки (0 — режим «скоро»), со своим отдельным хранилищем, обычных посетителей не касается. */
+  /* Механика: окошко N декабря 2026 открывается в 00:00 по Европе/Москве,
+     а не по локальной дате гостя (та сдвигала полночь и держала шары запертыми).
+     Будущие шары заперты, сегодняшний светится, прошедшие доступны,
+     открытые «распакованы» (localStorage). ?day=N — имитация N декабря
+     для проверки (0 — режим «скоро»), со своим отдельным хранилищем. */
+  function adventDay(now) {
+    var p = moscowParts(now);
+    if (p.y === 2026 && p.m === 12) return p.d;
+    if (p.y === 2027 && p.m === 1 && p.d <= 14) return 32;
+    return 0;
+  }
   var win = document.getElementById('windows'), note = document.getElementById('win-note'), seal = document.getElementById('adv-seal'), legend = document.getElementById('adv-legend');
   if (win) {
     var advNow = new Date(), qs = location.search;
     var mDay = /[?&](?:day|advent)=(\d+)/.exec(qs);
     var advDay; // 0 — до декабря, 1..31 — день декабря, 32 — январские каникулы: открыто всё
-    if (mDay) advDay = Math.min(31, +mDay[1]);
-    else if (advNow.getMonth() === 11) advDay = advNow.getDate();
-    else if (advNow.getMonth() === 0 && advNow.getDate() <= 14) advDay = 32;
-    else advDay = 0;
+    if (mDay) advDay = Math.min(31, Math.max(0, +mDay[1]));
+    else advDay = adventDay(advNow);
     var KEY = mDay ? 'elk-adv-test' : 'elk-adv-opened';
     var opened = {};
     try { (JSON.parse(store(KEY) || '[]') || []).forEach(function (n) { opened[n] = 1; }); } catch (e) { opened = {}; }
