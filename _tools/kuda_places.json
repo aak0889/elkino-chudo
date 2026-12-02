@@ -701,19 +701,19 @@
   "city": "msk",
   "name": "Ёлка в Кремлёвском дворце",
   "cat": "elka",
-  "desc": "Главное детское новогоднее представление страны в Государственном Кремлёвском дворце.",
-  "url": "https://kremlinpalace.org",
+  "desc": "Новогодние ёлочные представления в Государственном Кремлёвском дворце.",
+  "url": "https://kremlinpalace.org/events/novogodnie-elochnye-predstavleniya-265",
   "url_status": 200,
   "addr": "Кремль, Государственный Кремлёвский дворец",
   "metro": "Александровский сад / Боровицкая",
   "metro_min": 10,
-  "price_kind": "range",
-  "price": "2 800–7 000 ₽",
-  "price_year": "2025–26",
-  "price_src": "https://media.halvacard.ru/family/kremlevskaia-elka",
-  "hours": "2025–26: сеансы 10:30, 14:00, 18:00",
-  "hours_src": "https://media.halvacard.ru/family/kremlevskaia-elka",
-  "season": "В 2025–26: 25 дек – 8 янв. Даты 2026–27 ещё не объявлены.",
+  "price_kind": "unknown",
+  "price": "",
+  "price_year": "2026–27",
+  "price_src": "https://kremlinpalace.org/events/novogodnie-elochnye-predstavleniya-265",
+  "hours": "Сеансы по афише",
+  "hours_src": "https://kremlinpalace.org/events/novogodnie-elochnye-predstavleniya-265",
+  "season": "25 декабря 2026 — 8 января 2027.",
   "for": [
    "kids",
    "family"
@@ -732,7 +732,7 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 3,
-  "notes": "Старый адрес сайта kdks.ru не открылся, заменён на kremlinpalace.org. Подарок оплачивается отдельно."
+  "notes": "Билет нужен каждому посетителю, включая сопровождающего. Детям до 14 лет нужен взрослый."
  },
  {
   "city": "msk",
@@ -975,7 +975,7 @@
   "district": "Юг",
   "time": "half",
   "budget": 1,
-  "notes": "Часы и даты не проверены; цена из обзора Халва Медиа (2025–26), на сайте не подтверждена."
+  "notes": "Сеансы и цены катка уточняйте у площадки. Семейное шоу «Сны Пушкина» в УЗС «Дружба»: 18 декабря — 10 января. Афиша: https://zima-luzhniki.sport.mos.ru/events"
  },
  {
   "city": "msk",
@@ -2484,8 +2484,8 @@
   "city": "spb",
   "name": "Дворцовая площадь, главная ёлка",
   "cat": "progulka",
-  "desc": "Главная городская ёлка у Александровской колонны на фоне Зимнего дворца, в декабре идёт новогодняя почта.",
-  "url": "https://www.dp.ru/a/2025/12/20/na-glavnoj-jolke-peterburga",
+  "desc": "Прогулка у Зимнего дворца и одна из площадок городской Рождественской ярмарки.",
+  "url": "https://visit-petersburg.ru/event/ezhegodnaya-rozhdestvenskaya-yarmarka-v-sankt-peterburge-2026/",
   "url_status": 200,
   "addr": "Дворцовая площадь",
   "metro": "Адмиралтейская / Невский проспект",
@@ -2493,10 +2493,10 @@
   "price_kind": "free",
   "price": "бесплатно",
   "price_year": "постоянная",
-  "price_src": "https://kudago.com/spb/event/aktsiya-novogodnyaya-pochta/",
-  "hours": "площадь открыта круглосуточно; новогодняя почта 2025: 20–30 дек, 17:00–21:00",
-  "hours_src": "https://kudago.com/spb/event/aktsiya-novogodnyaya-pochta/",
-  "season": "В 2025–26 огни на главной ёлке зажгли 20 декабря, ель стояла до середины января. Даты 2026–27 ещё не объявлены.",
+  "price_src": "https://visit-petersburg.ru/event/ezhegodnaya-rozhdestvenskaya-yarmarka-v-sankt-peterburge-2026/",
+  "hours": "График ярмарки уточняйте у организатора.",
+  "hours_src": "https://visit-petersburg.ru/event/ezhegodnaya-rozhdestvenskaya-yarmarka-v-sankt-peterburge-2026/",
+  "season": "Ярмарка: 12 декабря 2026 — 10 января 2027. Дата включения огней главной ёлки уточняется.",
   "for": [
    "kids",
    "adults",
@@ -2521,7 +2521,7 @@
   "district": "Центр",
   "time": "1h",
   "budget": 0,
-  "notes": "Официальной страницы нет; ссылка на новость dp.ru о ёлке 2025.",
+  "notes": "Даты относятся к ярмарке.",
   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter%20palace%20square.jpg?width=900",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Winter%20palace%20square.jpg",
   "photo_credit": "ezioman · CC BY 2.0 · архивное фото площади"
@@ -2531,18 +2531,18 @@
   "name": "Рождественская ярмарка на Манежной площади",
   "cat": "yarmarka",
   "desc": "Ярмарка с едой, сувенирами и праздничной музыкой в центре города.",
-  "url": "https://peterburg2.ru/events/rozhdestvenskaya-yarmarka-na-manezhnoy-ploshhadi-2025-2026-267667.html",
+  "url": "https://visit-petersburg.ru/event/ezhegodnaya-rozhdestvenskaya-yarmarka-v-sankt-peterburge-2026/",
   "url_status": 200,
   "addr": "Манежная площадь",
   "metro": "Гостиный двор / Невский проспект",
   "metro_min": 8,
   "price_kind": "free",
   "price": "вход свободный",
-  "price_year": "2025–26",
-  "price_src": "https://kudago.com/spb/event/prazdnik-rozhdestvenskaya-yarmarka-na-manezhnoj-ploschadi/",
+  "price_year": "2026–27",
+  "price_src": "https://visit-petersburg.ru/event/ezhegodnaya-rozhdestvenskaya-yarmarka-v-sankt-peterburge-2026/",
   "hours": "",
   "hours_src": "",
-  "season": "Анонс 2026–27 (ФедералПресс, 30.10.2026): 12 дек 2026 – 10 янв 2027.",
+  "season": "12 декабря 2026 — 10 января 2027.",
   "for": [
    "kids",
    "adults",
@@ -2567,7 +2567,7 @@
   "district": "Центр",
   "time": "1h",
   "budget": 1,
-  "notes": "Официального анонса организатора нет, даты 2026–27 из СМИ (https://fedpress.ru/news/78/society/3458010). Ярмарка на Московской площади — другая, 20 дек 2026 – 10 янв 2027 (kp.ru). Вход свободный по данным сезона 2025–26."
+  "notes": "Городская ярмарка проходит на Манежной, Дворцовой и Московской площадях. Вход свободный."
  },
  {
   "city": "spb",
@@ -2625,9 +2625,9 @@
   "price": "",
   "price_year": "2026–27",
   "price_src": "https://zima.sevcableport.ru",
-  "hours": "2025–26: выходные примерно 11:00–22:30, будни до 21:00; 2026–27 не опубликованы",
-  "hours_src": "https://www.kp.ru/afisha/spb/prazdniki/novyj-god-v-sevkabel-portu",
-  "season": "Каток с 21 ноября 2026; праздничная программа 20 дек 2026 – 6 янв 2027.",
+  "hours": "Сеансы по расписанию катка",
+  "hours_src": "https://zima.sevcableport.ru",
+  "season": "Каток: 21 ноября 2026 — 14 марта 2027.",
   "for": [
    "adults",
    "family",
@@ -2650,7 +2650,7 @@
   "district": "Васильевский",
   "time": "half",
   "budget": 2,
-  "notes": "sevcableport.ru не открылся с проверяющей машины (000), поддомен zima.sevcableport.ru открылся (200). Цены не найдены. Вход на территорию свободный (по прошлым сезонам). Расстояние от метро не указано."
+  "notes": "В афише Севкабель Порта: «Открываем зиму» 3–6 декабря, Петербургская ярмарка 26 декабря — 10 января, «Рождество у моря» 2–6 января. Афиша: https://sevcableport.ru/afisha/"
  },
  {
   "city": "spb",
@@ -8779,5 +8779,89 @@
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true
+ },
+ {
+  "city": "msk",
+  "name": "Новогодний забег в Лужниках",
+  "cat": "razvl",
+  "desc": "Семейный забег с детьми 1+ и массовый старт на 5 км.",
+  "url": "https://newyear.sport.mos.ru/",
+  "url_status": 200,
+  "addr": "Лужнецкая набережная, 24",
+  "metro": "",
+  "metro_min": null,
+  "price_kind": "free",
+  "price": "участие бесплатное",
+  "price_year": "2026–27",
+  "price_src": "https://newyear.sport.mos.ru/",
+  "hours": "",
+  "hours_src": "",
+  "season": "31 декабря 2026 — 1 января 2027.",
+  "for": [
+   "family",
+   "adults",
+   "kids"
+  ],
+  "ages": [
+   "k0",
+   "k4",
+   "k8",
+   "k13"
+  ],
+  "who": [
+   "pair",
+   "crew",
+   "solo"
+  ],
+  "moods": [
+   "meet"
+  ],
+  "indoor": "out",
+  "district": "Юг",
+  "time": "half",
+  "budget": 0,
+  "notes": "Семейный старт 31 декабря в 23:00, забег на 5 км — 1 января в 00:00. Участие бесплатное, нужна регистрация."
+ },
+ {
+  "city": "spb",
+  "name": "Фестиваль света в Кронштадте",
+  "cat": "svet",
+  "desc": "Световой фестиваль на Якорной площади.",
+  "url": "https://visit-petersburg.ru/event/festival-sveta-v-kronshtadte/",
+  "url_status": 200,
+  "addr": "Кронштадт, Якорная площадь",
+  "metro": "",
+  "metro_min": null,
+  "price_kind": "unknown",
+  "price": "",
+  "price_year": "2026–27",
+  "price_src": "https://visit-petersburg.ru/event/festival-sveta-v-kronshtadte/",
+  "hours": "",
+  "hours_src": "",
+  "season": "25 декабря 2026 — 13 января 2027.",
+  "for": [
+   "family",
+   "adults",
+   "kids"
+  ],
+  "ages": [
+   "k0",
+   "k4",
+   "k8",
+   "k13"
+  ],
+  "who": [
+   "pair",
+   "crew",
+   "solo"
+  ],
+  "moods": [
+   "walk"
+  ],
+  "indoor": "out",
+  "district": "Кронштадт",
+  "time": "half",
+  "budget": 2,
+  "notes": "Подробности программы смотрите на городском туристическом портале."
  }
 ]
