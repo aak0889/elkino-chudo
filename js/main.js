@@ -608,7 +608,6 @@
         '<div class="dlg-orn' + (first && !reduce ? ' pop' : '') + '"><span class="ball"><span class="in"><img src="' + img(n, 1) + '" alt="" width="520" height="520"><i class="gl"></i><b>' + n + '</b></span></span></div>' +
         '<p class="wn-top"><span class="wn-kind">' + kd.n + '</span><span class="wn-date">' + n + ' декабря</span></p>' +
         '<h3 id="adv-dlg-h">' + a.h + '</h3><p class="wn-free">' + a.f + '</p>' +
-        '<p class="wn-plus"><span class="soon">скоро</span> Расширенное окошко. ' + a.p + '</p>' +
         '<button type="button" class="dlg-ok">Хорошо, закрыть</button>';
       if (dlg.showModal) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } } else dlg.setAttribute('open', '');
       var ok = dlg.querySelector('.dlg-ok'); if (ok) ok.focus({ preventScroll: true });
