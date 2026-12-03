@@ -1909,7 +1909,10 @@
   "district": "Область",
   "time": "half",
   "budget": 1,
-  "notes": "Цена и часы на 2026–27 не проверены по официальной странице."
+  "notes": "Цена и часы на 2026–27 не проверены по официальной странице.",
+  "photo": "img/places/guide-46.webp",
+  "photo_credit": "Архангельское (усадьба) · A.Savin · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Arkhangelskoe_Estate_Aug2012_buildings_03.jpg"
  },
  {
   "city": "msk",
@@ -2867,7 +2870,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 1,
-  "notes": "Метро на сайте не указано. Цены еды на сайте не проверены (старая заметка «от 300 ₽» без источника убрана)."
+  "notes": "Метро на сайте не указано. Цены еды на сайте не проверены (старая заметка «от 300 ₽» без источника убрана).",
+  "photo": "img/places/guide-69.webp",
+  "photo_credit": "Варшавский вокзал (Санкт-Петербург) · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Varshavsky_Rail_Terminal_SPB.jpg"
  },
  {
   "city": "spb",
@@ -5128,7 +5134,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/guide-124.webp",
+  "photo_credit": "Мемориальная квартира Пушкина на Арбате · NVO · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow%2C_Arbat_53k1.JPG"
  },
  {
   "city": "msk",
@@ -5380,7 +5389,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/guide-130.webp",
+  "photo_credit": "Государственный биологический музей имени К. А. Тимирязева · NVO · CC BY-SA 2.5",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow%2C_Timiryazev_Museum_01.jpg"
  },
  {
   "city": "msk",
@@ -5422,7 +5434,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/guide-131.webp",
+  "photo_credit": "Музей В. А. Тропинина · Andrei Raikin / Андрей Райкин, Alexei Sidelnikov / Алексей Сидельников, Andrei Lobanov / Андрей Лобанов (фото) · CC BY 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%A2%D1%80%D0%BE%D0%BF%D0%B8%D0%BD%D0%B8%D0%BD%D0%B0.jpg"
  },
  {
   "city": "msk",
@@ -8634,7 +8649,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/guide-208.webp",
+  "photo_credit": "Памятник «Стерегущему» · Kora27 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%A1%D1%82%D0%B5%D1%80%D0%B5%D0%B3%D1%83%D1%89%D0%B5%D0%BC%D1%83_%D0%B2_%D0%A1%D0%9F%D0%91..2H1A0089WI.jpg"
  },
  {
   "city": "spb",
