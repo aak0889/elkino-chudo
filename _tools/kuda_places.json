@@ -84,7 +84,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 0,
-  "notes": "Сайт не открылся с проверяющей машины. Часы и цена пещеры не подтверждены."
+  "notes": "Сайт не открылся с проверяющей машины. Часы и цена пещеры не подтверждены.",
+  "photo": "img/places/guide-1.webp",
+  "photo_credit": "Зарядье (парк) · mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Zaryadye25.jpg"
  },
  {
   "city": "msk",
@@ -371,7 +374,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 1,
-  "notes": "Метро по адресу: рядом Цветной бульвар и Сухаревская; прежнее «Маяковская» не подтверждено. Цены не получены."
+  "notes": "Метро по адресу: рядом Цветной бульвар и Сухаревская; прежнее «Маяковская» не подтверждено. Цены не получены.",
+  "photo": "img/places/guide-8.webp",
+  "photo_credit": "Театр кукол имени С. В. Образцова · Simm · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Theatre_Obraztsov_new.jpg"
  },
  {
   "city": "msk",
@@ -851,7 +857,10 @@
   "district": "Восток",
   "time": "half",
   "budget": 1,
-  "notes": "ВНИМАНИЕ: часы выше возвращены по запросу kuskovo.ru, но совпадают по формату с Царицыным, надо перепроверить. Цены не получены. Метро: пешком далеко (около 20 мин), по адресу указано приблизительно."
+  "notes": "ВНИМАНИЕ: часы выше возвращены по запросу kuskovo.ru, но совпадают по формату с Царицыным, надо перепроверить. Цены не получены. Метро: пешком далеко (около 20 мин), по адресу указано приблизительно.",
+  "photo": "img/places/guide-20.webp",
+  "photo_credit": "Кусково · SiefkinDR · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Kuskovo_Palace_Facade.jpg"
  },
  {
   "city": "msk",
@@ -975,7 +984,10 @@
   "district": "Юг",
   "time": "half",
   "budget": 1,
-  "notes": "Сеансы и цены катка уточняйте у площадки. Семейное шоу «Сны Пушкина» в УЗС «Дружба»: 18 декабря — 10 января. Афиша: https://zima-luzhniki.sport.mos.ru/events"
+  "notes": "Сеансы и цены катка уточняйте у площадки. Семейное шоу «Сны Пушкина» в УЗС «Дружба»: 18 декабря — 10 января. Афиша: https://zima-luzhniki.sport.mos.ru/events",
+  "photo": "img/places/guide-23.webp",
+  "photo_credit": "Лужники (олимпийский комплекс) · mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Luzhniki_Stadium_in_Moscow1.jpg"
  },
  {
   "city": "msk",
@@ -1248,7 +1260,10 @@
   "district": "Запад",
   "time": "half",
   "budget": 2,
-  "notes": "Даты, часы и точная площадка не найдены; метро по общему знанию, пешком далеко. Проверить на mosfilm.ru."
+  "notes": "Даты, часы и точная площадка не найдены; метро по общему знанию, пешком далеко. Проверить на mosfilm.ru.",
+  "photo": "img/places/guide-55.webp",
+  "photo_credit": "Мосфильм · stroi.mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Mosfilm_territory,_September_2022.jpeg"
  },
  {
   "city": "msk",
@@ -1409,7 +1424,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 0,
-  "notes": "Описание из поискового фрагмента mos.ru, страницу целиком не читали; оформление 2026–27 надо перепроверить."
+  "notes": "Описание из поискового фрагмента mos.ru, страницу целиком не читали; оформление 2026–27 надо перепроверить.",
+  "photo": "img/places/guide-34.webp",
+  "photo_credit": "Тверская улица (Москва) · mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Tverskaya_Street2.jpg"
  },
  {
   "city": "msk",
@@ -1450,7 +1468,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 0,
-  "notes": "Сведение о «арктическом острове» из поиска, год не указан; страницу mos.ru не читали полностью. Нужна проверка до публикации."
+  "notes": "Сведение о «арктическом острове» из поиска, год не указан; страницу mos.ru не читали полностью. Нужна проверка до публикации.",
+  "photo": "img/places/guide-35.webp",
+  "photo_credit": "Новый Арбат · Крылов Иван · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0._%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9D%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%90%D1%80%D0%B1%D0%B0%D1%82%D0%B0_%D0%B8_%D0%A1%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%B0.jpg"
  },
  {
   "city": "msk",
@@ -1489,7 +1510,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 0,
-  "notes": "Только упоминание в обзоре; детали оформления не нашли. Никольскую улицу и Москва-Сити как световые места подтвердить не удалось."
+  "notes": "Только упоминание в обзоре; детали оформления не нашли. Никольскую улицу и Москва-Сити как световые места подтвердить не удалось.",
+  "photo": "img/places/guide-36.webp",
+  "photo_credit": "Столешников переулок · Andreykor · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Stoleshnikov_per._9s1_%281%29.JPG"
  },
  {
   "city": "msk",
@@ -1686,7 +1710,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 1,
-  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена; бюджет ориентировочный"
+  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена; бюджет ориентировочный",
+  "photo": "img/places/guide-41.webp",
+  "photo_credit": "Государственная Третьяковская галерея · A.Savin · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_TretyakovGallery.jpg"
  },
  {
   "city": "msk",
@@ -1800,7 +1827,10 @@
   "district": "Север",
   "time": "half",
   "budget": 1,
-  "notes": "цена: страница билетов не открылась"
+  "notes": "цена: страница билетов не открылась",
+  "photo": "img/places/guide-44.webp",
+  "photo_credit": "Останкино (усадьба) · A.Savin · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:MoscowTVtower-2009-view06.jpg"
  },
  {
   "city": "msk",
@@ -1920,7 +1950,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 0,
-  "notes": "бесплатность входа не сверена с muzeon.ru; часы не проверены"
+  "notes": "бесплатность входа не сверена с muzeon.ru; часы не проверены",
+  "photo": "img/places/guide-47.webp",
+  "photo_credit": "Музеон · Sergey Rodovnichenko from Moscow, Russia · CC BY-SA 2.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Muzeon_20130427_172147_%288686208400%29.jpg"
  },
  {
   "city": "msk",
@@ -2079,7 +2112,10 @@
   "district": "Область",
   "time": "day",
   "budget": 0,
-  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена"
+  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена",
+  "photo": "img/places/guide-51.webp",
+  "photo_credit": "Троице-Сергиева лавра · Александр Гришин · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2_%D0%9F%D0%BE%D1%81%D0%B0%D0%B4._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B5-%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B0_%D0%BB%D0%B0%D0%B2%D1%80%D0%B0._1.jpg"
  },
  {
   "city": "msk",
@@ -2160,7 +2196,10 @@
   "district": "Область",
   "time": "day",
   "budget": 2,
-  "notes": "сайт не открылся с проверяющей машины; цена входа в экспозицию не найдена; указаны цены отдельных программ"
+  "notes": "сайт не открылся с проверяющей машины; цена входа в экспозицию не найдена; указаны цены отдельных программ",
+  "photo": "img/places/guide-53.webp",
+  "photo_credit": "Новоиерусалимский монастырь · Vladimir Nesterenko · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%BE-%D0%98%D0%B5%D1%80%D1%83%D1%81%D0%B0%D0%BB%D0%B8%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C,_%D0%B2%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82%D0%B5.jpg"
  },
  {
   "city": "msk",
@@ -2240,7 +2279,10 @@
   "time": "half",
   "budget": 1,
   "notes": "Новогодние программы на сайте не указаны (уточнять: excursion@mosfilm.ru). Льгот нет. 18–19 нояб 2026 натурная площадка закрыта. До метро идти далеко, нужен автобус; metro_min не указан.",
-  "url_status": 301
+  "url_status": 301,
+  "photo": "img/places/guide-55.webp",
+  "photo_credit": "Мосфильм · stroi.mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Mosfilm_territory,_September_2022.jpeg"
  },
  {
   "city": "msk",
@@ -2438,7 +2480,10 @@
   "time": "day",
   "budget": 1,
   "notes": "Цены льготных и бесплатных билетов даны на сайте без расшифровки категорий. Кафе «В Амбаре» закрыто 18 ноября – 8 декабря. Новогодние события пока не анонсированы. Добираться нужно на транспорте от Пушкино.",
-  "url_status": 301
+  "url_status": 301,
+  "photo": "img/places/guide-60.webp",
+  "photo_credit": "Мураново (усадьба) · Panther · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Kitchen_and_the_outbuilding_in_Muranovo.jpg"
  },
  {
   "city": "msk",
@@ -2650,7 +2695,10 @@
   "district": "Васильевский",
   "time": "half",
   "budget": 2,
-  "notes": "В афише Севкабель Порта: «Открываем зиму» 3–6 декабря, Петербургская ярмарка 26 декабря — 10 января, «Рождество у моря» 2–6 января. Афиша: https://sevcableport.ru/afisha/"
+  "notes": "В афише Севкабель Порта: «Открываем зиму» 3–6 декабря, Петербургская ярмарка 26 декабря — 10 января, «Рождество у моря» 2–6 января. Афиша: https://sevcableport.ru/afisha/",
+  "photo": "img/places/guide-65.webp",
+  "photo_credit": "Севкабель Порт · Ev shkl · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D0%B2%D0%BA%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C_%D0%9F%D0%BE%D1%80%D1%82._%D0%9B%D0%B5%D1%82%D0%BE.jpg"
  },
  {
   "city": "spb",
@@ -2733,7 +2781,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 1,
-  "notes": "Данные сайта относятся к сезону 2025–26; про 2026–27 нет. Каток не подтверждён: на сайте «на месте катка появится горка»."
+  "notes": "Данные сайта относятся к сезону 2025–26; про 2026–27 нет. Каток не подтверждён: на сайте «на месте катка появится горка».",
+  "photo": "img/places/guide-67.webp",
+  "photo_credit": "Никольские ряды · Mishka22 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Nikolsky_ryady.jpg"
  },
  {
   "city": "spb",
@@ -3059,7 +3110,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 2,
-  "notes": "Год программы на странице не назван: сверьте при покупке. Дети до 3 лет бесплатно без отдельного места."
+  "notes": "Год программы на странице не назван: сверьте при покупке. Дети до 3 лет бесплатно без отдельного места.",
+  "photo": "img/places/guide-75.webp",
+  "photo_credit": "Большой Санкт-Петербургский государственный цирк · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Curcus_in_SPB.jpg"
  },
  {
   "city": "spb",
@@ -3100,7 +3154,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 1,
-  "notes": "Вход заканчивается за час до закрытия. Паровозик «Ефимка» 250 ₽. Метро по сайту: 300 м от Балтийской."
+  "notes": "Вход заканчивается за час до закрытия. Паровозик «Ефимка» 250 ₽. Метро по сайту: 300 м от Балтийской.",
+  "photo": "img/places/guide-76.webp",
+  "photo_credit": "Музей железных дорог России · Harveyqs · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Ov6640_L2298_LV18-002_Russian_Railway_Museum.jpg"
  },
  {
   "city": "spb",
@@ -3178,7 +3235,10 @@
   "district": "Петроградка",
   "time": "half",
   "budget": 1,
-  "notes": "Официальный сайт spbzoo.ru. Детский билет на странице не разобран, год на странице не указан (данные на 13.11.2026). Контактная площадка с козами 10:00–16:00, павильон «Жираф» до 19:00."
+  "notes": "Официальный сайт spbzoo.ru. Детский билет на странице не разобран, год на странице не указан (данные на 13.11.2026). Контактная площадка с козами 10:00–16:00, павильон «Жираф» до 19:00.",
+  "photo": "img/places/guide-78.webp",
+  "photo_credit": "Ленинградский зоопарк · Александровы АГ · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:0921Ga._%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA.jpg"
  },
  {
   "city": "spb",
@@ -3294,7 +3354,10 @@
   "district": "Пригороды",
   "time": "day",
   "budget": 2,
-  "notes": "Официальный сайт не найден, данные из сторонних справочников и они противоречат друг другу. Подъезд наземным транспортом или «Метеор»."
+  "notes": "Официальный сайт не найден, данные из сторонних справочников и они противоречат друг другу. Подъезд наземным транспортом или «Метеор».",
+  "photo": "img/places/guide-81.webp",
+  "photo_credit": "Остров фортов · MBH · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Island_of_Forts_10.jpg"
  },
  {
   "city": "spb",
@@ -3373,7 +3436,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 1,
-  "notes": "Официального сайта не нашёл. В справочниках цены 350 и 450–600 ₽. Часов и дат нет."
+  "notes": "Официального сайта не нашёл. В справочниках цены 350 и 450–600 ₽. Часов и дат нет.",
+  "photo": "img/places/guide-83.webp",
+  "photo_credit": "Таврический сад · George Shuklin · CC BY-SA 1.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%83%D0%B6%D0%B0%D0%B9%D0%BA%D0%B0_%D0%B2_%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5.jpg"
  },
  {
   "city": "spb",
@@ -3640,7 +3706,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 1,
-  "notes": "Старая цена 350 ₽ не подтвердилась на главной. Адрес по сайту: ул. Марата, 24А. | Старая цена 350 ₽ подтверждена на странице билетов."
+  "notes": "Старая цена 350 ₽ не подтвердилась на главной. Адрес по сайту: ул. Марата, 24А. | Старая цена 350 ₽ подтверждена на странице билетов.",
+  "photo": "img/places/guide-90.webp",
+  "photo_credit": "Российский государственный музей Арктики и Антарктики · Виктор Лимаренко · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%E2%84%9624%D0%B0_%D0%BF%D0%BE_%D1%83%D0%BB%D0%B8%D1%86%D0%B5_%D0%9C%D0%B0%D1%80%D0%B0%D1%82%D0%B0._%D0%9D%D0%B0_%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82_%D1%81%D1%8A%D0%B5%D0%BC%D0%BA%D0%B8_%D0%B7%D0%B4%D0%B5%D1%81%D1%8C_%D1%80%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%B0%D0%B3%D0%B0%D0%B5%D1%82%D1%81%D1%8F_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%D1%8D%D1%8D_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B8_%D0%B8_%D0%90%D0%BD%D1%82%D0%B0%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B8.jpg"
  },
  {
   "city": "spb",
@@ -3838,7 +3907,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 2,
-  "notes": "сайт ведёт на билетную страницу tickets.fsv.ru; цены, часы, программы не найдены; адрес и метро по общеизвестным данным, проверить"
+  "notes": "сайт ведёт на билетную страницу tickets.fsv.ru; цены, часы, программы не найдены; адрес и метро по общеизвестным данным, проверить",
+  "photo": "img/places/guide-95.webp",
+  "photo_credit": "Музей Фаберже (Санкт-Петербург) · Ninaras · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Faberg%C3%A9_Museum_in_St._Petersburg_01.JPG"
  },
  {
   "city": "spb",
@@ -3877,7 +3949,10 @@
   "district": "Васильевский",
   "time": "1h",
   "budget": 1,
-  "notes": "Сайт www.kunstkamera.ru открылся (200). Бесплатный день для индивидуальных посетителей — третий четверг месяца (сент–апр). Билеты по сеансам на tickets.kunstkamera.ru."
+  "notes": "Сайт www.kunstkamera.ru открылся (200). Бесплатный день для индивидуальных посетителей — третий четверг месяца (сент–апр). Билеты по сеансам на tickets.kunstkamera.ru.",
+  "photo": "img/places/guide-96.webp",
+  "photo_credit": "Кунсткамера · Ad Meskens · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Kunstkamera_from_Neva.jpg"
  },
  {
   "city": "spb",
@@ -3918,7 +3993,10 @@
   "district": "Пригороды",
   "time": "day",
   "budget": 2,
-  "notes": "цены, часы парка и список закрытых на зиму объектов не найдены (в разделе закрытых на зиму: Грот, Эрмитаж, Птичьи вольеры, музей яхт); онлайн-продажа была недоступна"
+  "notes": "цены, часы парка и список закрытых на зиму объектов не найдены (в разделе закрытых на зиму: Грот, Эрмитаж, Птичьи вольеры, музей яхт); онлайн-продажа была недоступна",
+  "photo": "img/places/guide-97.webp",
+  "photo_credit": "Большой Петергофский дворец · Ninara from Helsinki, Finland · CC BY 2.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Peterhof_Palace,_Saint_Petersburg,_Russia_(44408938295).jpg"
  },
  {
   "city": "spb",
@@ -3958,7 +4036,10 @@
   "district": "Пригороды",
   "time": "day",
   "budget": 2,
-  "notes": "цены дворца не найдены; на сайте сказано: вход в Екатерининский парк бесплатен с 19 октября (год не указан), дети до 14 лет бесплатно; билеты tkt.tzar.ru"
+  "notes": "цены дворца не найдены; на сайте сказано: вход в Екатерининский парк бесплатен с 19 октября (год не указан), дети до 14 лет бесплатно; билеты tkt.tzar.ru",
+  "photo": "img/places/guide-98.webp",
+  "photo_credit": "Екатерининский дворец · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Catherine_Palace_in_Tsarskoe_Selo.jpg"
  },
  {
   "city": "spb",
@@ -4116,7 +4197,10 @@
   "district": "Пригороды",
   "time": "1h",
   "budget": 3,
-  "notes": "часы точно не указаны; метро и адрес по общеизвестным данным; билеты только на сайте; цена выше будней в выходные и каникулы"
+  "notes": "часы точно не указаны; метро и адрес по общеизвестным данным; билеты только на сайте; цена выше будней в выходные и каникулы",
+  "photo": "img/places/guide-102.webp",
+  "photo_credit": "Лахта-центр · Ivan Smelov · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D1%85%D1%82%D0%B0-%D1%86%D0%B5%D0%BD%D1%82%D1%80_%D1%81_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg"
  },
  {
   "city": "spb",
@@ -4153,7 +4237,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 2,
-  "notes": "bkz-oktyabrsky.ru не открылся; официальный домен bkz.ru (200), афиша на нём до декабря. Новогодние ёлки и цены на них не найдены."
+  "notes": "bkz-oktyabrsky.ru не открылся; официальный домен bkz.ru (200), афиша на нём до декабря. Новогодние ёлки и цены на них не найдены.",
+  "photo": "img/places/guide-103.webp",
+  "photo_credit": "Большой концертный зал «Октябрьский» · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:BKZ_SPB_(img1).jpg"
  },
  {
   "city": "spb",
@@ -4194,7 +4281,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 0,
-  "notes": "официальной страницы нет; даты иллюминации не проверены"
+  "notes": "официальной страницы нет; даты иллюминации не проверены",
+  "photo": "img/places/guide-104.webp",
+  "photo_credit": "Невский проспект · Vasilii Martynov · CC0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Nevsky_Prospekt_20240912_114912_MP.jpg"
  },
  {
   "city": "spb",
@@ -4234,7 +4324,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 0,
-  "notes": "официальной страницы нет; зимнее оформление не проверено"
+  "notes": "официальной страницы нет; зимнее оформление не проверено",
+  "photo": "img/places/guide-105.webp",
+  "photo_credit": "Малая Конюшенная улица · Florstein (Telegram:WikiPhoto.Space) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Malaya_Konushennaya_Street_SPB.jpg"
  },
  {
   "city": "msk",
@@ -6746,7 +6839,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/guide-165.webp",
+  "photo_credit": "Медный всадник · Godot13 · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:The_Bronze_Horseman_(St._Petersburg,_Russia).jpg"
  },
  {
   "city": "spb",
@@ -6997,7 +7093,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/guide-171.webp",
+  "photo_credit": "Зимняя канавка · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Winter_Canal_SPB.jpg"
  },
  {
   "city": "spb",
@@ -7204,7 +7303,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/guide-176.webp",
+  "photo_credit": "Спас на Крови · Je-str · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Auferstehungskirche_(Sankt_Petersburg).JPG"
  },
  {
   "city": "spb",
@@ -8820,7 +8922,10 @@
   "district": "Юг",
   "time": "half",
   "budget": 0,
-  "notes": "Семейный старт 31 декабря в 23:00, забег на 5 км — 1 января в 00:00. Участие бесплатное, нужна регистрация."
+  "notes": "Семейный старт 31 декабря в 23:00, забег на 5 км — 1 января в 00:00. Участие бесплатное, нужна регистрация.",
+  "photo": "img/places/guide-23.webp",
+  "photo_credit": "Лужники (олимпийский комплекс) · mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Luzhniki_Stadium_in_Moscow1.jpg"
  },
  {
   "city": "spb",
