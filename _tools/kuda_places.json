@@ -127,7 +127,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 1,
-  "notes": "Цены с официальной страницы, проверено 13.11.2026."
+  "notes": "Цены с официальной страницы, проверено 13.11.2026.",
+  "photo": "img/places/venue-2.webp",
+  "photo_credit": "Аптекарский огород · Humanitas2016 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BF%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4_2017.jpg"
  },
  {
   "city": "msk",
@@ -166,7 +169,10 @@
   "district": "Север",
   "time": "half",
   "budget": 0,
-  "notes": "Содержимое программы 2026–27 с сайта не извлечено."
+  "notes": "Содержимое программы 2026–27 с сайта не извлечено.",
+  "photo": "img/places/venue-3.webp",
+  "photo_credit": "ТРЦ «Авиапарк» · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:AviaPark_Moscow_01-2016_img1.jpg"
  },
  {
   "city": "msk",
@@ -208,7 +214,10 @@
   "district": "Восток",
   "time": "half",
   "budget": 1,
-  "notes": "Официальный сайт sokolniki.com не открылся с проверяющей машины 13.11.2026. Цены 2026–27 не опубликованы."
+  "notes": "Официальный сайт sokolniki.com не открылся с проверяющей машины 13.11.2026. Цены 2026–27 не опубликованы.",
+  "photo": "img/places/venue-4.webp",
+  "photo_credit": "Парк «Сокольники» · Artyom Svetlov · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Sokolniki_Park_2023-05_1683984888.JPG"
  },
  {
   "city": "msk",
@@ -296,7 +305,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 1,
-  "notes": "11–12 ноября зал был закрыт. Цена на сайте отражает несколько программ: от 900 до 7 500 ₽."
+  "notes": "11–12 ноября зал был закрыт. Цена на сайте отражает несколько программ: от 900 до 7 500 ₽.",
+  "photo": "img/places/venue-6.webp",
+  "photo_credit": "Московский планетарий · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_Planetarium_01-2016.jpg"
  },
  {
   "city": "msk",
@@ -335,7 +347,10 @@
   "district": "Север",
   "time": "half",
   "budget": 2,
-  "notes": "Цены и часы на странице не извлеклись. Прежние данные «детский от 850, взрослый от 950 ₽, 9:30–20:00» без источника; budget приблизительный."
+  "notes": "Цены и часы на странице не извлеклись. Прежние данные «детский от 850, взрослый от 950 ₽, 9:30–20:00» без источника; budget приблизительный.",
+  "photo": "img/places/venue-7.webp",
+  "photo_credit": "Экспериментаниум · Барвенковский · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Experimentanium_(2021-11-21)_01.jpg"
  },
  {
   "city": "msk",
@@ -417,7 +432,10 @@
   "district": "Область",
   "time": "half",
   "budget": 2,
-  "notes": "Цены на отдельной странице, не получены."
+  "notes": "Цены на отдельной странице, не получены.",
+  "photo": "img/places/venue-9.webp",
+  "photo_credit": "Океанариум в Крокус Сити · Sergey Sebelev · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Crocus_City_Oceanarium.jpg"
  },
  {
   "city": "msk",
@@ -456,7 +474,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 1,
-  "notes": "Сайт не открылся для WebFetch (сертификат). Цены и часы не подтверждены; старые «около 1000 ₽, 9–17» без источника."
+  "notes": "Сайт не открылся для WebFetch (сертификат). Цены и часы не подтверждены; старые «около 1000 ₽, 9–17» без источника.",
+  "photo": "img/places/venue-10.webp",
+  "photo_credit": "Московский зоопарк · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_05-2017_img25_Zoo_main_entrance.jpg"
  },
  {
   "city": "msk",
@@ -497,7 +518,10 @@
   "district": "Север",
   "time": "half",
   "budget": 1,
-  "notes": "Цены в PDF-прейскуранте, не прочитаны; прежние «350–500 ₽» без подтверждения."
+  "notes": "Цены в PDF-прейскуранте, не прочитаны; прежние «350–500 ₽» без подтверждения.",
+  "photo": "img/places/venue-11.webp",
+  "photo_credit": "Музей космонавтики · Mikhail (Vokabre) Shcherbakov from Moscow, Russia · CC BY-SA 2.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Memorial_Museum_of_Space_Exploration_(%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B8%D0%BA%D0%B8)_(5586323982).jpg"
  },
  {
   "city": "msk",
@@ -581,7 +605,10 @@
   "district": "Север",
   "time": "half",
   "budget": 2,
-  "notes": "Цена за сам океанариум; сказка может быть отдельным билетом."
+  "notes": "Цена за сам океанариум; сказка может быть отдельным билетом.",
+  "photo": "img/places/venue-13.webp",
+  "photo_credit": "Москвариум на ВДНХ · Dmitry Ivanov. · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:VDNKh_Moskvarium.jpg"
  },
  {
   "city": "msk",
@@ -620,7 +647,10 @@
   "district": "Север",
   "time": "1h",
   "budget": 2,
-  "notes": "Упомянут на сайте ТРЦ, отдельной страницы с ценой и часами не найдено. Цены не подтверждены."
+  "notes": "Упомянут на сайте ТРЦ, отдельной страницы с ценой и часами не найдено. Цены не подтверждены.",
+  "photo": "img/places/venue-14.webp",
+  "photo_credit": "ТРЦ «Авиапарк», где находится Yo-Kai Land · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:AviaPark_Moscow_01-2016_img1.jpg"
  },
  {
   "city": "msk",
@@ -658,7 +688,10 @@
   "district": "Юг",
   "time": "1h",
   "budget": 0,
-  "notes": "Сайт принадлежит природному заказнику; режим и цены канатной дороги не подтверждены."
+  "notes": "Сайт принадлежит природному заказнику; режим и цены канатной дороги не подтверждены.",
+  "photo": "img/places/venue-15.webp",
+  "photo_credit": "Воробьёвы горы · Voltmetro · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%80%D0%BE%D0%B1%D1%8C%D1%91%D0%B2%D1%8B_%D0%B3%D0%BE%D1%80%D1%8B.JPG"
  },
  {
   "city": "msk",
@@ -701,7 +734,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 0,
-  "notes": "Данные за 2025–26, на 2026–27 нет. Бесплатность в статье mos.ru не указана, из других обзоров."
+  "notes": "Данные за 2025–26, на 2026–27 нет. Бесплатность в статье mos.ru не указана, из других обзоров.",
+  "photo": "img/places/venue-16.webp",
+  "photo_credit": "Фестиваль «Путешествие в Рождество» в Москве, 2017 · Официальный портал Мэра и Правительства Москвы · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Journey_into_Christmas-2017_(Moscow)_14.jpg"
  },
  {
   "city": "msk",
@@ -738,7 +774,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 3,
-  "notes": "Билет нужен каждому посетителю, включая сопровождающего. Детям до 14 лет нужен взрослый."
+  "notes": "Билет нужен каждому посетителю, включая сопровождающего. Детям до 14 лет нужен взрослый.",
+  "photo": "img/places/venue-17.webp",
+  "photo_credit": "Государственный Кремлёвский дворец · Alex Zelenko · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Russia-Moscow-State_Kremlin_Palace-2.jpg"
  },
  {
   "city": "msk",
@@ -778,7 +817,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 0,
-  "notes": "цена: вход по регистрации на сайте, условия оплаты на странице не найдены"
+  "notes": "цена: вход по регистрации на сайте, условия оплаты на странице не найдены",
+  "photo": "img/places/venue-18.webp",
+  "photo_credit": "ГЭС-2 · Юрий Д.К. · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:GES-2_at_night_-_Moscow.jpg"
  },
  {
   "city": "msk",
@@ -818,7 +860,10 @@
   "district": "Юг",
   "time": "half",
   "budget": 1,
-  "notes": "Дошкольникам вход бесплатный; цены не получены (страница цен вернула 404)."
+  "notes": "Дошкольникам вход бесплатный; цены не получены (страница цен вернула 404).",
+  "photo": "img/places/venue-19.webp",
+  "photo_credit": "Дарвиновский музей · Natalia Senatorova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%94%D0%B0%D1%80%D0%B2%D0%B8%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9._%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5._2021_18.jpg"
  },
  {
   "city": "msk",
@@ -901,7 +946,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 2,
-  "notes": "Старый адрес circusnikulin.ru не открылся; nikulincircus.ru ответил 200, содержимое не сверено. Цена и даты за 2025–26 из поиска."
+  "notes": "Старый адрес circusnikulin.ru не открылся; nikulincircus.ru ответил 200, содержимое не сверено. Цена и даты за 2025–26 из поиска.",
+  "photo": "img/places/venue-21.webp",
+  "photo_credit": "Цирк Никулина на Цветном бульваре · Voltmetro · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_%D0%9D%D0%B8%D0%BA%D1%83%D0%BB%D0%B8%D0%BD%D0%B0_%D0%BD%D0%B0_%D0%A6%D0%B2%D0%B5%D1%82%D0%BD%D0%BE%D0%BC_%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%D0%B5_04.JPG"
  },
  {
   "city": "msk",
@@ -943,7 +991,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 1,
-  "notes": "Цены 2026–27 не опубликованы, указаны 2025–26. Сайт места gum.ru открывается, страница катка не проверена."
+  "notes": "Цены 2026–27 не опубликованы, указаны 2025–26. Сайт места gum.ru открывается, страница катка не проверена.",
+  "photo": "img/places/venue-22.webp",
+  "photo_credit": "ГУМ на Красной площади · Ludvig14 · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_Gum_c13.jpg"
  },
  {
   "city": "msk",
@@ -1027,7 +1078,10 @@
   "district": "Юг",
   "time": "half",
   "budget": 1,
-  "notes": "Цены 2025–26, в январе выше. Страница катка на сайте музея не проверена; удалённость от метро по адресу, не по сайту."
+  "notes": "Цены 2025–26, в январе выше. Страница катка на сайте музея не проверена; удалённость от метро по адресу, не по сайту.",
+  "photo": "img/places/venue-24.webp",
+  "photo_credit": "Зимнее Коломенское · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Kolomenskoe_in_white_-_Dec12_-_03_snow.jpg"
  },
  {
   "city": "msk",
@@ -1068,7 +1122,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 1,
-  "notes": "Официального сайта катка не нашли, url ведёт на городской портал «Зима в Москве». Адрес и время до метро по общему знанию, не с сайта."
+  "notes": "Официального сайта катка не нашли, url ведёт на городской портал «Зима в Москве». Адрес и время до метро по общему знанию, не с сайта.",
+  "photo": "img/places/venue-25.webp",
+  "photo_credit": "Таганский парк · Akkit · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:TaganskyPark.jpg"
  },
  {
   "city": "msk",
@@ -1110,7 +1167,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 0,
-  "notes": "Данные 2025–26. Официальной страницы катка нет, url общий портал «Зима в Москве»; станции метро указаны по адресу."
+  "notes": "Данные 2025–26. Официальной страницы катка нет, url общий портал «Зима в Москве»; станции метро указаны по адресу.",
+  "photo": "img/places/venue-26.webp",
+  "photo_credit": "Вид на Болотную площадь · This photo was taken by Anton Zelenov . Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page . It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms. · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:View_to_Bolotnaya_square.jpg"
  },
  {
   "city": "msk",
@@ -1148,7 +1208,10 @@
   "district": "Запад",
   "time": "half",
   "budget": 2,
-  "notes": "Метро по адресу (не с сайта). Афишу 2026–27 надо проверить на greatcircus.ru ближе к декабрю."
+  "notes": "Метро по адресу (не с сайта). Афишу 2026–27 надо проверить на greatcircus.ru ближе к декабрю.",
+  "photo": "img/places/venue-27.webp",
+  "photo_credit": "Большой Московский цирк на проспекте Вернадского · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_Circus_at_Vernadskogo_asv2018-08.jpg"
  },
  {
   "city": "msk",
@@ -1186,7 +1249,10 @@
   "district": "Юг",
   "time": "half",
   "budget": 3,
-  "notes": "Данные только из обзора news.ru, на сайте Лужников не подтверждены; станции метро и точный адрес зала проверить."
+  "notes": "Данные только из обзора news.ru, на сайте Лужников не подтверждены; станции метро и точный адрес зала проверить.",
+  "photo": "img/places/venue-28.webp",
+  "photo_credit": "Дворец гимнастики в Лужниках · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_Luzhniki_Palace_of_Gymnastics_asv2019-09.jpg"
  },
  {
   "city": "msk",
@@ -1223,7 +1289,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 2,
-  "notes": "Страница ёлки на xxc.ru не проверена; метро по адресу."
+  "notes": "Страница ёлки на xxc.ru не проверена; метро по адресу.",
+  "photo": "img/places/venue-29.webp",
+  "photo_credit": "Храм Христа Спасителя · Юрий Д.К. · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Christ_the_Saviour_-_Moscow_2024-8.jpg"
  },
  {
   "city": "msk",
@@ -1302,7 +1371,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 2,
-  "notes": "Цены и даты не нашли (сайт отдаёт на «Мосбилет»). Метро по адресу."
+  "notes": "Цены и даты не нашли (сайт отдаёт на «Мосбилет»). Метро по адресу.",
+  "photo": "img/places/venue-31.webp",
+  "photo_credit": "Театр зверей «Уголок дедушки Дурова» · User:Simm · CC BY-SA 2.5",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Theatre_Durov.JPG"
  },
  {
   "city": "msk",
@@ -1340,7 +1412,10 @@
   "district": "ЦАО",
   "time": "eve",
   "budget": 3,
-  "notes": "Сайт отдаёт 401 для автоматических запросов, афишу не прочитали. Даты и цены надо взять вручную на bolshoi.ru. Название спектакля в сезоне 2026–27 не подтверждено."
+  "notes": "Сайт отдаёт 401 для автоматических запросов, афишу не прочитали. Даты и цены надо взять вручную на bolshoi.ru. Название спектакля в сезоне 2026–27 не подтверждено.",
+  "photo": "img/places/venue-32.webp",
+  "photo_credit": "Большой театр · DmitriyGuryanov · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow-Bolshoi-Theare-1.jpg"
  },
  {
   "city": "msk",
@@ -1383,7 +1458,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 0,
-  "notes": "Бесплатность по обзорам, на mos.ru не указана явно. Данные 2025–26."
+  "notes": "Бесплатность по обзорам, на mos.ru не указана явно. Данные 2025–26.",
+  "photo": "img/places/venue-33.webp",
+  "photo_credit": "Вид с Тверской площади · user:Shakko · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow,_B._Dmitrovka,_15_-_RGASPI_(view_from_Tverskaya)_2010s,_by_shakko_01.jpg"
  },
  {
   "city": "msk",
@@ -1553,7 +1631,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 2,
-  "notes": "На странице есть баннер «ежедневно 10–22», расходится с расписанием; метро и время пешком по адресу, не с сайта."
+  "notes": "На странице есть баннер «ежедневно 10–22», расходится с расписанием; метро и время пешком по адресу, не с сайта.",
+  "photo": "img/places/venue-37.webp",
+  "photo_credit": "Смотровая площадка PANORAMA360 · MBH · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:View_from_East_Federation_Tower_01.jpg"
  },
  {
   "city": "msk",
@@ -1592,7 +1673,10 @@
   "district": "Запад",
   "time": "half",
   "budget": 0,
-  "notes": "цена: страница /for-visitors/prices/ без цифр, проверить у кассы или на bilet.mos.ru; выходные дни не указаны"
+  "notes": "цена: страница /for-visitors/prices/ без цифр, проверить у кассы или на bilet.mos.ru; выходные дни не указаны",
+  "photo": "img/places/venue-38.webp",
+  "photo_credit": "Музей Победы · WM wm WM · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B_%D0%BD%D0%B0_%D0%9F%D0%BE%D0%BA%D0%BB%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9_%D0%B3%D0%BE%D1%80%D0%B5_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg"
  },
  {
   "city": "msk",
@@ -1631,7 +1715,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 0,
-  "notes": "часы работы на сайте не найдены; кассы закрываются за час до конца"
+  "notes": "часы работы на сайте не найдены; кассы закрываются за час до конца",
+  "photo": "img/places/venue-39.webp",
+  "photo_credit": "Музей Москвы · shakko · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Proviantskiye_sklady_08_by_shakko.jpg"
  },
  {
   "city": "msk",
@@ -1671,7 +1758,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 0,
-  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена"
+  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена",
+  "photo": "img/places/venue-40.webp",
+  "photo_credit": "Государственный исторический музей · .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Diego Delso (1974–) Alternative names Poco a poco Description Spanish free-license photographer and Wikimedian Date of birth 19 May 1974 Location of birth Alicante Authority file : Q28147777 VIAF: 3616170939435815660001 creator QS:P170,Q28147777 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Museo_Estatal_de_Historia%2C_Mosc%C3%BA%2C_Rusia%2C_2016-10-03%2C_DD_49.jpg"
  },
  {
   "city": "msk",
@@ -1750,7 +1840,10 @@
   "district": "ЦАО",
   "time": "half",
   "budget": 2,
-  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена; цены в PDF 2025–26 не прочитаны, бюджет ориентировочный"
+  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена; цены в PDF 2025–26 не прочитаны, бюджет ориентировочный",
+  "photo": "img/places/venue-42.webp",
+  "photo_credit": "Пушкинский музей · user:Ghirlandajo · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Gmii.jpg"
  },
  {
   "city": "msk",
@@ -1788,7 +1881,10 @@
   "district": "Юг",
   "time": "day",
   "budget": 1,
-  "notes": "цены ёлок и часы не проверены; бюджет ориентировочный"
+  "notes": "цены ёлок и часы не проверены; бюджет ориентировочный",
+  "photo": "img/places/venue-43.webp",
+  "photo_credit": "Музей-заповедник «Коломенское» · Ludvig14 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Kolomenskoye_LindenAlley_003_9399.jpg"
  },
  {
   "city": "msk",
@@ -1869,7 +1965,10 @@
   "district": "Восток",
   "time": "half",
   "budget": 2,
-  "notes": "цены и даты с сайта-посредника otello.ru, на dedmorozmos.ru не сверены; часы территории не указаны; от метро автобусом"
+  "notes": "цены и даты с сайта-посредника otello.ru, на dedmorozmos.ru не сверены; часы территории не указаны; от метро автобусом",
+  "photo": "img/places/venue-45.webp",
+  "photo_credit": "Усадьба Деда Мороза (Кузьминки) · AlixSaz · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%94%D0%B5%D0%B4%D0%B0_%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%B0_IMG_0412.jpg"
  },
  {
   "city": "msk",
@@ -1995,7 +2094,10 @@
   "district": "Восток",
   "time": "half",
   "budget": 0,
-  "notes": "официальность сайта не подтверждена; цены и часы не проверены"
+  "notes": "официальность сайта не подтверждена; цены и часы не проверены",
+  "photo": "img/places/venue-48.webp",
+  "photo_credit": "Измайловский парк · Euharis · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%92_%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5.JPG"
  },
  {
   "city": "msk",
@@ -2035,7 +2137,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 0,
-  "notes": "ярмарку и каток на площади берёт другой помощник; цену прогулки не сверяли со страницей"
+  "notes": "ярмарку и каток на площади берёт другой помощник; цену прогулки не сверяли со страницей",
+  "photo": "img/places/venue-49.webp",
+  "photo_credit": "Красная площадь и ГУМ · Ludvig14 · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_Gum_c13.jpg"
  },
  {
   "city": "msk",
@@ -2075,7 +2180,10 @@
   "district": "ЦАО",
   "time": "1h",
   "budget": 0,
-  "notes": "официальной страницы нет; возможное пересечение со световыми инсталляциями"
+  "notes": "официальной страницы нет; возможное пересечение со световыми инсталляциями",
+  "photo": "img/places/venue-50.webp",
+  "photo_credit": "Никольская улица · Ludvig14 · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_NikolskayaStreet_F12_%28cropped%29.jpg"
  },
  {
   "city": "msk",
@@ -2159,7 +2267,10 @@
   "district": "Область",
   "time": "day",
   "budget": 2,
-  "notes": "сайт не открылся с проверяющей машины; цена старая с туристического сайта; часы не найдены; официальный адрес сайта не подтверждён"
+  "notes": "сайт не открылся с проверяющей машины; цена старая с туристического сайта; часы не найдены; официальный адрес сайта не подтверждён",
+  "photo": "img/places/venue-52.webp",
+  "photo_credit": "Коломна: музей пастилы и «Калачная» · Vsatinet · CC0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0_2025._%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D0%BF%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D1%8B_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_3.jpg"
  },
  {
   "city": "msk",
@@ -2242,7 +2353,10 @@
   "district": "Область",
   "time": "day",
   "budget": 1,
-  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена"
+  "notes": "цена и часы не проверены по официальной странице; программа 2026–27 пока не найдена",
+  "photo": "img/places/venue-54.webp",
+  "photo_credit": "Музей-заповедник «Абрамцево» · Usadboved · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Vadimrazumov_copter_-_Abramtsevo_4.jpg"
  },
  {
   "city": "msk",
@@ -2328,7 +2442,10 @@
   "time": "half",
   "budget": 1,
   "notes": "На странице есть внутреннее противоречие по часам (общая таблица и сезонный график совпадают для зимы, 10:00–17:00). Станция метро на сайте не указана; новогодних дат нет, праздничный график перед визитом уточнить по тел. +7 499 977-91-45.",
-  "url_status": 200
+  "url_status": 200,
+  "photo": "img/places/venue-56.webp",
+  "photo_credit": "Главный ботанический сад РАН · AlixSaz · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Botanical_Garden,_Moscow.jpg"
  },
  {
   "city": "msk",
@@ -2366,7 +2483,10 @@
   "time": "half",
   "budget": 0,
   "notes": "Бесплатно только мероприятие и территория; цены отдельных музеев и мастерских (Дедушкин чердак, музей хлеба, игрушки, свечи) с сайта получить не удалось; часы «Дедушкиного чердака» 11:00–20:00 ежедневно.",
-  "url_status": 301
+  "url_status": 301,
+  "photo": "img/places/venue-57.webp",
+  "photo_credit": "Кремль в Измайлово · User:Simm · CC BY-SA 2.5",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Kremlin_in_Izmaylovo.JPG"
  },
  {
   "city": "msk",
@@ -2404,7 +2524,10 @@
   "time": "half",
   "budget": 2,
   "notes": "Цены на сайте театра не указаны (продажа через Ticketland), поэтому price пустая, budget оценочный. Расписание без годов на сайте, годы определены по дням недели. Некоторые спектакли идут на других площадках (например «Щелкунчик» в ЦКИ «Меридиан»). Добираться от метро: автобус 138 до остановки «Детский музыкальный театр».",
-  "url_status": 200
+  "url_status": 200,
+  "photo": "img/places/venue-58.webp",
+  "photo_credit": "Детский музыкальный театр имени Н. И. Сац · El Pantera · CC BY-SA 2.5",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Theater-p1030379.jpg"
  },
  {
   "city": "msk",
@@ -2444,7 +2567,10 @@
   "time": "half",
   "budget": 1,
   "notes": "Станция метро на сайте не указана. Новогодние детские программы не нашлись; дети 7–17 лет идут по льготному билету.",
-  "url_status": 301
+  "url_status": 301,
+  "photo": "img/places/venue-59.webp",
+  "photo_credit": "Еврейский музей и центр толерантности · Ludvig14 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_BakhmetevskyGarage_191_8187.jpg"
  },
  {
   "city": "msk",
@@ -2526,7 +2652,10 @@
   "time": "1h",
   "budget": 1,
   "notes": "Новогодняя детская программа не найдена. Метро на сайте не указано: станция Кутузовская по адресу очевидна, расстояние пешком не проверено.",
-  "url_status": 200
+  "url_status": 200,
+  "photo": "img/places/venue-61.webp",
+  "photo_credit": "Музей-панорама «Бородинская битва» · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Panorama-Museum_of_the_Battle_of_Borodino.jpg"
  },
  {
   "city": "spb",
@@ -2615,7 +2744,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 1,
-  "notes": "Городская ярмарка проходит на Манежной, Дворцовой и Московской площадях. Вход свободный."
+  "notes": "Городская ярмарка проходит на Манежной, Дворцовой и Московской площадях. Вход свободный.",
+  "photo": "img/places/venue-63.webp",
+  "photo_credit": "Новогодняя ёлка на Манежной площади, архивный кадр · Ninara · CC BY 2.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:New_Year_tree_on_Manezhnaya_Square_-_SPB.jpg"
  },
  {
   "city": "spb",
@@ -2657,7 +2789,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 1,
-  "notes": "На странице написано, что продажа билетов откроется позже. Метро на сайте не указано (Адмиралтейская — по адресу). Детям до 3 лет на лёд нельзя. Прокат отдельно, цена не указана."
+  "notes": "На странице написано, что продажа билетов откроется позже. Метро на сайте не указано (Адмиралтейская — по адресу). Детям до 3 лет на лёд нельзя. Прокат отдельно, цена не указана.",
+  "photo": "img/places/venue-64.webp",
+  "photo_credit": "Остров Новая Голландия · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:New_Holland_SPB_(img3).jpg"
  },
  {
   "city": "spb",
@@ -2743,7 +2878,10 @@
   "district": "Петроградка",
   "time": "half",
   "budget": 1,
-  "notes": "Ярмарки и новогодней программы 2025–26 и 2026–27 не нашёл. Ближайшие события на сайте: выставка «Стекольная сессия» до 13.12.2026, экскурсии «Елагиноостровские интерьеры» 15.11–05.12.2026. Пешком от метро далеко, время не указано."
+  "notes": "Ярмарки и новогодней программы 2025–26 и 2026–27 не нашёл. Ближайшие события на сайте: выставка «Стекольная сессия» до 13.12.2026, экскурсии «Елагиноостровские интерьеры» 15.11–05.12.2026. Пешком от метро далеко, время не указано.",
+  "photo": "img/places/venue-66.webp",
+  "photo_credit": "Елагин остров · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Spb_06-2017_img38_Elagin_Island.jpg"
  },
  {
   "city": "spb",
@@ -2829,7 +2967,10 @@
   "district": "Петроградка",
   "time": "half",
   "budget": 0,
-  "notes": "Официальный сайт музея-заповедника не проверен, дана афиша kp.ru. Музеи крепости по билетам, цены не искал. Мастер-классы 2025–26: 25–27 дек и 4–6 янв. | url заменён на сайт музея (spbmuseum.ru); ярмарка на нём не анонсирована. Единый билет музея: взрослые 1500 ₽, учащиеся РФ 800 ₽, пенсионеры РФ 700 ₽ (https://spbmuseum.ru/themuseum/visitors/cost.php)."
+  "notes": "Официальный сайт музея-заповедника не проверен, дана афиша kp.ru. Музеи крепости по билетам, цены не искал. Мастер-классы 2025–26: 25–27 дек и 4–6 янв. | url заменён на сайт музея (spbmuseum.ru); ярмарка на нём не анонсирована. Единый билет музея: взрослые 1500 ₽, учащиеся РФ 800 ₽, пенсионеры РФ 700 ₽ (https://spbmuseum.ru/themuseum/visitors/cost.php).",
+  "photo": "img/places/venue-68.webp",
+  "photo_credit": "Петропавловская крепость · Godot13 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Peter_and_Paul_Fortress_02.jpg"
  },
  {
   "city": "spb",
@@ -2914,7 +3055,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 2,
-  "notes": "grandmaket.ru не открылся (000); рабочий домен grandmaket.com. Старая цена 690 ₽ не подтверждена, убрана. Агрегатор указывал «от 980 ₽» (Яндекс Карты), не источник."
+  "notes": "grandmaket.ru не открылся (000); рабочий домен grandmaket.com. Старая цена 690 ₽ не подтверждена, убрана. Агрегатор указывал «от 980 ₽» (Яндекс Карты), не источник.",
+  "photo": "img/places/venue-70.webp",
+  "photo_credit": "Гранд Макет Россия · Grandmaket · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:GM_building.jpg"
  },
  {
   "city": "spb",
@@ -2954,7 +3098,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 1,
-  "notes": "Цена на странице общая, на конкретные сеансы может отличаться. Год новогодних сеансов не указан."
+  "notes": "Цена на странице общая, на конкретные сеансы может отличаться. Год новогодних сеансов не указан.",
+  "photo": "img/places/venue-71.webp",
+  "photo_credit": "Исторический газгольдер на Обводном канале · Vitold Muratov · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Petersburg_German_architects_108.jpg"
  },
  {
   "city": "spb",
@@ -2996,7 +3143,10 @@
   "district": "Петроградка",
   "time": "half",
   "budget": 1,
-  "notes": "Цена 600–900 ₽ по афише kp.ru, не с официального сайта. Билеты на сайте продаются в разделе «Купить билет». Детей до 4 лет на экскурсии не допускают."
+  "notes": "Цена 600–900 ₽ по афише kp.ru, не с официального сайта. Билеты на сайте продаются в разделе «Купить билет». Детей до 4 лет на экскурсии не допускают.",
+  "photo": "img/places/venue-72.webp",
+  "photo_credit": "Ботанический сад Петра Великого · Anastasiya Lvova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%D0%9F%D0%B5%D1%82%D1%80%D0%B0_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B3%D0%BE_(%D1%81%D1%83%D0%B1%D1%82%D1%80%D0%BE%D0%BF%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82)_03.jpg"
  },
  {
   "city": "spb",
@@ -3038,7 +3188,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 1,
-  "notes": "Официальный сайт не найден (aquariumspb.ru продаётся, не океанариум). Цена и часы только по справочнику, год не указан. Показы: тюлени 11:30 и 17:30, выдры 15:00, акулы 19:00, кроме понедельника (тот же источник)."
+  "notes": "Официальный сайт не найден (aquariumspb.ru продаётся, не океанариум). Цена и часы только по справочнику, год не указан. Показы: тюлени 11:30 и 17:30, выдры 15:00, акулы 19:00, кроме понедельника (тот же источник).",
+  "photo": "img/places/venue-73.webp",
+  "photo_credit": "Санкт-Петербургский океанариум · Obakeneko · CC BY 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Oceanarium.jpg"
  },
  {
   "city": "spb",
@@ -3281,7 +3434,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 1,
-  "notes": "Спектакли, как указано на сайте, для детей от 4 лет. Разбор категорий цен потерян в тексте страницы, диапазон приблизительный."
+  "notes": "Спектакли, как указано на сайте, для детей от 4 лет. Разбор категорий цен потерян в тексте страницы, диапазон приблизительный.",
+  "photo": "img/places/venue-79.webp",
+  "photo_credit": "Театр марионеток Деммени · GAlexandrova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:6481.2._Cheburashka_and_Crocodile_Gena.jpg"
  },
  {
   "city": "spb",
@@ -3321,7 +3477,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 1,
-  "notes": "Официальный сайт 15kop.ru; цена на странице не указана, билеты на отдельной странице продажи. Экскурсия включена в билет, каждый час с 12:00."
+  "notes": "Официальный сайт 15kop.ru; цена на странице не указана, билеты на отдельной странице продажи. Экскурсия включена в билет, каждый час с 12:00.",
+  "photo": "img/places/venue-80.webp",
+  "photo_credit": "Музей советских игровых автоматов · Museum of Soviet Arcade Machines · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:MoSAM_in_St.Petersburg_(sea_battle_left).jpg"
  },
  {
   "city": "spb",
@@ -3403,7 +3562,10 @@
   "district": "Васильевский",
   "time": "1h",
   "budget": 1,
-  "notes": "На странице указан сезон 2026 года (янв–мар), 2026–27 нет. Звёздочка у вторых цен не расшифрована, вероятно льготные. В старых данных «лазерный каток» — в тексте сайта лишь упоминание лазерных эффектов."
+  "notes": "На странице указан сезон 2026 года (янв–мар), 2026–27 нет. Звёздочка у вторых цен не расшифрована, вероятно льготные. В старых данных «лазерный каток» — в тексте сайта лишь упоминание лазерных эффектов.",
+  "photo": "img/places/venue-82.webp",
+  "photo_credit": "Культурный квартал «Брусницын» · Anastasiya Lvova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB_%D0%91%D1%80%D1%83%D1%81%D0%BD%D0%B8%D1%86%D1%8B%D0%BD_12.jpg"
  },
  {
   "city": "spb",
@@ -3482,7 +3644,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 2,
-  "notes": "annenkirche.com без www отдаёт 403 с проверяющей машины, www.annenkirche.com 200. Часы меняются изо дня в день."
+  "notes": "annenkirche.com без www отдаёт 403 с проверяющей машины, www.annenkirche.com 200. Часы меняются изо дня в день.",
+  "photo": "img/places/venue-84.webp",
+  "photo_credit": "Анненкирхе · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Spb_Furshtatskaya_StAnne_Church_asv2019-09.jpg"
  },
  {
   "city": "spb",
@@ -3519,7 +3684,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 2,
-  "notes": "Цена из афиши kp.ru, концерты организуют разные агентства, цены различаются. На сайте церкви концерты в разделе «Концерты на большом органе»."
+  "notes": "Цена из афиши kp.ru, концерты организуют разные агентства, цены различаются. На сайте церкви концерты в разделе «Концерты на большом органе».",
+  "photo": "img/places/venue-85.webp",
+  "photo_credit": "Петрикирхе · Александровы АГ · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:0762Aa._Lutheran_Church_of_St._Peter_in_St._Petersburg.jpg"
  },
  {
   "city": "spb",
@@ -3554,7 +3722,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 0,
-  "notes": "Официальный сайт не найден, часы не подтверждены. Свободный вход в магазин — по характеру места, источник это не уточняет."
+  "notes": "Официальный сайт не найден, часы не подтверждены. Свободный вход в магазин — по характеру места, источник это не уточняет.",
+  "photo": "img/places/venue-86.webp",
+  "photo_credit": "Елисеевский магазин · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Eliseevs%27_House_SPB_01.jpg"
  },
  {
   "city": "spb",
@@ -3595,7 +3766,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 0,
-  "notes": "Адрес исправлен: в старых данных был Невский, 20, по справочникам Дом книги — Невский, 28. Часы не нашёл. Телефон +7 812 667-84-27."
+  "notes": "Адрес исправлен: в старых данных был Невский, 20, по справочникам Дом книги — Невский, 28. Часы не нашёл. Телефон +7 812 667-84-27.",
+  "photo": "img/places/venue-87.webp",
+  "photo_credit": "Дом книги (дом Зингера) · Nikolai Bulykin · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_28.jpg"
  },
  {
   "city": "spb",
@@ -3634,7 +3808,10 @@
   "district": "Центр",
   "time": "eve",
   "budget": 3,
-  "notes": "Афишу сайта с этой машины не прочитал (страница с проверкой безопасности). Даты и цены вписать вручную по сайту. Метро: Садовая / Сенная площадь / Спасская, пешком 15–20 минут."
+  "notes": "Афишу сайта с этой машины не прочитал (страница с проверкой безопасности). Даты и цены вписать вручную по сайту. Метро: Садовая / Сенная площадь / Спасская, пешком 15–20 минут.",
+  "photo": "img/places/venue-88.webp",
+  "photo_credit": "Фасад Мариинского театра · .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Nikolai Bulykin (1992–) Alternative names Красный Description Russian Wikimedian Date of birth 7 September 1992 Location of birth Saint Petersburg Authority file : Q99741741 creator QS:P170,Q99741741 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%9C%D0%B0%D1%80%D0%B8%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80%2C_%D1%84%D0%B0%D1%81%D0%B0%D0%B4_%28edited_version%29.jpg"
  },
  {
   "city": "spb",
@@ -3672,7 +3849,10 @@
   "district": "Васильевский",
   "time": "half",
   "budget": 2,
-  "notes": "Старый диапазон 500–1 250 ₽ с сайта не подтвердился, убран. Метро Горный институт, но до музея пешком далеко. | Цены на 13.11.2026 по странице /ru/visit; в кассе возрастные цены."
+  "notes": "Старый диапазон 500–1 250 ₽ с сайта не подтвердился, убран. Метро Горный институт, но до музея пешком далеко. | Цены на 13.11.2026 по странице /ru/visit; в кассе возрастные цены.",
+  "photo": "img/places/venue-89.webp",
+  "photo_credit": "Эрарта · Erarta · CC BY 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%81%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0_%D0%AD%D1%80%D0%B0%D1%80%D1%82%D0%B0.jpg"
  },
  {
   "city": "spb",
@@ -3756,7 +3936,10 @@
   "district": "Петроградка",
   "time": "half",
   "budget": 2,
-  "notes": "Тариф 700 ₽ — особый (по документу), не базовый билет. Метро Беговая, до парка далеко. Телефон +7 812 777-72-73."
+  "notes": "Тариф 700 ₽ — особый (по документу), не базовый билет. Метро Беговая, до парка далеко. Телефон +7 812 777-72-73.",
+  "photo": "img/places/venue-91.webp",
+  "photo_credit": "Здание комплекса «Питерлэнд» · Александровы АГ · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:0775Fb._St._Petersburg._View_of_the_Piterland_shopping_center.jpg"
  },
  {
   "city": "spb",
@@ -3795,7 +3978,10 @@
   "district": "Пригороды",
   "time": "day",
   "budget": 2,
-  "notes": "Адрес исправлен по сайту. Метро нет, добираться на авто. Часы противоречат друг другу. Телефон +7 812 389-29-99."
+  "notes": "Адрес исправлен по сайту. Метро нет, добираться на авто. Часы противоречат друг другу. Телефон +7 812 389-29-99.",
+  "photo": "img/places/venue-92.webp",
+  "photo_credit": "Охта Парк с колеса обозрения · Borealex · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%85%D1%82%D0%B0_%D0%9F%D0%B0%D1%80%D0%BA_(%D0%B2%D0%B8%D0%B4_%D1%81_%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%B0_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F).jpg"
  },
  {
   "city": "spb",
@@ -3836,7 +4022,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 2,
-  "notes": "Домен hermitagemuseum.org работает (200, с -k; в обычном режиме возможна ошибка сертификата). На сайте цена Главного комплекса записана как «1200-500 рублей»: нижняя цифра не расшифрована, льготные категории смотреть в «О посещении». Новогодняя программа не найдена."
+  "notes": "Домен hermitagemuseum.org работает (200, с -k; в обычном режиме возможна ошибка сертификата). На сайте цена Главного комплекса записана как «1200-500 рублей»: нижняя цифра не расшифрована, льготные категории смотреть в «О посещении». Новогодняя программа не найдена.",
+  "photo": "img/places/venue-93.webp",
+  "photo_credit": "Эрмитаж · Ivan Smelov · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%BE%D1%81%D0%B5%D0%BD%D1%8C%D1%8E.jpg"
  },
  {
   "city": "spb",
@@ -3876,7 +4065,10 @@
   "district": "Центр",
   "time": "half",
   "budget": 2,
-  "notes": "цены не найдены; новогодняя программа не анонсирована; детский раздел rusmuseum.ru/sites/rusmuseumkids/"
+  "notes": "цены не найдены; новогодняя программа не анонсирована; детский раздел rusmuseum.ru/sites/rusmuseumkids/",
+  "photo": "img/places/venue-94.webp",
+  "photo_credit": "Русский музей, Михайловский дворец · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Spb_06-2012_MichaelPalace.jpg"
  },
  {
   "city": "spb",
@@ -4084,7 +4276,10 @@
   "district": "Пригороды",
   "time": "day",
   "budget": 1,
-  "notes": "pavlovskmuseum.ru отвечает 200, но страница «Домен не прилинкован ни к одной из дирекций», то есть домен не рабочий. Верный адрес найти не удалось (pavlovsk-palace.ru, pavlovsk.spb.ru не открываются). Цены и часы не проверены."
+  "notes": "pavlovskmuseum.ru отвечает 200, но страница «Домен не прилинкован ни к одной из дирекций», то есть домен не рабочий. Верный адрес найти не удалось (pavlovsk-palace.ru, pavlovsk.spb.ru не открываются). Цены и часы не проверены.",
+  "photo": "img/places/venue-99.webp",
+  "photo_credit": "Павловск, дворец и парк · Florstein (Telegram:WikiPhoto.Space) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Pavlovsky_Palace_01.jpg"
  },
  {
   "city": "spb",
@@ -4125,7 +4320,10 @@
   "district": "Пригороды",
   "time": "day",
   "budget": 1,
-  "notes": "цена ёлки отдельно не найдена; 1 декабря санитарный день"
+  "notes": "цена ёлки отдельно не найдена; 1 декабря санитарный день",
+  "photo": "img/places/venue-100.webp",
+  "photo_credit": "Гатчинский дворец · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Gatchina_Palace,_Southern_facade.jpg"
  },
  {
   "city": "spb",
@@ -4164,7 +4362,10 @@
   "district": "Центр",
   "time": "1h",
   "budget": 1,
-  "notes": "Данные с официального сайта cathedral.ru (прежние страницы давали 404, новые — /ru/visitors/prices и /ru/visitors/time). Строка про выходной обрезана при чтении, проверьте перед публикацией. Музей-собор отдельно: 10:00–18:00, выходной среда."
+  "notes": "Данные с официального сайта cathedral.ru (прежние страницы давали 404, новые — /ru/visitors/prices и /ru/visitors/time). Строка про выходной обрезана при чтении, проверьте перед публикацией. Музей-собор отдельно: 10:00–18:00, выходной среда.",
+  "photo": "img/places/venue-101.webp",
+  "photo_credit": "Колоннада Исаакиевского собора · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Saint_Isaac%27s_Cathedral_in_SPB.jpeg"
  },
  {
   "city": "spb",
@@ -4420,7 +4621,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-107.webp",
+  "photo_credit": "Музей истории «Лефортово» · Mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%9B%D0%B5%D1%84%D0%BE%D1%80%D1%82%D0%BE%D0%B2%D0%BE..jpg"
  },
  {
   "city": "msk",
@@ -4462,7 +4666,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-108.webp",
+  "photo_credit": "Центр Гиляровского · Ulaisaeva · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D0%BD%D1%82%D1%80_%D0%93%D0%B8%D0%BB%D1%8F%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE,_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0,_%D0%A1%D1%82%D0%BE%D0%BB%D0%B5%D1%88%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2_%D0%BF%D0%B5%D1%80.,_9_5.jpg"
  },
  {
   "city": "msk",
@@ -4504,7 +4711,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-109.webp",
+  "photo_credit": "Музей «Садовое кольцо» · Zakomarin · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%A1%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D0%B5_%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE._%D0%9F%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F.jpg"
  },
  {
   "city": "msk",
@@ -4546,7 +4756,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-110.webp",
+  "photo_credit": "Музей Зеленограда · This file comes from the official website of the Government of Moscow or one of its departments and is copyrighted. This file is licenced under the Creative Commons Attribution 4.0 Licence. The text of permission is available here ; a link to this or similar text is usually provided at the bottom of the page, the permission text may also be present as a pop-up window to the icon . In short: you are free to distribute and modify the file as long as you attribute Mos.ru (if copying information onto an Internet site this must be an interactive link). · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%BE-%D0%BA%D1%80%D0%B0%D0%B5%D0%B2%D0%B5%D0%B4%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9._%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82_%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D0%B8.jpg"
  },
  {
   "city": "msk",
@@ -4630,7 +4843,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-112.webp",
+  "photo_credit": "Музей «Кутузовская изба» · Ludvig14 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_KutuzovskayaIzba_4927.jpg"
  },
  {
   "city": "msk",
@@ -4672,7 +4888,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-113.webp",
+  "photo_credit": "Дом-музей Сергея Королёва · Andreykor · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%91%D0%B2%D0%B0_2.JPG"
  },
  {
   "city": "msk",
@@ -4714,7 +4933,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-114.webp",
+  "photo_credit": "Центральный выставочный зал «Манеж» · Bernt Rostad uploaded and derivative work: MrPanyGoff · CC BY 2.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_Manege_-_2.jpg"
  },
  {
   "city": "msk",
@@ -4756,7 +4978,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-115.webp",
+  "photo_credit": "Галерея Ильи Глазунова · Alexxx1979 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow._Ilya_Glazunov_Art_Gallery_P4121716_2600.jpg"
  },
  {
   "city": "msk",
@@ -4840,7 +5065,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-117.webp",
+  "photo_credit": "Музей русского лубка и наивного искусства · Лапоть · CC0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Lubok_printing_block_2_-_Museum_of_Russian_Lubok_and_Naive_Art.jpg"
  },
  {
   "city": "msk",
@@ -4882,7 +5110,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-118.webp",
+  "photo_credit": "Московский музей современного искусства на Петровке · Тулип · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0,_%D1%83%D0%BB._%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0,_25.jpg"
  },
  {
   "city": "msk",
@@ -4924,7 +5155,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-119.webp",
+  "photo_credit": "Московский музей современного искусства на Гоголевском · Книжная пыль · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%A6%D1%83%D1%80%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0-%D0%9D%D0%B0%D1%80%D1%8B%D1%88%D0%BA%D0%B8%D0%BD%D1%8B%D1%85_%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1-%D1%80_10.jpg"
  },
  {
   "city": "msk",
@@ -4966,7 +5200,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-120.webp",
+  "photo_credit": "Музей-мастерская Д. А. Налбандяна · Svetlov Artem · CC0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow,_Tverskaya_8_2007-05.jpg"
  },
  {
   "city": "msk",
@@ -5008,7 +5245,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-121.webp",
+  "photo_credit": "Музей Вадима Сидура · пресс-служба Правительства Москвы · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%92%D0%B0%D0%B4%D0%B8%D0%BC%D0%B0_%D0%A1%D0%B8%D0%B4%D1%83%D1%80%D0%B0.jpg"
  },
  {
   "city": "msk",
@@ -5092,7 +5332,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-123.webp",
+  "photo_credit": "Государственный музей А. С. Пушкина · Ulaisaeva · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%90.%D0%A1._%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_5.jpg"
  },
  {
   "city": "msk",
@@ -5179,7 +5422,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-125.webp",
+  "photo_credit": "Мемориальная квартира Андрея Белого · NVO · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow%2C_Arbat_55.jpg"
  },
  {
   "city": "msk",
@@ -5221,7 +5467,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-126.webp",
+  "photo_credit": "Музей И. С. Тургенева · Shakko · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Turgenev%27s_museum_at_Ostozhenka_(2013)_by_shakko_02.jpg"
  },
  {
   "city": "msk",
@@ -5263,7 +5512,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-127.webp",
+  "photo_credit": "Дом В. Л. Пушкина · Retired electrician · CC0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Staraya_Basmannaya_36_July_2009_01(DXO).jpg"
  },
  {
   "city": "msk",
@@ -5305,7 +5557,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-128.webp",
+  "photo_credit": "Музей Владимира Высоцкого · NVO · CC BY 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow,_Vysotsky_museum_(1).jpg"
  },
  {
   "city": "msk",
@@ -5347,7 +5602,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-129.webp",
+  "photo_credit": "Галерея Александра Шилова · Елизавета Борисовна Донецкая, зав сектором музея Московская государственная картинная галерея А.Шилова · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D1%82%D0%BE_%D0%B3%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F_%D0%A8%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0.jpg"
  },
  {
   "city": "msk",
@@ -5479,7 +5737,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-132.webp",
+  "photo_credit": "Дом-музей Марины Цветаевой · Kotofey2016 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D1%80%D0%B8%D0%BD%D1%8B_%D0%A6%D0%B2%D0%B5%D1%82%D0%B0%D0%B5%D0%B2%D0%BE%D0%B9._%D0%AD%D0%BA%D1%81%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D0%B8%D1%8F.jpg"
  },
  {
   "city": "msk",
@@ -5521,7 +5782,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-133.webp",
+  "photo_credit": "Музей К. Г. Паустовского · Villentretenmert · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D1%81%D0%B0%D0%B4%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0_%22%D0%A1%D0%B5%D1%80%D0%B0%D1%8F_%D0%B4%D0%B0%D1%87%D0%B0%22.jpg"
  },
  {
   "city": "msk",
@@ -5563,7 +5827,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-134.webp",
+  "photo_credit": "Дом-музей С. А. Есенина · Ulaisaeva · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%95%D1%81%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0_14.jpg"
  },
  {
   "city": "msk",
@@ -5605,7 +5872,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-135.webp",
+  "photo_credit": "Мемориальный музей А. Н. Скрябина · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_BNikolopeskovsky11_asv2018-09.jpg"
  },
  {
   "city": "msk",
@@ -5647,7 +5917,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-136.webp",
+  "photo_credit": "Музей русской гармоники А. Мирека · Здравствуйте! · CC0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B0_%D0%9C%D1%83%D0%B7%D0%B5%D1%8F_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D0%B0%D1%80%D0%BC%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8_%D0%90._%D0%9C%D0%B8%D1%80%D0%B5%D0%BA%D0%B0.JPG"
  },
  {
   "city": "msk",
@@ -5689,7 +5962,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-137.webp",
+  "photo_credit": "Музей М. А. Булгакова · Екатерина Борисова · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Bulgakov_museum.JPG"
  },
  {
   "city": "msk",
@@ -5731,7 +6007,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-138.webp",
+  "photo_credit": "Усадьба «Люблино» · NVO · CC BY 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow,_Lyublino_Palace_1.jpg"
  },
  {
   "city": "msk",
@@ -5773,7 +6052,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-139.webp",
+  "photo_credit": "Дом Н. В. Гоголя · Shakko · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Dom_Gogolya,_Nikitskiy_blv,_back_view_(winter,_2013)_by_shakko_01.jpg"
  },
  {
   "city": "msk",
@@ -5815,7 +6097,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-140.webp",
+  "photo_credit": "Музей обороны Москвы · Artyom Svetlov · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_Museum_of_the_Defence_of_Moscow_2013-08_1377451116.JPG"
  },
  {
   "city": "msk",
@@ -5857,7 +6142,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-141.webp",
+  "photo_credit": "Главный вход в Парк Горького в период работ, июнь 2026 · Retired electrician · CC0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow,_Gorky_Park_portal,_big_dig,_June_2026_54.jpg"
  },
  {
   "city": "msk",
@@ -5899,7 +6187,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-142.webp",
+  "photo_credit": "Дом Русского зарубежья имени Солженицына · Aleksandr Veprev · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D1%80%D1%83%D0%B1%D0%B5%D0%B6%D1%8C%D1%8F.jpg"
  },
  {
   "city": "msk",
@@ -5941,7 +6232,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-143.webp",
+  "photo_credit": "Музей-квартира А. И. Солженицына · Источник фотографии — mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Kvartira_Alexandra_Solzhenitsyna.JPG"
  },
  {
   "city": "msk",
@@ -5983,7 +6277,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-144.webp",
+  "photo_credit": "Галерея «ЗДЕСЬ на Таганке» · Gennady Grachev from Moscow, Russia · CC BY 2.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow,_Taganskaya_Street_31_(2).jpg"
  },
  {
   "city": "msk",
@@ -6067,7 +6364,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-146.webp",
+  "photo_credit": "«Медуза Горгона» Антона Чиркова, 1935. Из архивной выставки галереи · Антон Николаевич Чирков (1902—1946) · Public domain",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:1935-Anton-Chirkov-Medusa-Gargona.jpg"
  },
  {
   "city": "msk",
@@ -6151,7 +6451,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-148.webp",
+  "photo_credit": "Галерея «Беляево» · Андрей Романенко · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Belyaevo_art_gallery_in_Moscow.jpg"
  },
  {
   "city": "msk",
@@ -6193,7 +6496,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/guide-1.webp",
+  "photo_credit": "Парк «Зарядье», где находится Подземный музей · mos.ru · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Zaryadye25.jpg"
  },
  {
   "city": "msk",
@@ -6235,7 +6541,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-150.webp",
+  "photo_credit": "Музей «Старый Английский двор» · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Zaryadye_Park_Moscow_img06_asv2018-01.jpg"
  },
  {
   "city": "msk",
@@ -6277,7 +6586,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-151.webp",
+  "photo_credit": "Центр «Космонавтика и авиация» · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_VDNKh_Space_Pavilion_asv2018-08_img2.jpg"
  },
  {
   "city": "msk",
@@ -6319,7 +6631,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-152.webp",
+  "photo_credit": "Центр славянской письменности «Слово» · Olga-lisenkova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD_58_%D0%92%D0%94%D0%9D%D0%A5.jpg"
  },
  {
   "city": "msk",
@@ -6361,7 +6676,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-153.webp",
+  "photo_credit": "Музей криптографии · Leokand · CC0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Cryptography_Museum_in_Moscow.jpg"
  },
  {
   "city": "msk",
@@ -6403,7 +6721,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-154.webp",
+  "photo_credit": "Музей «Огни Москвы» · Николай Аввакумов · CC BY 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%22%D0%9E%D0%B3%D0%BD%D0%B8_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%8B%22.jpg"
  },
  {
   "city": "msk",
@@ -6443,7 +6764,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-155.webp",
+  "photo_credit": "Серебряный бор · A.Savin · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Serebryany_Bor_Moscow_-_Landscape_Park.jpg"
  },
  {
   "city": "msk",
@@ -6483,7 +6807,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-156.webp",
+  "photo_credit": "Парк «Фили» · Parkfili · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D0%A4%D0%B8%D0%BB%D0%B8.jpg"
  },
  {
   "city": "msk",
@@ -6609,7 +6936,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-159.webp",
+  "photo_credit": "Парк Северного речного вокзала · Muscovite20 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BA_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D0%B5%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg"
  },
  {
   "city": "msk",
@@ -6649,7 +6979,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-160.webp",
+  "photo_credit": "Тюфелева роща · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow_Tyufeleva_Grove_asv2018-08_img3.jpg"
  },
  {
   "city": "msk",
@@ -6689,7 +7022,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-161.webp",
+  "photo_credit": "Парк «Красная Пресня» · Akkit · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:The_main_entrance_of_Krasnaya_Presnya_Park.JPG"
  },
  {
   "city": "msk",
@@ -6772,7 +7108,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-163.webp",
+  "photo_credit": "Лосиный остров · Горбунова М.С. · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:December_in_Losiny_Ostrov_6.jpg"
  },
  {
   "city": "spb",
@@ -6814,7 +7153,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-164.webp",
+  "photo_credit": "Исаакиевский собор · Florstein (Telegram:WikiPhoto.Space) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Saint_Isaac%27s_Cathedral_in_SPB.jpeg"
  },
  {
   "city": "spb",
@@ -6899,7 +7241,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-166.webp",
+  "photo_credit": "Александринский театр · Florstein (Telegram:WikiPhoto.Space) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Alexandrinsky_Theatre.jpg"
  },
  {
   "city": "spb",
@@ -6984,7 +7329,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-168.webp",
+  "photo_credit": "Здание Двенадцати коллегий · Александровы АГ · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:0434Hb._St._Petersburg_State_University._Building_of_Twelve_Collegiums.jpg"
  },
  {
   "city": "spb",
@@ -7026,7 +7374,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-169.webp",
+  "photo_credit": "Шереметевский дворец — Музей музыки · A.Savin · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Spb_06-2012_Sheremetev_Palace_at_Fontanka.jpg"
  },
  {
   "city": "spb",
@@ -7068,7 +7419,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-170.webp",
+  "photo_credit": "Центральный музей связи имени Попова · Florstein (Telegram:WikiPhoto.Space) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Central_Telecommunications_Museum.jpg"
  },
  {
   "city": "spb",
@@ -7196,7 +7550,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-173.webp",
+  "photo_credit": "Площадь Искусств · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Spb_06-2017_img22_Arts_Square.jpg"
  },
  {
   "city": "spb",
@@ -7236,7 +7593,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-174.webp",
+  "photo_credit": "Стрелка Васильевского острова · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Spb_06-2017_img01_Spit_of_Vasilievsky_Island.jpg"
  },
  {
   "city": "spb",
@@ -7276,7 +7636,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-175.webp",
+  "photo_credit": "Марсово поле · Godot13 · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Field_of_Mars.jpg"
  },
  {
   "city": "spb",
@@ -7363,7 +7726,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-177.webp",
+  "photo_credit": "Здание Санкт-Петербургского государственного университета · Aniacra · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A1.-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_%D0%98%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B8%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_2.jpg"
  },
  {
   "city": "spb",
@@ -7405,7 +7771,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-178.webp",
+  "photo_credit": "Кинотеатр «Аврора» · Shakko · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Aurora_cinema_02_-_interior_(2019)_by_shakko.jpg"
  },
  {
   "city": "spb",
@@ -7447,7 +7816,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-179.webp",
+  "photo_credit": "Концертный зал Музыкального театра имени Шаляпина · Игорь Гордеев · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F,_56,_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%98%D0%B8%D1%81%D1%83%D1%81%D0%B0_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0._%D0%9B%D0%B8%D1%86%D0%B5%D0%B2%D0%BE%D0%B9_%D1%84%D0%B0%D1%81%D0%B0%D0%B4_1.jpg"
  },
  {
   "city": "spb",
@@ -7531,7 +7903,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-181.webp",
+  "photo_credit": "Здание на углу Мучного переулка, 2 · GAlexandrova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:St._Petersburg._Muchnoy_lane_2.JPG"
  },
  {
   "city": "spb",
@@ -7573,7 +7948,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-182.webp",
+  "photo_credit": "Музей художественного стекла на Елагином острове · GAlexandrova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:2260._%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D1%82%D0%B5%D0%BA%D0%BB%D0%B0.jpg"
  },
  {
   "city": "spb",
@@ -7615,7 +7993,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-183.webp",
+  "photo_credit": "Историко-литературный музей города Пушкина · Peterburg23 · CC BY 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Muziy_SPb_2010_3342.jpg"
  },
  {
   "city": "spb",
@@ -7657,7 +8038,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-184.webp",
+  "photo_credit": "Кронштадтский морской музей · MelnikovI · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Kronstadt_Naval_Museum.jpg"
  },
  {
   "city": "spb",
@@ -7699,7 +8083,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-185.webp",
+  "photo_credit": "Музей русской сказки «За лесами, за горами» · Екатерина Борисова · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_61_08.jpg"
  },
  {
   "city": "spb",
@@ -7741,7 +8128,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-186.webp",
+  "photo_credit": "Музей-макет «Эпохи» · Надежда Пивоварова · CC BY-SA 3.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%B4._3.jpg"
  },
  {
   "city": "spb",
@@ -7783,7 +8173,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-187.webp",
+  "photo_credit": "Музей-макет «Петровская Акватория» · Dinamik · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Petrovskaya_akvatoriya_-_2026-05-02m.jpg"
  },
  {
   "city": "spb",
@@ -7823,7 +8216,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-188.webp",
+  "photo_credit": "Площадь Восстания · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Vosstaniya_Square_SPB_01.jpg"
  },
  {
   "city": "spb",
@@ -7906,7 +8302,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-190.webp",
+  "photo_credit": "Ростральные колонны · A.Savin · FAL",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Spb_06-2017_img03_Spit_of_Vasilievsky_Island.jpg"
  },
  {
   "city": "spb",
@@ -7946,7 +8345,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-191.webp",
+  "photo_credit": "Александровская колонна · W. Bulach · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:00_0047_Alexander_Column_on_Palace_Square_in_Saint_Petersburg.jpg"
  },
  {
   "city": "spb",
@@ -7988,7 +8390,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-192.webp",
+  "photo_credit": "Монумент героическим защитникам Ленинграда · SadPetzl · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Monument_to_the_Heroic_Defenders_of_Leningrad_on_Victory_Square_(Saint_Petersburg)_aerial3.jpg"
  },
  {
   "city": "spb",
@@ -8030,7 +8435,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-193.webp",
+  "photo_credit": "Ледовый дворец, в котором расположена выставка · Grigorius m · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B4%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_2019.jpg"
  },
  {
   "city": "spb",
@@ -8072,7 +8480,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-194.webp",
+  "photo_credit": "Arts Square Gallery · GAlexandrova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:242._St._Petersburg._Italian_Street,_5.jpg"
  },
  {
   "city": "spb",
@@ -8112,7 +8523,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-195.webp",
+  "photo_credit": "Культурный квартал «Брусницын» · Anastasiya Lvova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB_%D0%91%D1%80%D1%83%D1%81%D0%BD%D0%B8%D1%86%D1%8B%D0%BD_05.jpg"
  },
  {
   "city": "spb",
@@ -8154,7 +8568,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-196.webp",
+  "photo_credit": "Киностудия «Ленфильм» · GAlexandrova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:0643._St._Petersburg._Film_Studio_%22Lenfilm%22.jpg"
  },
  {
   "city": "spb",
@@ -8194,7 +8611,10 @@
   "time": "1h",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-197.webp",
+  "photo_credit": "Береговой форт «Риф» · Ji-Elle · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Kronstadt-Fort_Rif_(3).jpg"
  },
  {
   "city": "spb",
@@ -8236,7 +8656,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-198.webp",
+  "photo_credit": "Книжный магазин «Подписные издания» · Екатерина Борисова · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B8%D1%82%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9_57_03.jpg"
  },
  {
   "city": "spb",
@@ -8276,7 +8699,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-199.webp",
+  "photo_credit": "Стадион «Газпром Арена» · Andrey Korzun · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:2018_SPb_Gazprom_Arena_03.jpg"
  },
  {
   "city": "spb",
@@ -8363,7 +8789,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-201.webp",
+  "photo_credit": "Культурное пространство «Третье место» · GAlexandrova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:226._%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3._%D0%9B%D0%B8%D1%82%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80._62._%D0%94%D0%BE%D0%BC_%D0%A1.%D0%A1._%D0%9D%D0%B0%D1%80%D1%8B%D1%88%D0%BA%D0%B8%D0%BD%D0%B0.JPG"
  },
  {
   "city": "spb",
@@ -8405,7 +8834,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-202.webp",
+  "photo_credit": "Библиотека Гоголя · Екатерина Борисова · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%BE%D1%85%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_8,_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0_%D0%B8%D0%BC._%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8F.jpg"
  },
  {
   "city": "spb",
@@ -8489,7 +8921,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-204.webp",
+  "photo_credit": "Центральный выставочный зал «Манеж» (Петербург) · Florstein ( Telegram: WikiPhoto.Space ) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Konnogvardeysky_manege_in_SPB.jpg"
  },
  {
   "city": "spb",
@@ -8529,7 +8964,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-205.webp",
+  "photo_credit": "Джазовый сквер · Bogdanov-62 · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Jazz_park_20261029_151547.jpg"
  },
  {
   "city": "spb",
@@ -8569,7 +9007,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-206.webp",
+  "photo_credit": "Канатный цех «Красный гвоздильщик» · Natalia Ocheva · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%B0_%C2%AB%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9_%D0%B3%D0%B2%D0%BE%D0%B7%D0%B4%D0%B8%D0%BB%D1%8C%D1%89%D0%B8%D0%BA%C2%BB2.jpg"
  },
  {
   "city": "spb",
@@ -8609,7 +9050,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-207.webp",
+  "photo_credit": "Захарьевская улица · Anastasiya Lvova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D1%85%D0%B0%D1%80%D1%8C%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0,_%D0%BE%D0%B1%D1%89%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B4_01.jpg"
  },
  {
   "city": "spb",
@@ -8692,7 +9136,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-209.webp",
+  "photo_credit": "Памятник адмиралу Макарову · Florstein (Telegram:WikiPhoto.Space) · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Monument_to_Admiral_Makarov_in_Kronstadt_01.jpg"
  },
  {
   "city": "spb",
@@ -8732,7 +9179,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-210.webp",
+  "photo_credit": "Деревянный маяк Кронштадта · Svetlana4irkova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%B4%D0%BD%D0%B8%D0%B9_%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B0%D1%8F%D0%BA_%D0%9A%D1%80%D0%BE%D0%BD%D1%88%D1%82%D0%B0%D0%B4%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%80%D0%B5%D0%B9%D0%B4%D0%B0_(%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9)_%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C.jpg"
  },
  {
   "city": "spb",
@@ -8774,7 +9224,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-211.webp",
+  "photo_credit": "Музей «Дом Маяков» · Екатерина Борисова · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%BE%D0%BD%D1%88%D1%82%D0%B0%D0%B4%D1%82._%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_1_01.jpg"
  },
  {
   "city": "spb",
@@ -8816,7 +9269,10 @@
   "time": "half",
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-212.webp",
+  "photo_credit": "Особняк Мясникова · GAlexandrova · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:021._Saint_Petersburg._Mansion_of_Myasnikov.jpg"
  },
  {
   "city": "spb",
@@ -8898,7 +9354,10 @@
   "time": "1h",
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
-  "source_only": true
+  "source_only": true,
+  "photo": "img/places/venue-214.webp",
+  "photo_credit": "Особняк Ю. К. Добберта · Екатерина Борисова · CC BY-SA 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%91._%D0%9F%D1%83%D1%88%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F_14_01.jpg"
  },
  {
   "city": "msk",
@@ -8985,6 +9444,9 @@
   "district": "Кронштадт",
   "time": "half",
   "budget": 2,
-  "notes": "Подробности программы смотрите на городском туристическом портале."
+  "notes": "Подробности программы смотрите на городском туристическом портале.",
+  "photo": "img/places/venue-216.webp",
+  "photo_credit": "Якорная площадь в Кронштадте · MBH · CC BY 4.0",
+  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Yakornaya_Square,_Kronstadt_19.jpg"
  }
 ]
