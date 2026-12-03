@@ -41,7 +41,7 @@
   "time": "half",
   "budget": 0,
   "notes": "Часть партера закрыта на благоустройство (по сайту). Билеты и тарифы катка — на странице парка: https://parkgorkogo.ru/rinks/",
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/2026-01-25%20%D0%9F%D0%B0%D1%80%D0%BA%20%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C%20%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB%2001.jpg?width=900",
+  "photo": "img/places/msk1.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:2026-01-25%20%D0%9F%D0%B0%D1%80%D0%BA%20%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C%20%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB%2001.jpg",
   "photo_credit": "Retired electrician · CC0 · фото января 2026"
  },
@@ -250,7 +250,7 @@
   "time": "day",
   "budget": 0,
   "notes": "Каток сезона 2026–27 открыт с 24 ноября; тарифы и сеансы смотрите на официальной странице: https://vdnh.ru/katok/",
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20VDNKh%2C%20Main%20Alley%20in%20winter%20%2816342761127%29.jpg?width=900",
+  "photo": "img/places/msk6.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Moscow%2C%20VDNKh%2C%20Main%20Alley%20in%20winter%20%2816342761127%29.jpg",
   "photo_credit": "Gennady Grachev · CC BY 2.0 · архивное фото"
  },
@@ -533,7 +533,7 @@
   "time": "half",
   "budget": 1,
   "notes": "",
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsaritsyno%20Palace.jpg?width=900",
+  "photo": "img/places/msk13.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Tsaritsyno%20Palace.jpg",
   "photo_credit": "Leo Medvedev · CC BY-SA 4.0 · архивное фото"
  },
@@ -2522,7 +2522,7 @@
   "time": "1h",
   "budget": 0,
   "notes": "Даты относятся к ярмарке.",
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter%20palace%20square.jpg?width=900",
+  "photo": "img/places/spb63.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Winter%20palace%20square.jpg",
   "photo_credit": "ezioman · CC BY 2.0 · архивное фото площади"
  },
@@ -4277,7 +4277,7 @@
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ArhMoskowMuseum.jpg?width=900",
+  "photo": "img/places/msk107.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:ArhMoskowMuseum.jpg",
   "photo_credit": "Qweasdqwe · CC BY-SA 4.0 · архивное фото"
  },
@@ -6416,7 +6416,7 @@
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandrovsky%20garden.jpg?width=900",
+  "photo": "img/places/msk158.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Alexandrovsky%20garden.jpg",
   "photo_credit": "Дмитрий Скляренко · CC BY 3.0 · архивное фото"
  },
@@ -6459,7 +6459,7 @@
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD%20%D0%B2%20%D1%81%D0%B0%D0%B4%D1%83%20%D0%B8%D0%BC.%20%D0%9D.%20%D0%AD.%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0.jpg?width=900",
+  "photo": "img/places/msk159.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD%20%D0%B2%20%D1%81%D0%B0%D0%B4%D1%83%20%D0%B8%D0%BC.%20%D0%9D.%20%D0%AD.%20%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0.jpg",
   "photo_credit": "Bogunilia · CC BY 4.0 · архивное фото"
  },
@@ -6622,7 +6622,7 @@
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermitage%20Garden%20Moscow.jpg?width=900",
+  "photo": "img/places/msk163.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Hermitage%20Garden%20Moscow.jpg",
   "photo_credit": "Vladimir OKC · общественное достояние · архивное фото"
  },
@@ -6831,7 +6831,7 @@
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Smolny.jpg?width=900",
+  "photo": "img/places/spb168.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Smolny.jpg",
   "photo_credit": "Daniel O. Ischenko · CC BY-SA 3.0 · архивное фото"
  },
@@ -7040,7 +7040,7 @@
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/0915Fa.%20St.%20Petersburg.%20Kazan%20Cathedral.jpg?width=900",
+  "photo": "img/places/spb173.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:0915Fa.%20St.%20Petersburg.%20Kazan%20Cathedral.jpg",
   "photo_credit": "Александровы АГ · CC BY-SA 4.0 · архивное фото"
  },
@@ -7747,7 +7747,7 @@
   "budget": 0,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Anichkov%20bridge.jpg?width=900",
+  "photo": "img/places/spb190.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Anichkov%20bridge.jpg",
   "photo_credit": "Yair Haklai · CC BY-SA 4.0 · архивное фото"
  },
@@ -8202,7 +8202,7 @@
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/4692.%20St.%20Petersburg.%20Marble%20Palace.jpg?width=900",
+  "photo": "img/places/spb201.webp",
   "photo_credit_link": "https://commons.wikimedia.org/wiki/File:4692.%20St.%20Petersburg.%20Marble%20Palace.jpg",
   "photo_credit": "GAlexandrova · CC BY-SA 4.0 · архивное фото"
  },
