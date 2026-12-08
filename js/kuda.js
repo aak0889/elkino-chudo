@@ -154,7 +154,7 @@ function renderDay(){
   box.innerHTML='<ol class="kd-dl">'+l.map(function(p){return '<li><span><b>'+esc(p.n)+'</b><small>'+esc(p.a)+'</small></span><button type="button" class="kd-x" data-id="'+p.id+'" aria-label="Убрать '+esc(p.n)+'">×</button></li>'}).join('')+'</ol><p class="kd-tot">Примерно '+t+' ч на всё. Дорогу между местами добавьте сами: открывайте адреса в картах.</p>';
   $$('.kd-x',box).forEach(function(b){b.onclick=function(){saved.splice(saved.indexOf(b.getAttribute('data-id')),1);persist();renderResults();renderDay()}});
   $('#kd-share').hidden=false;
-  $('#kd-tg').href='https://t.me/share/url?url='+encodeURIComponent('https://xn----htbkheohc7b0b5g.xn--p1ai/kuda-poyti.html')+'&text='+encodeURIComponent(dayText());
+  $('#kd-tg').href='https://vk.com/share.php?url='+encodeURIComponent('https://xn----htbkheohc7b0b5g.xn--p1ai/kuda-poyti.html')+'&text='+encodeURIComponent(dayText());
 }
 function copy(){var t=dayText(),b=$('#kd-copy');function ok(){b.textContent='Скопировано';setTimeout(function(){b.textContent='Скопировать'},1800)}
   if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,function(){});else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()}}

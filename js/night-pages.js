@@ -94,8 +94,7 @@
   s.innerHTML = '<p class="pn-band-k" aria-hidden="true">Пусть сбываются мечты</p>' +
     '<h2>Отсчитывать дни вместе</h2>' +
     '<p class="pn-band-s">Каждый день новый пост: сказка, игра или вопрос.</p>' +
-    '<nav><a href="https://t.me/elkinochudo" target="_blank" rel="noopener">Telegram</a>' +
-    '<a href="https://t.me/elkinokids" target="_blank" rel="noopener">Детям</a>' +
+    '<nav>' +
     '<a href="https://www.instagram.com/elkino_chudo/" target="_blank" rel="noopener">Instagram</a>' +
     '<a href="https://max.ru/id772156961529_biz2" target="_blank" rel="noopener">MAX</a>' +
     '<a href="https://max.ru/id772156961529_biz3" target="_blank" rel="noopener">MAX · детям</a>' +

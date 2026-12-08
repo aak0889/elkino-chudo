@@ -42,7 +42,7 @@
       '<img class="day-img" src="' + p.img + '" alt="' + p.alt + '" width="720" height="900">' +
       '<div class="day-txt"><p class="day-top"><b>' + p.n + '</b> ' + plural(p.n) + ' до Нового года · ' + p.date + '</p>' +
       '<h3 id="day-dlg-h">' + p.h + '</h3>' + p.body +
-      '<p class="day-more"><a class="day-tg" href="https://t.me/elkinochudo" target="_blank" rel="noopener">Обсудить в канале</a></p></div>';
+      '</div>';
     if (dlg.showModal) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } } else dlg.setAttribute('open', '');
     dlg.scrollTop = 0;
   }

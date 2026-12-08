@@ -1,0 +1,80 @@
+/* «Ёлкино чудо»: плитки разделов на главной и нижняя панель на телефоне */
+.sn-tiles{padding:26px 16px 10px;background:linear-gradient(#0a1426,#0b1526)}
+.sn-tiles-in{max-width:1100px;margin:0 auto}
+.sn-tiles h2{font:700 clamp(26px,4vw,38px)/1.1 'Cormorant',Georgia,serif;color:#fff4d2;margin:0 0 4px}
+.sn-tiles .sn-sub{color:#b9c6e0;margin:0 0 16px;font-size:15px}
+.sn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sn-t{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:148px;padding:14px 14px 16px;border-radius:20px;text-decoration:none;color:#fff;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.sn-t i{font-style:normal;font-size:34px;line-height:1;position:absolute;top:12px;left:14px}
+.sn-t b{font:700 20px/1.15 'Cormorant',Georgia,serif;display:block}
+.sn-t small{font-size:13px;opacity:.88;margin-top:4px;display:block;line-height:1.3}
+.sn-t:focus-visible,.sn-tab a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sn-wide{grid-column:1/-1;min-height:124px;background:linear-gradient(135deg,#a3202f,#5d1530)}
+.sn-wide b{font-size:25px}
+.sn-badge{position:absolute;top:12px;right:12px;font-size:11px;font-weight:600;color:#3a2200;background:#ffd678;padding:3px 9px;border-radius:99px;letter-spacing:.02em}
+.sn-c2{background:linear-gradient(135deg,#1f4f9a,#16315e)}
+.sn-c3{background:linear-gradient(135deg,#0f7a6a,#0b3f4d)}
+.sn-c4{background:linear-gradient(135deg,#6a2f9a,#2e1a5e)}
+.sn-c5{background:linear-gradient(135deg,#2a5f9e,#12294d)}
+.sn-c6{background:linear-gradient(135deg,#b3592a,#6a2236)}
+.sn-c7{background:linear-gradient(135deg,#8a2350,#3d1330)}
+.sn-more{margin-top:18px}
+.sn-more h3{font:700 20px 'Cormorant',Georgia,serif;color:#ffd678;margin:0 0 10px}
+.sn-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sn-chips a{padding:9px 14px;border:1px solid rgba(255,214,120,.5);border-radius:99px;font-size:14px;color:#fff;text-decoration:none;background:rgba(255,255,255,.04)}
+@media (min-width:900px){
+  .sn-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .sn-wide{grid-column:span 3;min-height:150px}
+  .sn-t{min-height:170px;padding:18px}
+  .sn-t b{font-size:24px}
+  .sn-wide b{font-size:30px}
+  .sn-tiles{padding:44px 24px 16px}
+}
+
+/* верхняя полоса: мини-отсчёт (на внутренних страницах) */
+.sn-count{font:600 13px/1 'Golos Text',system-ui,sans-serif;color:#ffe6a8;padding:7px 11px;border:1px solid rgba(255,214,120,.55);border-radius:99px;white-space:nowrap;background:rgba(8,20,41,.35)}
+
+/* нижняя панель */
+.sn-tab{display:none}
+@media (max-width:899px){
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+  .sn-tab{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:repeat(5,1fr);height:calc(64px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);background:rgba(8,15,30,.96);border-top:1px solid rgba(255,214,120,.3);backdrop-filter:blur(8px)}
+  .sn-tab a,.sn-tab button{appearance:none;background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:600 11px/1 'Golos Text',system-ui,sans-serif;color:#b9c6e0;text-decoration:none;cursor:pointer;padding:0}
+  .sn-tab .sn-ic{font-size:21px;line-height:1}
+  .sn-tab .on{color:#ffd678}
+  .sn-tab .sn-pay{color:#fff}
+  .sn-tab .sn-pay .sn-ic{background:linear-gradient(180deg,#d83a4b,#9a1f30);border:2px solid #ffd678;border-radius:50%;width:50px;height:50px;display:grid;place-items:center;margin-top:-24px;box-shadow:0 6px 18px rgba(200,40,58,.6);font-size:22px}
+  .music{bottom:calc(80px + env(safe-area-inset-bottom,0px))!important}
+  /* карусель комнат на телефоне: комнаты идут одна под другой */
+  .realm-grid.journey-track{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;overflow:visible!important;scroll-snap-type:none!important}
+  .journey-track .room{min-width:0!important;width:auto!important;grid-row:auto!important;grid-column:1!important}
+  .sn-t small{white-space:normal}
+  .journey-hint{display:none}
+}
+
+/* меню «Ещё» на внутренних страницах */
+.sn-drawer{position:fixed;inset:0;z-index:80}
+.sn-drawer[hidden]{display:none}
+.sn-drawer-back{position:absolute;inset:0;background:rgba(3,7,16,.66)}
+.sn-drawer-panel{position:absolute;top:0;bottom:0;left:0;width:min(340px,88vw);overflow:auto;background:linear-gradient(#0f1d36,#0a1426);color:#fff;padding:16px 16px 90px;box-shadow:8px 0 30px rgba(0,0,0,.5)}
+.sn-drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font:700 24px 'Cormorant',Georgia,serif;color:#ffd678}
+.sn-drawer-x{background:none;border:1px solid rgba(255,214,120,.5);color:#ffd678;border-radius:50%;width:38px;height:38px;font-size:24px;cursor:pointer}
+.sn-drawer ul{list-style:none;margin:0;padding:0}
+.sn-drawer li a{display:block;padding:11px 6px;border-bottom:1px solid rgba(255,255,255,.08);color:#fff;text-decoration:none}
+.sn-drawer li b{display:block;font-size:16px}
+.sn-drawer li small{display:block;color:#b9c6e0;font-size:13px}
+html.sn-lock,html.sn-lock body{overflow:hidden}
+.sn-top-more{display:none}
+/* главная: мини-отсчёт вместо «Подписаться» в шапке на телефоне (подписка остаётся в меню и внизу страницы) */
+@media (max-width:899px){
+  header.top .nav .nav-cta{display:none!important}
+  header.top .nav .sn-count{order:-1}
+  header.top{gap:8px}
+}
+@media (max-width:420px){
+  header.top .brand-name{font-size:17px!important}
+  header.top .sn-count{font-size:12px;padding:6px 9px}
+}
+.sn-t i svg,.sn-tab .sn-ic svg{width:34px;height:34px;display:block}
+.sn-tab .sn-ic svg{width:22px;height:22px}
+.sn-tab .sn-pay .sn-ic svg{width:24px;height:24px}
