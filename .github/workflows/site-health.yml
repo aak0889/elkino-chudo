@@ -13,8 +13,11 @@ jobs:
           python3 - <<'PY'
           from urllib.request import Request, urlopen
           from urllib.parse import quote
+          import json, re
+          from collections import Counter
           base = 'https://' + 'ёлкино-чудо.рф'.encode('idna').decode('ascii') + '/'
-          checks = [('', 'Ёлкино чудо'), ('imennaya-otkrytka.html', 'id="design"'), ('kuda-poyti.html', '120 мест в Москве и 95 в Петербурге'), ('js/kuda-data.js', 'window.KUDA_PLACES=')]
+          checks = [('', 'Ёлкино чудо'), ('imennaya-otkrytka.html', 'id="design"'), ('kuda-poyti.html', 'id="kd-count"'), ('js/kuda-data.js', 'window.KUDA_PLACES=')]
+          pages = {}
           for path, marker in checks:
               url = base + path
               req = Request(url, headers={'User-Agent':'ElkinoSiteHealth/1.0'})
@@ -22,5 +25,13 @@ jobs:
                   content = response.read().decode('utf-8')
                   assert response.status == 200, (url, response.status)
                   assert marker in content, (url, 'Expected page content is missing')
+              pages[path] = content
               print('OK:', url)
+          records = json.loads(pages['js/kuda-data.js'].split('window.KUDA_PLACES=', 1)[1].strip().rstrip(';'))
+          counts = Counter(r['c'] for r in records)
+          assert set(counts) == {'msk', 'spb'} and counts['msk'] >= 121 and counts['spb'] >= 96, counts
+          assert len({r['id'] for r in records}) == len(records), 'Duplicate card ID'
+          assert re.search(r'Москва и Петербург: '+str(len(records))+r' мест', pages['kuda-poyti.html']), 'Guide total differs from cards'
+          assert all(r.get('ph') and r.get('cr') and r.get('cl') for r in records), 'Missing photo or attribution'
+          print('OK: actual city counts', counts)
           PY
