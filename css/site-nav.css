@@ -78,3 +78,10 @@ html.sn-lock,html.sn-lock body{overflow:hidden}
 .sn-t i svg,.sn-tab .sn-ic svg{width:34px;height:34px;display:block}
 .sn-tab .sn-ic svg{width:22px;height:22px}
 .sn-tab .sn-pay .sn-ic svg{width:24px;height:24px}
+/* музыка на телефоне: маленькая круглая кнопка справа вверху, в шапке рядом с мини-отсчётом */
+@media (max-width:760px){
+  .music{top:calc(env(safe-area-inset-top,0px) + 9px)!important;bottom:auto!important;right:10px!important;left:auto!important;width:40px!important;height:40px!important;padding:0!important;border-radius:50%!important;justify-content:center}
+  .music svg{width:18px;height:18px}
+  header.top .nav{margin-right:48px}
+  header.pg-top .sn-count{margin-right:46px}
+}
