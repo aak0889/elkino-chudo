@@ -26,3 +26,12 @@
 .ld-card b{font-size:19px;font-weight:600;overflow-wrap:anywhere}
 .ld-tablewrap{overflow-x:auto}
 @media (max-width:480px){.ld-req dl{grid-template-columns:1fr;gap:2px}.ld-req dd{margin-bottom:8px}.ld-wrap{padding:22px 16px 28px}}
+/* таблица цен на телефоне: каждая строка — карточка */
+@media (max-width:600px){
+  .ld-cards-m,.ld-cards-m tbody,.ld-cards-m tr,.ld-cards-m td{display:block;width:100%}
+  .ld-cards-m thead,.ld-cards-m tr:first-child:has(th){display:none}
+  .ld-cards-m tr{margin-top:12px;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(160,200,255,.35)}
+  .ld-cards-m td{border:0;padding:4px 0;display:grid;grid-template-columns:92px 1fr;gap:10px}
+  .ld-cards-m td::before{content:attr(data-label);color:#a9bce0;font-size:13px;padding-top:2px}
+  .ld-cards-m td.p{white-space:normal;font-size:18px}
+}
