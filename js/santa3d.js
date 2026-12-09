@@ -1,6 +1,6 @@
 /* «Дом Деда Мороза» в снежном шаре: терем во дворе, сани с подарками, снеговик, которого можно слепить,
    а внутри — мастерская: камин, ёлка, письма детей. Управление: экскурсия ‹ › и одно касание. */
-import { THREE, createGlobe, buildRoom, furFir, firMat, fbm, ridged, RoundedBoxGeometry, V3, HDR, clamp, smooth, ease, canvasTex, woodTex, windowTex } from './globe-kit.js';
+import { THREE, createGlobe, buildRoom, furFir, firMat, fbm, ridged, RoundedBoxGeometry, V3, HDR, clamp, smooth, ease, canvasTex, woodTex, windowTex } from './globe-kit.js?v=20261209';
 
 const CORE = 30;
 function hgt(x, z) {

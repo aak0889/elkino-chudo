@@ -9,7 +9,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { canvasTex, glowTex, woodTex, makeEnv, pointCloud, SNOW_V, SNOW_F, SHAKE_U, SHAKE_ICON, makeShake, bindShake, V3, HDR, clamp, smooth, ease, wrapA } from './rink3d.js';
-import { quality, furFir, gradePass, sanitizePass, makeBokeh, makeTour } from './globe-kit.js';
+import { goal, flyAdvance, flySkip, makeEnterUI, FLY_IN_SEC, FLY_OUT_SEC, quality, furFir, gradePass, sanitizePass, makeBokeh, makeTour } from './globe-kit.js?v=20261209';
 
 const Q = new URLSearchParams(location.search);
 const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches || Q.get('rm') === '1';
@@ -777,7 +777,7 @@ async function build(btn) {
       L.set(P.x + Math.sin(yaw) * cp, P.y + Math.sin(pitch), P.z + Math.cos(yaw) * cp);
       return { p: P, l: L };
     };
-    return { pose, f0: o.fov, f1: 48, t: rev ? 1 : 0, dur: 5.4, rev };
+    return { pose, f0: o.fov, f1: 48, t: rev ? 1 : 0, dur: rev ? FLY_OUT_SEC : FLY_IN_SEC, rev };
   }
   function setInside(on) {
     if (inside.visible === on) return; inside.visible = on; globe.visible = !on;
@@ -785,12 +785,19 @@ async function build(btn) {
     bloom.strength = on ? .5 : .75; bloom.threshold = on ? .88 : .88; bokeh.visible = on && !REDUCE;
     if (!REDUCE) { flash.classList.remove('go'); void flash.offsetWidth; flash.classList.add('go'); }
   }
+  let enterT = 0; const gid = (btn && btn.getAttribute && btn.getAttribute('data-game')) || 'rail';
+  const ui = makeEnterUI(el, { onEnter: () => enter(), onSkip: () => flySkip(fly) });
+  // касание шара: снаружи — войти сразу, во время пролёта — пропустить
+  cv.addEventListener('click', () => { if (G.mode === 'outside') enter(); else if (G.mode === 'flyin') flySkip(fly); });
   function enter() {
+    if (G.mode !== 'outside') return; clearTimeout(enterT);
     G.mode = 'flyin';
-    if (REDUCE) { el.classList.add('fade'); setTimeout(() => { setInside(true); Object.assign(cam, fpPose()); el.classList.remove('fade'); arrive(); }, 450); return; }
+    if (!REDUCE) ui.show('skip');
+    if (REDUCE) { ui.hide(); el.classList.add('fade'); setTimeout(() => { setInside(true); Object.assign(cam, fpPose()); el.classList.remove('fade'); arrive(); }, 450); return; }
     hiss(2.4, 300, .05); fly = makeFlight(false);
   }
   function arrive() {
+    ui.hide(); goal('globe_enter', gid);
     G.mode = 'walk'; el.classList.add('walk'); setInside(true); wake[0].tg = 1.2; G.cur = -1;
     chime([1047, 1319, 1568, 2093], .035, 2.2, .14);
     tour.nav.classList.remove('off'); freeBtn.hidden = false; tour.go(0);
@@ -798,7 +805,7 @@ async function build(btn) {
   }
   let exiting = false;
   function exit() {
-    if (exiting) return; exiting = true; tour.nav.classList.add('off'); freeBtn.hidden = true; P.tour = null; if (G.game) endGame(true); hideCard(); el.classList.remove('walk'); setAct(actBtn); setAct(act2Btn); rumbleG && (rumbleG.gain.value = 0);
+    if (exiting) return; exiting = true; clearTimeout(enterT); ui.hide(); tour.nav.classList.add('off'); freeBtn.hidden = true; P.tour = null; if (G.game) endGame(true); hideCard(); el.classList.remove('walk'); setAct(actBtn); setAct(act2Btn); rumbleG && (rumbleG.gain.value = 0);
     if (REDUCE || G.mode === 'load' || G.mode === 'outside') return finish();
     if (G.mode === 'walk') { trainS = CAR0_OFF; setInside(false); }
     G.mode = 'flyout'; hiss(2.4, 900, .05); if (fly && !fly.rev) fly.rev = true; else fly = makeFlight(true);
@@ -827,7 +834,7 @@ async function build(btn) {
     if (fly && !fly.rev) trainS = CAR0_OFF + .9 * (clamp(fly.t, 0, 1) - 1) * fly.dur; else trainS += .9 * dt;
     if (globe.visible) { toy.updateMatrixWorld(); placeTrain(time); }
     if (fly) {
-      fly.t += (fly.rev ? -dt : dt) / fly.dur; const k = clamp(fly.t, 0, 1), e = .5 - .5 * Math.cos(Math.PI * k);   // мягкий разгон и торможение
+      flyAdvance(fly, dt); const k = clamp(fly.t, 0, 1), e = .5 - .5 * Math.cos(Math.PI * k);   // мягкий разгон и торможение
       const ps = fly.pose(e); cam.p.copy(ps.p); cam.l.copy(ps.l); cam.fov = fly.f0 + (fly.f1 - fly.f0) * smooth(.3, 1, e);
       if (!fly.rev && fly.t >= 1) { fly = null; Object.assign(cam, fpPose()); arrive(); }
       else if (fly && fly.rev && fly.t <= 0) { fly = null; G.mode = 'shelf'; setTimeout(finish, 700); }
@@ -989,7 +996,7 @@ async function build(btn) {
     const sc = Q.get('rlshot'); if (sc) runShot(api, sc);
     return api;
   }
-  setTimeout(enter, REDUCE ? 900 : 1600);
+  ui.show('enter'); enterT = setTimeout(enter, REDUCE ? 900 : 2200);
   return api;
 }
 

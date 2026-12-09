@@ -58,10 +58,13 @@
     if (reduce) done(); else setTimeout(done, 650);
   }
   // 3D-шары (three.js): «Каток» — js/rink3d.js, «Железная дорога» — js/rail3d.js. Если WebGL/модули недоступны — прежняя 2D-игра.
-  var MOD3D = { rink: './rink3d.js?v=20261109a', rail: './rail3d.js?v=20261107a', santa: './santa3d.js?v=20261107a', forest: './forest3d.js?v=20261107a' }, mods = {};
+  var MOD3D = { rink: './rink3d.js?v=20261209a', rail: './rail3d.js?v=20261209a', santa: './santa3d.js?v=20261209a', forest: './forest3d.js?v=20261209a' }, mods = {};
   function load3d(id) { id = id || 'rink'; if (!mods[id]) mods[id] = import(MOD3D[id]).catch(function (e) { mods[id] = null; throw e; }); return mods[id]; }
+  // цели Яндекс Метрики (счётчик 114100831): globe_open + globe_open_<id>; «вошёл внутрь» — globe_enter(+_<id>) в модулях шаров
+  function goal(name, id) { try { if (typeof window.ym === 'function') { window.ym(114100831, 'reachGoal', name); if (id) window.ym(114100831, 'reachGoal', name + '_' + id); } } catch (e) { } }
   function openGlobe(b) {
     var id = b.getAttribute('data-game');
+    goal('globe_open', id);
     // шар с датой открытия: до неё запечатан (для проверки: ?open=1)
     var from = b.getAttribute('data-open-from');
     if (from && Date.now() < Date.parse(from) && !/[?&]open=1/.test(location.search)) { open(b); return; }

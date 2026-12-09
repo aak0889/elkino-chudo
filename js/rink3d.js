@@ -10,7 +10,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { Reflector } from 'three/addons/objects/Reflector.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { quality, furFir, firMat, ridged, fbm, snowMaterial, sparkle, gradePass, sanitizePass, makeBokeh, makeTour, buildRoom } from './globe-kit.js';
+import { goal, flyAdvance, flySkip, makeEnterUI, FLY_IN_SEC, FLY_OUT_SEC, quality, furFir, firMat, ridged, fbm, snowMaterial, sparkle, gradePass, sanitizePass, makeBokeh, makeTour, buildRoom } from './globe-kit.js?v=20261209';
 
 const Q = new URLSearchParams(location.search);
 const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches || Q.get('rm') === '1';
@@ -817,14 +817,21 @@ async function build(btn) {
     const o = outsidePose(), tp = thirdPerson();
     const P = [toLocal(o.p), toLocal(V3(0, 5.2, 14)), toLocal(V3(0, 1.6, 8.6)), V3(0, 17, 30), V3(tp.p.x * .6, tp.p.y + 5, tp.p.z + 6), tp.p];
     const L = [toLocal(o.l), toLocal(V3(0, -2.4, 0)), V3(0, 0, -4), V3(0, 1, -2), V3(H.x, H.y + 1, H.z - 2), tp.l];
-    return { pc: new THREE.CatmullRomCurve3(P, false, 'centripetal'), lc: new THREE.CatmullRomCurve3(L, false, 'centripetal'), f0: o.fov, f1: tp.fov, t: rev ? 1 : 0, dur: 4.2, rev };
+    return { pc: new THREE.CatmullRomCurve3(P, false, 'centripetal'), lc: new THREE.CatmullRomCurve3(L, false, 'centripetal'), f0: o.fov, f1: tp.fov, t: rev ? 1 : 0, dur: rev ? FLY_OUT_SEC : FLY_IN_SEC, rev };
   }
+  let enterT = 0; const gid = (btn && btn.getAttribute && btn.getAttribute('data-game')) || 'rink';
+  const ui = makeEnterUI(el, { onEnter: () => enter(), onSkip: () => flySkip(fly) });
+  // касание шара: снаружи — войти сразу, во время пролёта — пропустить
+  cv.addEventListener('click', () => { if (G.mode === 'outside') enter(); else if (G.mode === 'flyin') flySkip(fly); });
   function enter() {
+    if (G.mode !== 'outside') return; clearTimeout(enterT);
     G.mode = 'flyin'; camLocal = true;
-    if (REDUCE) { el.classList.add('fade'); setTimeout(() => { G.phase = 1; G.alive = 1; Object.assign(cam, thirdPerson()); el.classList.remove('fade'); arrive(); }, 450); return; }
+    if (!REDUCE) ui.show('skip');
+    if (REDUCE) { ui.hide(); el.classList.add('fade'); setTimeout(() => { G.phase = 1; G.alive = 1; Object.assign(cam, thirdPerson()); el.classList.remove('fade'); arrive(); }, 450); return; }
     whoosh(true); fly = makeFlight(false);
   }
   function arrive() {
+    ui.hide(); goal('globe_enter', gid);
     G.mode = 'walk'; groups.rink.tg = 1.2; groups.house.tg = 1.2;
     chime([1047, 1319, 1568, 2093], .035, 2.2, .14);
     tour.nav.classList.remove('off'); freeBtn.hidden = false; tour.go(0);
@@ -833,7 +840,7 @@ async function build(btn) {
   }
   let exiting = false;
   function exit() {
-    if (exiting) return; exiting = true; endGame(true); hideCard(); starsBtn.hidden = true; tour.nav.classList.add('off'); freeBtn.hidden = true; setActB(actA); setActB(actB);
+    if (exiting) return; exiting = true; clearTimeout(enterT); ui.hide(); endGame(true); hideCard(); starsBtn.hidden = true; tour.nav.classList.add('off'); freeBtn.hidden = true; setActB(actA); setActB(actB);
     if (G.mode === 'room') { G.mode = 'walk'; camLocal = true; rpass.scene = scene; scene.add(camera); Object.assign(cam, thirdPerson()); } hissG && (hissG.gain.value = 0);
     if (REDUCE || G.mode === 'load' || G.mode === 'outside') return finish();
     G.mode = 'flyout'; whoosh(false); camLocal = true; if (fly && !fly.rev) fly.rev = true; else fly = makeFlight(true);
@@ -862,7 +869,7 @@ async function build(btn) {
   function tick(dt) {
     time += dt;
     if (fly) {
-      fly.t += (fly.rev ? -dt : dt) / fly.dur; const k = clamp(fly.t, 0, 1), e = ease(k);
+      flyAdvance(fly, dt); const k = clamp(fly.t, 0, 1), e = ease(k);
       cam.p.copy(fly.pc.getPoint(e)); cam.l.copy(fly.lc.getPoint(e)); cam.fov = fly.f0 + (fly.f1 - fly.f0) * smooth(.3, 1, e); G.phase = e;
       if (!fly.rev && fly.t >= 1) { fly = null; arrive(); }
       else if (fly && fly.rev && fly.t <= 0) { fly = null; G.mode = 'shelf'; camLocal = false; setTimeout(finish, 700); }
@@ -1092,7 +1099,7 @@ async function build(btn) {
     });
     window.__rk = api; return api;
   }
-  setTimeout(enter, REDUCE ? 900 : 1600);
+  ui.show('enter'); enterT = setTimeout(enter, REDUCE ? 900 : 2200);
   return api;
 }
 

@@ -177,6 +177,36 @@ export function makeAudio(store, btn) {
 }
 
 /* ---------------- полка, подставка и стеклянный шар (снаружи) ---------------- */
+/* ---------- вход в шар: кнопка «Войти в шар», пролёт по реальному времени, цели Метрики ---------- */
+export const FLY_IN_SEC = 2.6, FLY_OUT_SEC = 2.2, YM_ID = 114100831;
+/* цель Яндекс Метрики: name и name_<id шара>. ym мог ещё не загрузиться: вызовы встают в очередь счётчика */
+export function goal(name, id) {
+  try { if (typeof window.ym === 'function') { window.ym(YM_ID, 'reachGoal', name); if (id) window.ym(YM_ID, 'reachGoal', name + '_' + id); } } catch (e) { }
+}
+/* продвинуть пролёт: время берём из performance.now(), а не из «игровых» часов (dt обрезан до 0,05 с, на слабых устройствах пролёт растягивался в разы) */
+export function flyAdvance(fly, dt) {
+  if (fly.dur > 1e6) { fly.t += (fly.rev ? -dt : dt) / fly.dur; return; }   // режим отладки (flyAt)
+  const now = performance.now(), dir = fly.rev ? -1 : 1;
+  if (fly.rt === undefined || fly.dir !== dir) { fly.rt = now; fly.t0 = fly.t; fly.dir = dir; }
+  fly.t = fly.t0 + dir * (now - fly.rt) / 1000 / fly.dur * (fly.speed || 1);
+}
+/* «пропустить»: доезжаем до конца пролёта за ~0,4 с */
+export function flySkip(fly) {
+  if (!fly || fly.rev || fly.skipped) return false;
+  fly.skipped = true; fly.rt = performance.now(); fly.t0 = fly.t; fly.dir = 1; fly.speed = FLY_IN_SEC / .4; return true;
+}
+const SPARK = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10C5.4 9.4 9.4 5.4 10 0Z"/></svg>';
+/* кнопка по центру внизу: «Войти в шар» (шар снаружи) → «Пропустить» (идёт пролёт) → скрыта (мы внутри) */
+export function makeEnterUI(el, { onEnter, onSkip }) {
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'gk-enter'; b.hidden = true; el.appendChild(b);
+  let mode = '';
+  b.addEventListener('click', e => { e.stopPropagation(); if (mode === 'enter') onEnter(); else if (mode === 'skip') onSkip(); });
+  return {
+    show(m) { mode = m; b.hidden = false; b.className = 'gk-enter is-' + m; b.innerHTML = m === 'enter' ? SPARK + '<span>Войти в шар</span>' + SPARK : '<span>Пропустить</span>'; b.setAttribute('aria-label', m === 'enter' ? 'Войти в шар' : 'Пропустить пролёт'); },
+    hide() { mode = ''; b.hidden = true; },
+  };
+}
+
 export const R = 10, GROUND_Y = -2.5;
 export async function buildShelf(scene, envMap, { label, LOW, T_GLOW, rnd, baseCol = '#3b1f12', ornaments }) {
   const outside = new THREE.Group(); scene.add(outside);
@@ -616,6 +646,8 @@ export async function createGlobe(cfg, btn) {
   cv.addEventListener('pointermove', e => { if (!drag || drag.id !== e.pointerId) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY; if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 8) drag.moved = true; if (drag.moved && e.pointerType !== 'touch') { look.ty = clamp(look.ty - dx * .003, -.5, .5); look.tp = clamp(look.tp + dy * .002, -.25, .25); } });
   cv.addEventListener('pointerup', e => { if (!drag || drag.id !== e.pointerId) return; const moved = drag.moved; drag = null; if (moved || (tour.swiped && performance.now() - tour.swiped < 50)) return; tapAt(e.clientX, e.clientY); });
   function tapAt(x, y) {
+    if (G.mode === 'outside') { enter(); return; }
+    if (G.mode === 'fly') { flySkip(fly); return; }
     if (G.mode !== 'tour') return;
     const r = cv.getBoundingClientRect(); ndc.set((x - r.left) / r.width * 2 - 1, -(y - r.top) / r.height * 2 + 1); ray.setFromCamera(ndc, camera);
     // крупные цели: ближайшая к пальцу в радиусе ~70 px
@@ -635,13 +667,15 @@ export async function createGlobe(cfg, btn) {
     const o = outsidePose(), t0 = ctx.poseOf(TOUR[0]);
     const P = [toLocal(o.p), toLocal(V3(0, 5.2, 14)), toLocal(V3(0, 1.6, 8.6)), V3(0, CORE * .32, CORE * .62), t0.p.clone().add(V3(0, CORE * .08, CORE * .12)), t0.p];
     const L = [toLocal(o.l), toLocal(V3(0, -2.4, 0)), V3(0, 0, -CORE * .1), V3(0, 1, -CORE * .05), t0.l.clone().lerp(t0.p, .3), t0.l];
-    return { pc: new THREE.CatmullRomCurve3(P, false, 'centripetal'), lc: new THREE.CatmullRomCurve3(L, false, 'centripetal'), f0: o.fov, f1: t0.fov, t: rev ? 1 : 0, dur: 4.4, rev };
+    return { pc: new THREE.CatmullRomCurve3(P, false, 'centripetal'), lc: new THREE.CatmullRomCurve3(L, false, 'centripetal'), f0: o.fov, f1: t0.fov, t: rev ? 1 : 0, dur: rev ? FLY_OUT_SEC : FLY_IN_SEC, rev };
   }
-  function enter() { G.mode = 'fly'; space = 'world'; if (REDUCE) { el.classList.add('fade'); setTimeout(() => { Object.assign(cam, ctx.poseOf(TOUR[0])); el.classList.remove('fade'); arrive(); }, 450); return; } A.whoosh(true); fly = makeFlight(false); }
-  function arrive() { G.mode = 'tour'; el.classList.add('touring'); tour.nav.classList.remove('off'); tour.i = 0; tour.draw(); arriveAt(TOUR[0]); A.chime([1047, 1319, 1568, 2093], .035, 2.2, .14); setTimeout(() => setHint(TOUCH ? 'Стрелки внизу или свайп — следующее место. Касание — играть' : 'Стрелки ‹ › внизу или на клавиатуре — следующее место. Клик — играть', 6500), 1400); built.onArrive && built.onArrive(); }
+  let enterT = 0; const gid = (btn && btn.getAttribute && btn.getAttribute('data-game')) || cfg.id || '';
+  const ui = makeEnterUI(el, { onEnter: () => enter(), onSkip: () => flySkip(fly) });
+  function enter() { if (G.mode !== 'outside') return; clearTimeout(enterT); G.mode = 'fly'; space = 'world'; if (REDUCE) { ui.hide(); el.classList.add('fade'); setTimeout(() => { Object.assign(cam, ctx.poseOf(TOUR[0])); el.classList.remove('fade'); arrive(); }, 450); return; } ui.show('skip'); A.whoosh(true); fly = makeFlight(false); }
+  function arrive() { ui.hide(); goal('globe_enter', gid); G.mode = 'tour'; el.classList.add('touring'); tour.nav.classList.remove('off'); tour.i = 0; tour.draw(); arriveAt(TOUR[0]); A.chime([1047, 1319, 1568, 2093], .035, 2.2, .14); setTimeout(() => setHint(TOUCH ? 'Стрелки внизу или свайп — следующее место. Касание — играть' : 'Стрелки ‹ › внизу или на клавиатуре — следующее место. Клик — играть', 6500), 1400); built.onArrive && built.onArrive(); }
   let exiting = false;
   function exit() {
-    if (exiting) return; exiting = true; endGameIf(); hideCard(); choices(null); setAct(actBtn); setAct(act2Btn); el.classList.remove('touring'); tour.nav.classList.add('off');
+    if (exiting) return; exiting = true; clearTimeout(enterT); ui.hide(); endGameIf(); hideCard(); choices(null); setAct(actBtn); setAct(act2Btn); el.classList.remove('touring'); tour.nav.classList.add('off');
     if (REDUCE || G.mode === 'load' || G.mode === 'outside') return finish();
     if (space !== 'world') setSpace('world');
     G.mode = 'fly'; A.whoosh(false); fly = makeFlight(true); fly.p0 = cam.p.clone();
@@ -660,7 +694,7 @@ export async function createGlobe(cfg, btn) {
   function tick(dt) {
     time += dt; ctx.time = time;
     if (fly) {
-      fly.t += (fly.rev ? -dt : dt) / fly.dur; const k = clamp(fly.t, 0, 1), e = ease(k);
+      flyAdvance(fly, dt); const k = clamp(fly.t, 0, 1), e = ease(k);
       cam.p.copy(fly.pc.getPoint(e)); cam.l.copy(fly.lc.getPoint(e)); cam.fov = fly.f0 + (fly.f1 - fly.f0) * smooth(.3, 1, e);
       if (fly.rev && fly.p0) cam.p.lerp(fly.p0, smooth(.8, 1, k) * 0);
       if (!fly.rev && fly.t >= 1) { fly = null; arrive(); } else if (fly && fly.rev && fly.t <= 0) { fly = null; G.mode = 'shelf'; setTimeout(finish, 700); }
@@ -720,7 +754,7 @@ export async function createGlobe(cfg, btn) {
     });
     window['__' + cfg.id] = api; document.documentElement.dataset.shot = 'ready'; return api;
   }
-  setTimeout(enter, REDUCE ? 900 : 1600);
+  ui.show('enter'); enterT = setTimeout(enter, REDUCE ? 900 : 2200);
   return api;
 }
 export { V3, HDR, clamp, smooth, ease, wrapA, canvasTex, woodTex, windowTex, glowTex, pointCloud, TW_V, TW_F, SNOW_V, SNOW_F };

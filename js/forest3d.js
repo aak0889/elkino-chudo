@@ -1,6 +1,6 @@
 /* «Сказочный олений лес» в снежном шаре (заготовка, откроется 15 декабря; для проверки ?open=1#igra-les):
    ночной ельник, северное сияние, светящийся олень и мини-игра «Найди оленя по следам» — одно касание на шаг. */
-import { THREE, createGlobe, furFir, firMat, fbm, ridged, V3, HDR, clamp, smooth, ease } from './globe-kit.js';
+import { THREE, createGlobe, furFir, firMat, fbm, ridged, V3, HDR, clamp, smooth, ease } from './globe-kit.js?v=20261209';
 
 const CORE = 30;
 function hgt(x, z) {
