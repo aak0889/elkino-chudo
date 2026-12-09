@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Письмо от Деда Мороза с именем ребёнка — Ёлкино чудо</title>
-<meta name="description" content="Именное письмо от Деда Мороза в PDF: с именем ребёнка, его успехами за год и пожеланием. Распечатайте и положите под ёлку. 99 ₽.">
+<meta name="description" content="Соберите именное письмо от Деда Мороза прямо на сайте: имя, возраст, за что похвалить и стиль бланка. Бесплатная версия в PDF A4 для печати.">
 <meta name="theme-color" content="#0b1526">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="css/page.css?v=20261110">
 <link rel="stylesheet" href="css/night-pages.css?v=20261110">
 <link rel="stylesheet" href="css/depth.css?v=20261111">
+<link rel="stylesheet" href="css/pismo-konstruktor.css?v=20261209">
 </head>
 <body>
 
@@ -22,114 +23,69 @@
   <a class="pg-back" href="./#pochta">← Почта чудес</a>
 </header>
 
-<section class="pg-hero">
+<section class="pg-hero pk-hero">
   <p class="kicker" aria-hidden="true">Почта чудес</p>
   <h1>Письмо от Деда Мороза</h1>
-  <p class="lead">Настоящее письмо с именем вашего ребёнка: Дед Мороз помнит, чему он научился за год, и знает, о чём он мечтает.</p>
+  <p class="lead">Соберите именное письмо прямо здесь: впишите имя, выберите возраст, за что похвалить и стиль бланка. Превью меняется сразу, бесплатную версию можно скачать в PDF для печати.</p>
 </section>
 
-<main class="pg-main">
-  <div class="wrap">
+<main class="pk-main">
+  <div class="pk-wrap">
+    <section class="pk-preview" id="previewTop" aria-label="Предпросмотр">
+      <div id="ptabs" class="pk-ptabs" hidden><button type="button" data-v="letter" class="on">Письмо</button><button type="button" data-v="cert">Свидетельство</button></div>
+      <div id="letterBox"><canvas id="letter" class="pk-canvas" width="700" height="990">Предпросмотр письма</canvas></div>
+      <div id="certBox" hidden><canvas id="certCanvas" class="pk-canvas pk-canvas-cert" width="700" height="495">Предпросмотр свидетельства</canvas></div>
+      <p class="pk-cap" id="capLetter">Превью. Бесплатная версия скачивается с лёгким знаком «бесплатная версия».</p>
+      <p class="pk-cap" id="capCert" hidden>Свидетельство — скоро.</p>
+    </section>
 
-    <section class="blk offer">
-      <div>
-        <h2>Что вы получите</h2>
-        <ul class="feats">
-          <li>Письмо в PDF на старинной бумаге, от руки, с сургучной печатью Почты Деда Мороза.</li>
-          <li>Имя ребёнка, его успехи за год и мечта: всё, что вы расскажете в заявке.</li>
-          <li>Текст пишем под возраст: для малышей короче и проще, для школьников с загадкой.</li>
-          <li>Распечатайте дома на обычном принтере и положите под ёлку или в почтовый ящик.</li>
-        </ul>
-        <div class="price"><b>99 ₽</b><span>за одно письмо</span></div>
-        <p style="margin-top:18px"><a class="btn btn-red" id="hero-pay" href="#zakaz">Заказать письмо</a></p>
+    <section class="pk-panel" aria-label="Настройки письма">
+      <h2>Соберите письмо</h2>
+
+      <label class="pk-label" for="name">Имя ребёнка</label>
+      <input type="text" id="name" maxlength="20" placeholder="Например, Маша" autocomplete="off">
+      <p class="pk-hint">Пишите так, как зовёте дома: Маша, Илья, Любовь. Имя в письме не склоняется.</p>
+
+      <span class="pk-label">Мальчик или девочка</span>
+      <div class="pk-chips" role="radiogroup">
+        <label class="pk-chip"><input type="radio" name="gender" value="f" checked><span>Девочка</span></label>
+        <label class="pk-chip"><input type="radio" name="gender" value="m"><span>Мальчик</span></label>
       </div>
 
-      <figure style="margin:0">
-        <div class="letter" aria-label="Пример письма">
-          <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-            <filter id="paper-rough" x="-3%" y="-3%" width="106%" height="106%">
-              <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="7" result="n"/>
-              <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/>
-            </filter>
-          </svg>
-          <div class="paper" aria-hidden="true"></div>
-          <svg class="postmark" viewBox="0 0 120 120" aria-hidden="true">
-            <defs><path id="pm-c" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs>
-            <circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="2.4"/>
-            <circle cx="60" cy="60" r="33" fill="none" stroke="currentColor" stroke-width="1.4"/>
-            <text font-size="11.5" fill="currentColor"><textPath href="#pm-c" textLength="262" lengthAdjust="spacing">ПОЧТА ДЕДА МОРОЗА ✦ СЕВЕРНЫЙ ТЕРЕМ ✦</textPath></text>
-            <text x="60" y="56" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">31</text>
-            <text x="60" y="72" text-anchor="middle" font-size="10.5" letter-spacing="1.5" fill="currentColor">ДЕК · 2026</text>
-          </svg>
-          <p class="place">Северный терем, декабрь</p>
-          <p class="salut">Здравствуй, <span class="nm">Миша</span>!</p>
-          <p>Пишу тебе из своего терема, где сейчас очень шумно: снеговики репетируют хоровод, а олени спорят, кто повезёт сани.</p>
-          <p>Мне рассказали, что этим летом ты <span class="nm">научился кататься на велосипеде без маленьких колёсиков</span>. Я тоже когда-то падал, пока учился править санями, так что знаю: это было непросто. Молодец, что не сдался.</p>
-          <p>А ещё я слышал, что ты мечтаешь о <span class="nm">настоящем телескопе</span>. Звёзды я знаю хорошо, мы с ними старые друзья. Посмотрим, что можно сделать.</p>
-          <p>Слушайся маму и папу, береги щёки от мороза и не забудь оставить у ёлки мандарин для моих оленей.</p>
-          <div class="sign">
-            <span class="sign-pre">Твой</span>
-            <span class="sign-name">Дед Мороз</span>
-            <svg class="flourish" viewBox="0 0 260 60" aria-hidden="true"><path d="M6 30C60 44 150 44 214 24c22-7 30-16 22-18-10-2-16 16-4 24 8 6 20 4 26 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 45c60 8 130 6 180-5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".75"/></svg>
-          </div>
-          <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
-            <defs>
-              <radialGradient id="wax" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#d4525a"/><stop offset=".55" stop-color="#9c2730"/><stop offset="1" stop-color="#5e1219"/></radialGradient>
-              <path id="seal-c" d="M60 60m-30 0a30 30 0 1 1 60 0a30 30 0 1 1-60 0"/>
-            </defs>
-            <path d="M60 6c9 0 13 6 21 7 9 2 16 1 21 9 4 7 1 13 5 21 4 9 9 13 7 23-2 9-9 11-12 19-4 9-3 16-12 21-8 4-14 0-23 2-8 2-12 8-22 6-9-2-11-9-19-13-8-5-15-5-19-14-3-8 2-14 1-23-1-9-7-14-4-23 3-8 11-9 17-15 7-6 8-13 17-16 7-3 13 0 22-4z" fill="url(#wax)"/>
-            <circle cx="60" cy="60" r="38" fill="none" stroke="#5e1219" stroke-width="3" opacity=".55"/>
-            <circle cx="60" cy="60" r="37" fill="none" stroke="#e57b80" stroke-width="1" opacity=".45"/>
-            <text font-size="8.6" fill="#f3c2b8" opacity=".85"><textPath href="#seal-c" textLength="182" lengthAdjust="spacing">ПОЧТА ДЕДА МОРОЗА ✦</textPath></text>
-            <g stroke="#f3c2b8" stroke-width="2.2" stroke-linecap="round" opacity=".9" transform="translate(60 60)">
-              <path d="M0-16V16M-14-8 14 8M-14 8 14-8"/>
-              <path d="M-4-12 0-8 4-12M-4 12 0 8 4 12M-13-3-9-5-10-10M13 3 9 5 10 10M-13 3-9 5-10 10M13-3 9-5 10-10" stroke-width="1.6"/>
-            </g>
-          </svg>
-        </div>
-        <figcaption class="letter-cap">Пример. Выделенное мы пишем по вашей заявке.</figcaption>
-      </figure>
-    </section>
+      <span class="pk-label">Возраст</span>
+      <div class="pk-chips" role="radiogroup">
+        <label class="pk-chip"><input type="radio" name="age" value="3-5"><span>3–5 лет</span></label>
+        <label class="pk-chip"><input type="radio" name="age" value="6-8" checked><span>6–8 лет</span></label>
+        <label class="pk-chip"><input type="radio" name="age" value="9-12"><span>9–12 лет</span></label>
+      </div>
 
-    <section class="blk">
-      <h2>Как это работает</h2>
-      <ol class="steps">
-        <li>Вы заполняете короткую заявку: имя, возраст, успехи и мечта ребёнка.</li>
-        <li>Оплачиваете 99 ₽.</li>
-        <li>Мы пишем письмо и присылаем PDF на почту.</li>
-        <li>Вы печатаете его, и в нужный момент письмо «приходит».</li>
-      </ol>
-      <p>Хотите, чтобы ребёнок сначала сам написал Деду Морозу? У нас есть <a href="pismo-dedu-morozu.html">бесплатный бланк письма A4 для печати</a>.</p>
-    </section>
+      <span class="pk-label">За что похвалить <span id="pcount" class="pk-muted">(до 5)</span></span>
+      <div class="pk-chips" id="praises"></div>
 
-    <section class="blk" id="zakaz">
-      <h2>Заявка на письмо</h2>
-      <div class="card">
-        <!-- ФОРМА-ЗАГОТОВКА. Сейчас данные НИКУДА не отправляются: при нажатии показывается заглушка.
-             Перед запуском: подключить отправку (бот/сервер в РФ), оплату, уведомление РКН об обработке ПДн,
-             вписать реквизиты в politika.html и soglasie.html. -->
-        <div class="pay-box" id="pay-box" hidden>
-          <p class="pay-note">Оплата картой или по СБП. После оплаты письмо приходит на почту в течение дня.</p>
-          <p><a class="btn btn-red" id="pay-link" href="#" rel="noopener">Заказать за 99 ₽</a></p>
+      <label class="pk-label" for="wish">О чём мечтает</label>
+      <select id="wish"></select>
+
+      <span class="pk-label">Стиль бланка</span>
+      <div class="pk-styles" id="styles" role="radiogroup"></div>
+
+      <span class="pk-label">Дополнительно</span>
+      <label class="pk-check"><input type="checkbox" id="ps" checked><span>Приписка от Снегурочки</span></label>
+      <label class="pk-check" id="riddleRow"><input type="checkbox" id="riddle"><span>Загадка (для 9–12 лет)</span></label>
+      <label class="pk-check"><input type="checkbox" id="cert"><span>Свидетельство «Самый хороший ребёнок» с именем <em class="pk-soon-tag">скоро</em></span></label>
+
+      <div class="pk-actions">
+        <div class="pk-free">
+          <p class="pk-free-t"><b>Бесплатная версия</b><span>Любой из 6 стилей · PDF A4 · со знаком «бесплатная версия»</span></p>
+          <button type="button" id="dl" class="pk-btn pk-btn-free">Скачать бесплатно</button>
         </div>
-        <form class="form" id="order" novalidate>
-          <div class="fld"><label for="f-name">Имя ребёнка</label><input id="f-name" name="child_name" autocomplete="off" required maxlength="40" placeholder="Например, Миша"></div>
-          <div class="fld"><label for="f-age">Возраст</label><input id="f-age" name="child_age" inputmode="numeric" maxlength="2" placeholder="6"></div>
-          <div class="fld"><label for="f-wins">Чему научился, чем порадовал в этом году</label><textarea id="f-wins" name="wins" maxlength="500" placeholder="Научился читать, пошёл в бассейн, помогал с младшей сестрой"></textarea></div>
-          <div class="fld"><label for="f-dream">О чём мечтает</label><input id="f-dream" name="dream" maxlength="120" placeholder="Телескоп, собака, поехать к морю"></div>
-          <div class="fld"><label for="f-mail">Почта, на которую прислать PDF</label><input id="f-mail" name="email" type="email" autocomplete="email" maxlength="80" placeholder="name@example.ru"><small>Только для отправки письма. Рассылок не будет.</small></div>
-          <label class="agree"><input type="checkbox" id="f-agree" name="consent" required>
-            <span>Я даю <a href="soglasie.html" target="_blank">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="politika.html" target="_blank">политикой обработки персональных данных</a>.</span></label>
-          <p><button class="btn btn-red" type="submit" id="f-send" disabled>Заказать за 99 ₽</button></p>
-        </form>
-        <div class="stub" id="stub" role="status" hidden>
-          <h3>Скоро откроем приём заказов</h3>
-          <p>Мы уже готовим бланки и печать. Пока оставьте заявку в сообщениях нашего сообщества ВКонтакте, и мы напишем вам первыми, как только всё заработает. Данные из формы никуда не отправлены.</p>
-          <a class="btn btn-red" href="https://vk.me/club242860616" target="_blank" rel="noopener">Оставить заявку во ВКонтакте</a>
+        <div class="pk-paid" id="paidBlock">
+          <p class="pk-paid-t"><b>Версия для печати без знака</b><span>Чистый бланк в высоком качестве и свидетельство «Самый хороший ребёнок»</span></p>
+          <button type="button" class="pk-btn pk-btn-soon" disabled aria-disabled="true">Скоро</button>
         </div>
       </div>
+      <p class="pk-status" id="status" aria-live="polite"></p>
+      <p class="pk-note">Имя и выбор остаются в вашем браузере и никуда не отправляются.</p>
     </section>
-
   </div>
 </main>
 
@@ -138,33 +94,15 @@
   <p><a href="politika.html">Политика обработки персональных данных</a> · <a href="soglasie.html">Согласие на обработку</a></p>
 </footer>
 
-<script>
-(function () {
-  // Ссылка на платёжную страницу Prodamus. Пример:
-  // var PAY = 'https://pay.prodamus.ru/abc123';
-  var PAY = 'https://uchetbezbuh.payform.ru/p/p6zw1u7a1a5357/';
-  var f = document.getElementById('order'), cb = document.getElementById('f-agree'), btn = document.getElementById('f-send'), stub = document.getElementById('stub');
-  var box = document.getElementById('pay-box'), link = document.getElementById('pay-link');
-  if (PAY) {
-    f.style.display = 'none';
-    box.hidden = false;
-    link.href = PAY;
-    var hp = document.getElementById('hero-pay');
-    if (hp) hp.href = PAY;
-    return;
-  }
-  cb.addEventListener('change', function () { btn.disabled = !cb.checked; });
-  f.addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (!cb.checked) return;
-    stub.hidden = false;
-    stub.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  });
-})();
-</script>
+
 <script src="js/night-pages.js?v=20261208" defer></script>
 <script src="js/depth.js?v=20261111" defer></script>
 <link rel="stylesheet" href="css/site-nav.css?v=20261208">
 <script src="js/site-nav.js?v=20261208" defer></script>
+<script src="vendor/pdf-lib.min.js" defer></script>
+<script src="vendor/fontkit.umd.min.js" defer></script>
+<script src="js/letter-data.js" defer></script>
+<script src="js/konstruktor-core.js" defer></script>
+<script src="js/pismo-konstruktor.js" defer></script>
 </body>
 </html>
