@@ -1,0 +1,28 @@
+/* Оферта и контакты (09.12.2026). Ночное «стекло» в стиле страницы письма: глубокий синий, лёд, золото. Без бежево-коричневого, без Yeseva One. */
+.ld-main{padding:96px 0 48px}
+.ld-wrap{max-width:860px;width:calc(100% - 24px);margin:0 auto;padding:28px 20px 34px;border-radius:24px;color:#eaf1ff;
+  background:linear-gradient(160deg,rgba(20,38,74,.82),rgba(9,19,40,.86));border:1px solid rgba(160,200,255,.28);
+  box-shadow:0 0 0 1px rgba(6,12,28,.5),0 0 40px rgba(110,170,255,.14),0 26px 60px -26px rgba(0,0,0,.8)}
+.ld-wrap h1{font:700 clamp(32px,6vw,48px)/1.08 'Cormorant',Georgia,serif;color:#fff4d2;margin:0 0 6px}
+.ld-wrap h2{font:700 25px/1.15 'Cormorant',Georgia,serif;color:#ffe6a8;margin:28px 0 8px}
+.ld-wrap h3{font:600 19px/1.2 'Cormorant',Georgia,serif;color:#fff;margin:18px 0 6px}
+.ld-wrap p,.ld-wrap li{font-size:16px;line-height:1.6;color:#e3ebfb}
+.ld-wrap p+p,.ld-wrap ul+p{margin-top:10px}
+.ld-wrap ul,.ld-wrap ol{padding-left:22px;margin-top:8px}
+.ld-wrap li+li{margin-top:6px}
+.ld-wrap a{color:#9fd0ff;text-decoration:underline;text-underline-offset:3px}
+.ld-sub{color:#a9bce0!important;font-size:14px!important}
+.ld-req{margin-top:14px;padding:16px 16px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(160,200,255,.35)}
+.ld-req dl{display:grid;grid-template-columns:minmax(110px,150px) 1fr;gap:8px 14px;margin:0}
+.ld-req dt{color:#a9bce0;font-size:14px}
+.ld-req dd{margin:0;color:#fff;font-size:16px;overflow-wrap:anywhere}
+.ld-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+.ld-table th,.ld-table td{text-align:left;padding:10px 10px;border-bottom:1px solid rgba(160,200,255,.22);vertical-align:top;color:#e3ebfb}
+.ld-table th{color:#ffe6a8;font-weight:600;font-size:14px}
+.ld-table td.p{white-space:nowrap;font-weight:700;color:#fff}
+.ld-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.ld-card{display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(160,200,255,.35);text-decoration:none!important;color:#fff!important}
+.ld-card small{color:#a9bce0;font-size:13px}
+.ld-card b{font-size:19px;font-weight:600;overflow-wrap:anywhere}
+.ld-tablewrap{overflow-x:auto}
+@media (max-width:480px){.ld-req dl{grid-template-columns:1fr;gap:2px}.ld-req dd{margin-bottom:8px}.ld-wrap{padding:22px 16px 28px}}
