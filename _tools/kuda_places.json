@@ -6518,9 +6518,9 @@
   "budget": -1,
   "notes": "Адрес из официального каталога (2025 для Москвы, актуальный городской портал для Петербурга); цена и часы отдельно не проверены.",
   "source_only": true,
-  "photo": "img/places/guide-1.webp",
-  "photo_credit": "Парк «Зарядье», где находится Подземный музей · mos.ru · CC BY 4.0",
-  "photo_credit_link": "https://commons.wikimedia.org/wiki/File:Zaryadye25.jpg"
+  "photo": "img/places/msk150-underground.webp",
+  "photo_credit": "Вход в Подземный музей «Зарядье» · фото предоставлено Департаментом культуры Москвы / mos.ru · CC BY 4.0 (размер уменьшен)",
+  "photo_credit_link": "https://www.mos.ru/upload/documents/files/7181/Tyristicheskii_sobitiinii_kalendar_2024_1_2.pdf#page=7"
  },
  {
   "city": "msk",
