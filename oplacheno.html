@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Оплата прошла — Ёлкино чудо</title>
+<meta name="theme-color" content="#0b1526">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600;700&family=Golos+Text:wght@400;500;600&family=Marck+Script&family=Bad+Script&display=swap">
+<link rel="stylesheet" href="css/page.css?v=20261110">
+<link rel="stylesheet" href="css/night-pages.css?v=20261110">
+<link rel="stylesheet" href="css/depth.css?v=20261111">
+<link rel="stylesheet" href="css/pismo-konstruktor.css?v=20261210">
+</head>
+<body>
+<header class="pg-top">
+  <a class="pg-brand" href="./"><span class="mono" aria-hidden="true"><i></i><i></i>Е</span><span>Ёлкино чудо</span></a>
+  <a class="pg-back" href="pismo-deda-moroza.html">← Конструктор письма</a>
+</header>
+<section class="pg-hero pk-hero">
+  <p class="kicker" aria-hidden="true">Почта чудес</p>
+  <h1 id="h">Проверяем оплату…</h1>
+</section>
+<main class="pk-main">
+  <div class="pk-wrap" style="grid-template-columns:minmax(0,640px);justify-content:center">
+    <section class="pk-panel">
+      <p id="msg">Обычно это занимает несколько секунд. Не закрывайте страницу.</p>
+      <div id="ready" hidden>
+        <p>Письмо для <b id="who"></b> готово. Нажмите кнопку: файл соберётся прямо в браузере и сохранится в «Загрузки» (около 5–10 МБ).</p>
+        <div class="pk-actions"><div class="pk-paid"><p class="pk-paid-t"><b id="what">Именное письмо</b><span>PDF A4 без знака, для печати</span></p><button id="dl" type="button" class="pk-btn pk-btn-buy">Скачать PDF</button></div></div>
+        <p class="pk-status" id="status" aria-live="polite"></p>
+        <p class="pk-note"><b>Сохраните эту страницу в закладки.</b> Скачать повторно можно в течение 3 суток после оплаты, до <span id="until"></span>, в этом же браузере. Почта не нужна.<br>Печать: A4, «по размеру страницы» или «100%», лучше на плотной бумаге. Свидетельство печатается альбомным листом.</p>
+      </div>
+      <p class="pk-status" id="err" hidden></p>
+      <button type="button" id="retry" class="pk-btn pk-btn-ghost" hidden style="margin-top:10px">Проверить ещё раз</button>
+      <p class="pk-note">Что-то пошло не так? Напишите нам через <a href="kontakty.html">контакты</a> и укажите номер заказа <b id="invno">—</b>, дату и сумму оплаты. Условия возврата — в <a href="oferta.html">оферте</a>.</p>
+    </section>
+  </div>
+  <p style="text-align:center;margin:22px 0"><a href="pismo-deda-moroza.html" style="color:#9fd0ff">Собрать ещё одно письмо</a></p>
+</main>
+<footer class="pg-foot">
+  <p>© 2026 Ёлкино чудо · <a href="about.html">О проекте</a> · <a href="./">На главную</a></p>
+  <p><a href="politika.html">Политика обработки персональных данных</a> · <a href="soglasie.html">Согласие на обработку</a></p>
+  <p><a href="oferta.html">Публичная оферта</a> · <a href="kontakty.html">Контакты и реквизиты</a></p>
+</footer>
+<script src="js/night-pages.js?v=20261208" defer></script>
+<script src="js/depth.js?v=20261111" defer></script>
+<link rel="stylesheet" href="css/site-nav.css?v=20261208">
+<script src="js/site-nav.js?v=20261208" defer></script>
+<script src="js/konstruktor-config.js" defer></script>
+<script src="vendor/pdf-lib.min.js" defer></script>
+<script src="vendor/fontkit.umd.min.js" defer></script>
+<script src="js/letter-data.js" defer></script>
+<script src="js/konstruktor-core.js" defer></script>
+<script src="js/oplacheno.js?v=20261210" defer></script>
+</body>
+</html>

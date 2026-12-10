@@ -38,7 +38,7 @@ select option{color:#0b1526}
 .pk-actions{display:grid;gap:12px;margin-top:24px}
 .pk-free,.pk-paid{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 14px;border-radius:16px}
 .pk-free{background:linear-gradient(135deg,rgba(36,96,190,.45),rgba(16,44,96,.55));border:1px solid rgba(150,200,255,.45)}
-.pk-paid{background:rgba(255,255,255,.04);border:1px dashed rgba(255,214,120,.5)}
+.pk-paid{background:linear-gradient(135deg,rgba(255,214,120,.14),rgba(120,90,220,.18));border:1px solid rgba(255,214,120,.55)}
 .pk-free-t b,.pk-paid-t b{display:block;font:700 19px/1.15 'Cormorant',Georgia,serif;color:#fff4d2}
 .pk-free-t span,.pk-paid-t span{display:block;font-size:13px;color:#b9caea;margin-top:3px;line-height:1.35}
 .pk-btn{flex:none;cursor:pointer;border:0;border-radius:12px;padding:13px 18px;font:700 16px 'Golos Text',Arial,sans-serif}
@@ -66,3 +66,19 @@ select option{color:#0b1526}
   .pk-preview{padding:22px}
 }
 .pk-note a{color:#9fd0ff}
+
+.pk-plus{font-style:normal;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;margin-left:6px;background:rgba(255,214,120,.16);color:#ffe6a8;border:1px solid rgba(255,214,120,.45);white-space:nowrap}
+.pk-btn-buy{background:linear-gradient(180deg,#ffe08a,#f0b43c);color:#2a1d00;box-shadow:0 8px 22px rgba(255,200,80,.35)}
+.pk-btn-buy:hover{filter:brightness(1.06)}
+.pk-btn-buy:disabled{opacity:.6;cursor:wait}
+.pk-btn-ghost{background:rgba(255,255,255,.08);color:#dbe6fb;border:1px solid rgba(160,200,255,.4)}
+.pk-dialog{border:1px solid rgba(160,200,255,.45);border-radius:18px;padding:0;max-width:min(440px,calc(100vw - 28px));background:linear-gradient(160deg,#14264a,#0b1526);color:#e8f0ff;box-shadow:0 24px 70px rgba(0,0,0,.65)}
+.pk-dialog::backdrop{background:rgba(4,8,20,.72)}
+.pk-dlg-in{padding:20px 20px 18px;margin:0}
+.pk-dlg-in h3{font:700 24px/1.1 'Cormorant',Georgia,serif;color:#fff4d2;margin:0 0 10px}
+.pk-clist{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px;font-size:15px}
+.pk-clist li{padding:9px 12px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(160,200,255,.22)}
+.pk-dlg-note{font-size:13px;line-height:1.45;color:#b9caea;margin:0 0 14px}
+.pk-dlg-note a{color:#9fd0ff}
+.pk-dlg-btns{display:flex;gap:10px;justify-content:flex-end}
+@media (max-width:560px){.pk-dlg-btns{flex-direction:column-reverse}.pk-dlg-btns .pk-btn{width:100%}}

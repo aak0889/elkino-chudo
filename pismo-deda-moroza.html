@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Письмо от Деда Мороза с именем ребёнка — Ёлкино чудо</title>
-<meta name="description" content="Соберите именное письмо от Деда Мороза прямо на сайте: имя, возраст, за что похвалить и стиль бланка. Бесплатная версия в PDF A4 для печати.">
+<meta name="description" content="Соберите именное письмо от Деда Мороза прямо на сайте: имя, возраст, за что похвалить и стиль бланка. Бесплатная версия в PDF A4 для печати, версия без знака — за 199 ₽.">
 <meta name="theme-color" content="#0b1526">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/page.css?v=20261110">
 <link rel="stylesheet" href="css/night-pages.css?v=20261110">
 <link rel="stylesheet" href="css/depth.css?v=20261111">
-<link rel="stylesheet" href="css/pismo-konstruktor.css?v=20261209">
+<link rel="stylesheet" href="css/pismo-konstruktor.css?v=20261210">
 </head>
 <body>
 
@@ -36,7 +36,7 @@
       <div id="letterBox"><canvas id="letter" class="pk-canvas" width="700" height="990">Предпросмотр письма</canvas></div>
       <div id="certBox" hidden><canvas id="certCanvas" class="pk-canvas pk-canvas-cert" width="700" height="495">Предпросмотр свидетельства</canvas></div>
       <p class="pk-cap" id="capLetter">Превью. Бесплатная версия скачивается с лёгким знаком «бесплатная версия».</p>
-      <p class="pk-cap" id="capCert" hidden>Свидетельство — скоро.</p>
+      <p class="pk-cap" id="capCert" hidden>Превью свидетельства. В платной версии — без знака, в высоком качестве.</p>
     </section>
 
     <section class="pk-panel" aria-label="Настройки письма">
@@ -71,7 +71,7 @@
       <span class="pk-label">Дополнительно</span>
       <label class="pk-check"><input type="checkbox" id="ps" checked><span>Приписка от Снегурочки</span></label>
       <label class="pk-check" id="riddleRow"><input type="checkbox" id="riddle"><span>Загадка (для 9–12 лет)</span></label>
-      <label class="pk-check"><input type="checkbox" id="cert"><span>Свидетельство «Самый хороший ребёнок» с именем <em class="pk-soon-tag">скоро</em></span></label>
+      <label class="pk-check"><input type="checkbox" id="cert"><span>Свидетельство «Самый хороший ребёнок» с именем <em class="pk-plus" id="certPlus">+50&nbsp;₽ в платной версии</em></span></label>
 
       <div class="pk-actions">
         <div class="pk-free">
@@ -79,15 +79,25 @@
           <button type="button" id="dl" class="pk-btn pk-btn-free">Скачать бесплатно</button>
         </div>
         <div class="pk-paid" id="paidBlock">
-          <p class="pk-paid-t"><b>Версия для печати без знака</b><span>Именное письмо — 199&nbsp;₽ · письмо и свидетельство «Самый хороший ребёнок» — 249&nbsp;₽</span></p>
-          <button type="button" class="pk-btn pk-btn-soon" disabled aria-disabled="true">Скоро</button>
+          <p class="pk-paid-t"><b>Версия для печати без знака</b><span id="paidDesc">Высокое качество, без знака «бесплатная версия». Оплата картой или СБП, файл сразу после оплаты.</span></p>
+          <button type="button" id="buy" class="pk-btn pk-btn-buy">Купить за 199&nbsp;₽</button>
         </div>
       </div>
-      <p class="pk-status" id="status" aria-live="polite"></p>
+<p class="pk-status" id="status" aria-live="polite"></p>
       <p class="pk-note">Имя и выбор остаются в вашем браузере и никуда не отправляются. Условия оплаты и возврата — в <a href="oferta.html">публичной оферте</a>, вопросы — <a href="kontakty.html">контакты</a>.</p>
     </section>
   </div>
 </main>
+
+<dialog id="confirm" class="pk-dialog" aria-labelledby="cTitle">
+  <form method="dialog" class="pk-dlg-in">
+    <h3 id="cTitle">Проверьте заказ</h3>
+    <ul id="clist" class="pk-clist"></ul>
+    <p class="pk-dlg-note">Оплата на защищённой странице Robokassa: картой или через СБП. После оплаты вы вернётесь на сайт, и кнопка «Скачать PDF» появится сразу. Почту и телефон мы не собираем: чек придёт на тот адрес, который вы укажете на странице оплаты. Нажимая «Перейти к оплате», вы принимаете <a href="oferta.html" target="_blank" rel="noopener">публичную оферту</a>.</p>
+    <div class="pk-dlg-btns"><button type="button" id="cancel" class="pk-btn pk-btn-ghost">Назад</button><button type="button" id="go" class="pk-btn pk-btn-buy">Перейти к оплате</button></div>
+  </form>
+</dialog>
+
 
 <footer class="pg-foot">
   <p>© 2026 Ёлкино чудо · <a href="about.html">О проекте</a></p>
@@ -100,10 +110,11 @@
 <script src="js/depth.js?v=20261111" defer></script>
 <link rel="stylesheet" href="css/site-nav.css?v=20261208">
 <script src="js/site-nav.js?v=20261208" defer></script>
+<script src="js/konstruktor-config.js" defer></script>
 <script src="vendor/pdf-lib.min.js" defer></script>
 <script src="vendor/fontkit.umd.min.js" defer></script>
 <script src="js/letter-data.js" defer></script>
 <script src="js/konstruktor-core.js" defer></script>
-<script src="js/pismo-konstruktor.js" defer></script>
+<script src="js/pismo-konstruktor.js?v=20261210" defer></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-/* Конструктор письма — бесплатный режим (09.12.2026). Оплаты нет: платная версия показана кнопкой «Скоро». */
+/* Конструктор письма: бесплатное скачивание (со знаком) + платная версия без знака через Robokassa (10.12.2026). */
 (function () {
 'use strict';
 window.EK_PREVIEW_DIR = 'free';           // превью и бесплатный PDF — из бланков с вшитым знаком «бесплатная версия»
@@ -41,6 +41,9 @@ async function update() {
   limitPraises();
   $('#riddleRow').style.display = val('age') === '9-12' ? '' : 'none';
   const c = cfg(); try { localStorage.setItem(STORE, JSON.stringify(c)); } catch (e) {}
+  const total = K.PRICES.letter + (c.cert ? K.PRICES.cert : 0);
+  $('#buy').innerHTML = `Купить за ${total}&nbsp;₽`;
+  $('#paidDesc').textContent = c.cert ? 'Письмо и свидетельство без знака, в высоком качестве. Оплата картой или СБП, файлы сразу после оплаты.' : 'Высокое качество, без знака «бесплатная версия». Оплата картой или СБП, файл сразу после оплаты.';
   $('#ptabs').hidden = !c.cert; if (!c.cert) view = 'letter';
   $('#certBox').hidden = view !== 'cert'; $('#letterBox').hidden = view === 'cert';
   $('#capCert').hidden = view !== 'cert'; $('#capLetter').hidden = view === 'cert';
@@ -70,6 +73,41 @@ $('#dl').addEventListener('click', async () => {
   } catch (e) { $('#status').innerHTML = `<span class="err">Не получилось: ${e.message}</span>`; }
   finally { b.disabled = false; }
 });
+
+// ---- платная версия: заказ подписывает сервер (Robokassa), цены и выдача чистых бланков — только там ----
+const API = (window.EK_API || '').replace(/\/$/, '');
+$('#buy').addEventListener('click', () => {
+  const c = cfg();
+  if (!K.normalizeName(c.name)) { $('#status').innerHTML = '<span class="err">Впишите имя ребёнка.</span>'; $('#name').focus(); return; }
+  $('#status').textContent = '';
+  const nm = K.normalizeName(c.name).replace(/[<>&"]/g, '');
+  $('#clist').innerHTML = `<li>Именное письмо для «${nm}», стиль «${K.STYLES[c.style].title}» — ${K.PRICES.letter}&nbsp;₽</li>` +
+    (c.cert ? `<li>Свидетельство «Самый хороший ребёнок» — ${K.PRICES.cert}&nbsp;₽</li>` : '') +
+    `<li><b>Итого: ${K.PRICES.letter + (c.cert ? K.PRICES.cert : 0)}&nbsp;₽</b></li>`;
+  $('#confirm').showModal();
+});
+$('#cancel').addEventListener('click', () => $('#confirm').close());
+$('#go').addEventListener('click', async () => {
+  const c = cfg(); const btn = $('#go'); btn.disabled = true; btn.textContent = 'Готовим оплату…';
+  try {
+    const r = await fetch(API + '/api/order', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({items: c.cert ? ['letter', 'cert'] : ['letter']})});
+    if (!r.ok) throw new Error('сервер оплаты ответил ' + r.status);
+    const o = await r.json();
+    // выбор остаётся только в браузере: он нужен странице «Оплата прошла», чтобы собрать PDF
+    localStorage.setItem('elkino_order_' + o.inv, JSON.stringify({cfg: c, ts: Date.now()}));
+    localStorage.setItem('elkino_last_inv', String(o.inv));
+    const f = document.createElement('form'); f.method = 'POST'; f.action = o.action; f.acceptCharset = 'utf-8';
+    for (const [k, v] of Object.entries(o.fields)) { const i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = v; f.appendChild(i); }
+    document.body.appendChild(f); f.submit();
+  } catch (e) {
+    $('#confirm').close(); $('#status').innerHTML = '<span class="err">Не получилось начать оплату (' + e.message + '). Проверьте интернет и попробуйте ещё раз. Бесплатная версия работает без оплаты.</span>';
+    btn.disabled = false; btn.textContent = 'Перейти к оплате';
+  }
+});
+window.addEventListener('pageshow', () => { const b = $('#go'); if (b) { b.disabled = false; b.textContent = 'Перейти к оплате'; } });
+{ const pay = new URLSearchParams(location.search).get('pay');
+  if (pay === 'cancel') $('#status').innerHTML = '<span class="err">Оплата не завершена, деньги не списаны. Письмо сохранено в этом браузере, можно попробовать снова.</span>';
+  if (pay === 'error') $('#status').innerHTML = '<span class="err">Не удалось подтвердить оплату. Если деньги списались, напишите нам: <a href="kontakty.html">контакты</a>.</span>'; }
 
 renderPraises(); restore(); renderPraises(); update();
 })();
