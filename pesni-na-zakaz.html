@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Песня на заказ: личная песня к любому поводу — Ёлкино чудо</title>
-<meta name="description" content="Песня на заказ: автор Анастасия поёт сама, живым голосом. Текст по вашей истории. День рождения, свадьба, юбилей, 14 февраля, 8 Марта, для мамы или ребёнка. Готовая песня в mp3, видео-открытка по желанию.">
+<meta name="description" content="Песня на заказ: подбираем вокал под ваш запрос — мужской или женский голос, дуэт, взрослый или детский хор. Текст по вашей истории. День рождения, свадьба, юбилей, 14 февраля, 8 Марта, для мамы или ребёнка. Готовая песня в mp3, видео-открытка по желанию.">
 <link rel="canonical" href="https://xn----htbkheohc7b0b5g.xn--p1ai/pesni-na-zakaz.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Ёлкино чудо">
 <meta property="og:title" content="Песня на заказ: личная песня к любому поводу">
-<meta property="og:description" content="Живой голос автора, текст по вашей истории. День рождения, свадьба, юбилей, праздники. mp3 и видео-открытка.">
+<meta property="og:description" content="Вокал под ваш запрос: мужской или женский голос, дуэт, взрослый или детский хор. Текст по вашей истории. День рождения, свадьба, юбилей, праздники. mp3 и видео-открытка.">
 <meta property="og:url" content="https://xn----htbkheohc7b0b5g.xn--p1ai/pesni-na-zakaz.html">
 <meta property="og:image" content="https://xn----htbkheohc7b0b5g.xn--p1ai/img/og.jpg">
 <meta name="theme-color" content="#0b1526">
@@ -27,15 +27,9 @@
 .pz-occ{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px;padding:0;list-style:none}
 .pz-occ li{padding:8px 14px;border-radius:99px;border:1px solid rgba(255,214,120,.5);font-size:14px}
 .pz-price{display:inline-block;margin:6px 0 14px;padding:10px 18px;border-radius:14px;border:2px dashed #ffd678;color:#fff4d2;font:700 26px/1 'Cormorant',Georgia,serif}
-.pz-vid{display:grid;gap:18px;margin-top:16px}
-.pz-vid figure{margin:0}
-.pz-vid .fr{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#000}
-.pz-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.pz-vid figcaption{margin-top:6px;font-size:.95rem}
 .pz-faq details{border-bottom:1px solid rgba(255,255,255,.15);padding:12px 0}
 .pz-faq summary{cursor:pointer;font-weight:600}
 .pz-faq p{margin:8px 0 0}
-@media(min-width:760px){.pz-vid{grid-template-columns:1fr 1fr}}
 .pz-tariffs{display:grid;gap:14px;margin:10px 0 18px}
 .pz-card{position:relative;padding:18px 18px 8px;border-radius:18px;background:linear-gradient(160deg,#13284a,#0b1526);color:#eef2fa;border:1px solid rgba(255,214,120,.45)}
 .pz-card h3{margin:0;font:700 26px 'Cormorant',Georgia,serif;color:#fff4d2}
@@ -67,6 +61,37 @@
 .max-pop-num{font:700 30px 'Cormorant',Georgia,serif;color:#ffd678;letter-spacing:.02em;margin:12px 0!important}
 .max-pop-x{position:absolute;top:10px;right:12px;background:none;border:0;color:#ffd678;font-size:28px;cursor:pointer}
 .max-pop-ok{color:#9fe3b0}
+
+/* Карточки песен-примеров (ссылки в VK Видео) */
+.pz-songs{display:grid;gap:14px;margin-top:16px}
+.pz-song{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center;padding:12px;border-radius:20px;text-decoration:none;color:#eef2fa;background:radial-gradient(260px 140px at 100% 0,rgba(120,160,255,.22),transparent 70%),linear-gradient(160deg,#13284a,#0b1526);border:1px solid rgba(255,214,120,.45);box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .18s ease,box-shadow .18s ease}
+.pz-song:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.34)}
+.pz-song:focus-visible{outline:3px solid #ffd678;outline-offset:3px}
+.pz-song-cover{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#0b1526;box-shadow:0 0 0 1px rgba(255,214,120,.35)}
+.pz-song-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.pz-song-sq img{object-position:50% 0}
+.pz-song-play{position:absolute;right:6px;bottom:6px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#fff8de,#f3d68c);box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.pz-song-play svg{width:18px;height:18px;margin-left:2px}
+.pz-song-body{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pz-song-k{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#ffd678}
+.pz-song-t{font:700 23px/1.1 'Cormorant',Georgia,serif;color:#fff4d2}
+.pz-song-d{font-size:14px;line-height:1.4;color:#c9d4ea}
+.pz-song-btn{align-self:flex-start;margin-top:6px;padding:8px 16px;border-radius:99px;font-weight:600;font-size:14.5px;color:#1b2440;background:linear-gradient(180deg,#fff8de,#f8e2a4 40%,#e5bd6c);box-shadow:0 4px 12px rgba(0,0,0,.25)}
+@media(max-width:599px){
+  .pz-song{grid-template-columns:minmax(0,1fr);gap:12px;padding:12px}
+  .pz-song-cover{aspect-ratio:16/9}
+  .pz-song-play{width:40px;height:40px;right:10px;bottom:10px}
+  .pz-song-play svg{width:22px;height:22px}
+}
+@media(min-width:760px){.pz-songs{grid-template-columns:1fr 1fr}.pz-song{grid-template-columns:minmax(0,1fr);align-items:start}.pz-song-cover{aspect-ratio:16/9}}
+/* Кнопки связи на узких телефонах: значок сверху, подпись снизу — ничего не вылезает */
+@media(max-width:599px){
+  .ct-block{padding:20px 14px 16px}
+  .ct-b{flex-direction:column;justify-content:center;align-items:center;gap:7px;min-height:88px;padding:12px 6px;text-align:center;font-size:15px;line-height:1.15}
+  .ct-b>span:not(.ct-i){max-width:100%;overflow-wrap:anywhere}
+  .ct-i{width:36px;height:36px}
+  .ct-mail{flex-direction:row;gap:12px;min-height:58px}
+}
 </style>
 </head>
 <body>
@@ -79,7 +104,7 @@
 <section class="pg-hero">
   <p class="kicker" aria-hidden="true">Песни на заказ</p>
   <h1>Песня на заказ — личная песня к любому поводу</h1>
-  <p class="lead">Автор Анастасия поёт сама, живым голосом. Текст пишем по вашей истории, чтобы человек услышал в песне себя.</p>
+  <p class="lead">Подбираем вокал под ваш запрос: мужской или женский голос, дуэт, взрослый или детский хор — как захотите. Текст пишем по вашей истории, чтобы человек услышал в песне себя.</p>
 </section>
 
 <main class="pg-main">
@@ -128,7 +153,7 @@
     <div class="gm-grid">
       <div class="qz"><p class="qz-n">Шаг 1</p><p class="qz-q">Вы пишете нам любым удобным способом из блока «Связаться»: имя, повод, историю и настроение.</p></div>
       <div class="qz"><p class="qz-n">Шаг 2</p><p class="qz-q">Мы пишем текст по вашей истории и присылаем его вам на согласование.</p></div>
-      <div class="qz"><p class="qz-n">Шаг 3</p><p class="qz-q">Анастасия записывает песню своим голосом и присылает вам готовый mp3.</p></div>
+      <div class="qz"><p class="qz-n">Шаг 3</p><p class="qz-q">Подбираем вокал под ваш запрос и присылаем вам готовую песню в mp3.</p></div>
       <div class="qz"><p class="qz-n">Шаг 4</p><p class="qz-q">По желанию делаем видео-открытку с песней, фотографиями и поздравлением.</p></div>
     </div>
 
@@ -141,9 +166,25 @@
     </ul>
 
     <h2 class="rb-h" id="primery">Примеры наших песен<small>Так звучат песни «Ёлкино чудо».</small></h2>
-    <div class="pz-vid">
-      <figure><div class="fr"><iframe src="https://www.youtube-nocookie.com/embed/d69nFUFKkpA" title="Нас не сломить" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div><figcaption>«Нас не сломить»: новогодняя песня о семье и надежде</figcaption></figure>
-      <figure><div class="fr"><iframe src="https://www.youtube-nocookie.com/embed/C2OyST5_iIU" title="Пока горит окно" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div><figcaption>«Пока горит окно»: новогодний джаз на русском</figcaption></figure>
+    <div class="pz-songs">
+      <a class="pz-song" href="https://vkvideo.ru/video-242860616_456239060" target="_blank" rel="noopener">
+        <span class="pz-song-cover pz-song-sq"><img src="img/nas-ne-slomit.webp" width="1200" height="1200" loading="lazy" alt="Обложка песни «Нас не сломить»"><span class="pz-song-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5Z" fill="#1b2440"/></svg></span></span>
+        <span class="pz-song-body">
+          <span class="pz-song-k">Новогодняя песня</span>
+          <b class="pz-song-t">«Нас не сломить»</b>
+          <span class="pz-song-d">О семье, надежде и о том, как важно беречь друг друга.</span>
+          <span class="pz-song-btn">Слушать в VK Видео</span>
+        </span>
+      </a>
+      <a class="pz-song" href="https://vkvideo.ru/video-242860616_456239073" target="_blank" rel="noopener">
+        <span class="pz-song-cover"><img src="img/sovetskie-pesni.webp" width="960" height="540" loading="lazy" alt="Обложка сборника «Новогодние песни в советском стиле»"><span class="pz-song-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5Z" fill="#1b2440"/></svg></span></span>
+        <span class="pz-song-body">
+          <span class="pz-song-k">Сборник · 5 авторских песен</span>
+          <b class="pz-song-t">«Новогодние песни в советском стиле»</b>
+          <span class="pz-song-d">Тёплые новогодние мелодии в духе любимых советских фильмов.</span>
+          <span class="pz-song-btn">Слушать в VK Видео</span>
+        </span>
+      </a>
     </div>
 
     <h2 class="rb-h" id="faq">Вопросы и ответы</h2>
@@ -152,7 +193,7 @@
       <details><summary>Сколько времени занимает?</summary><p>Срок обсуждаем заранее, в переписке. Если праздник уже скоро, напишите дату сразу.</p></details>
       <details><summary>Можно ли внести правки?</summary><p>Да. Текст согласуем до записи. Если что-то не так, поправим.</p></details>
       <details><summary>Песня только про Новый год?</summary><p>Нет. Пишем к любому поводу: день рождения, свадьба, юбилей, 14 февраля, 8 Марта, для мамы, ребёнка или коллектива.</p></details>
-      <details><summary>Кто поёт?</summary><p>Автор проекта Анастасия, живым голосом.</p></details>
+      <details><summary>Кто поёт?</summary><p>Подбираем вокал под ваш запрос: мужской или женский голос, дуэт, взрослый или детский хор — как захотите.</p></details>
     </div>
 
     <div class="rb-cta">
