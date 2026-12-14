@@ -1,0 +1,11 @@
+/* Страница оплаты именной сказки (14.12.2026): ночное стекло, золото; без бежево-коричневого. */
+.sk-wrap{grid-template-columns:minmax(0,760px)!important;justify-content:center}
+.sk-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:2px 0 8px}
+.sk-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:1px solid rgba(255,214,120,.45);box-shadow:0 8px 22px rgba(0,0,0,.4);background:#0b1526}
+.sk-list{margin:6px 0 4px;padding-left:1.2em;display:grid;gap:6px;color:#e3ecfb}
+.sk-price{margin:14px 0 4px;color:#c9d4ea}
+.sk-price b{font:700 34px/1 'Cormorant',Georgia,serif;color:#ffd678;margin-right:6px}
+.sk-lead{margin:6px 0 0;color:#dbe6fb}
+.sk-back{margin:18px 0 0}.sk-back a{color:#9fd0ff}
+#sk-actions .pk-btn{white-space:nowrap}
+@media (max-width:560px){.sk-gallery{gap:8px}#sk-actions .pk-btn{white-space:normal}}

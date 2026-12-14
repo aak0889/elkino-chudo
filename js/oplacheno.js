@@ -2,6 +2,9 @@
    Данные письма (имя, выбор) берутся из браузера, где письмо собиралось; на сервер они не отправляются. */
 (function () {
 'use strict';
+// возврат с Robokassa после оплаты именной сказки: файла нет, отправляем на страницу «Спасибо»
+{ const s = new URLSearchParams(location.search), it = s.get('Shp_items') || '';
+  if (/^tale_/.test(it)) { location.replace('oplacheno-skazki.html?' + new URLSearchParams({inv: s.get('InvId') || '', p: it === 'tale_rest' ? 'rest' : 'pre'})); return; } }
 const K = window.Konstruktor; const $ = s => document.querySelector(s);
 const API = (window.EK_API || '').replace(/\/$/, '');
 const q = new URLSearchParams(location.search);

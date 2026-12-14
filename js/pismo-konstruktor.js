@@ -105,7 +105,8 @@ $('#go').addEventListener('click', async () => {
   }
 });
 window.addEventListener('pageshow', () => { const b = $('#go'); if (b) { b.disabled = false; b.textContent = 'Перейти к оплате'; } });
-{ const pay = new URLSearchParams(location.search).get('pay');
+{ const sp = new URLSearchParams(location.search), pay = sp.get('pay');
+  if (/^tale_/.test(sp.get('Shp_items') || '')) location.replace('oplata-skazki.html?pay=cancel');   // отмена оплаты именной сказки
   if (pay === 'cancel') $('#status').innerHTML = '<span class="err">Оплата не завершена, деньги не списаны. Письмо сохранено в этом браузере, можно попробовать снова.</span>';
   if (pay === 'error') $('#status').innerHTML = '<span class="err">Не удалось подтвердить оплату. Если деньги списались, напишите нам: <a href="kontakty.html">контакты</a>.</span>'; }
 
