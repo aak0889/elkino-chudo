@@ -18,16 +18,18 @@
 .sn-c5{background:linear-gradient(135deg,#2a5f9e,#12294d)}
 .sn-c6{background:linear-gradient(135deg,#b3592a,#6a2236)}
 .sn-c7{background:linear-gradient(135deg,#8a2350,#3d1330)}
+.sn-c8{background:linear-gradient(135deg,#1b4a72 0%,#2a1848 58%,#12162c 100%);grid-column:1/-1;min-height:124px}
+.sn-c8 b{font-size:25px}
 .sn-more{margin-top:18px}
 .sn-more h3{font:700 20px 'Cormorant',Georgia,serif;color:#ffd678;margin:0 0 10px}
 .sn-chips{display:flex;flex-wrap:wrap;gap:8px}
 .sn-chips a{padding:9px 14px;border:1px solid rgba(255,214,120,.5);border-radius:99px;font-size:14px;color:#fff;text-decoration:none;background:rgba(255,255,255,.04)}
 @media (min-width:900px){
   .sn-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-  .sn-wide{grid-column:span 3;min-height:150px}
+  .sn-wide,.sn-c8{grid-column:span 3;min-height:150px}
   .sn-t{min-height:170px;padding:18px}
   .sn-t b{font-size:24px}
-  .sn-wide b{font-size:30px}
+  .sn-wide b,.sn-c8 b{font-size:30px}
   .sn-tiles{padding:44px 24px 16px}
 }
 
