@@ -5,28 +5,48 @@
   var path = location.pathname.split('/').pop() || 'index.html';
   var isHome = path === 'index.html';
 
-  // дни до Нового года по Москве
-  function daysLeft() {
-    var now = new Date(Date.now() + 3 * 3600000);
-    var y = now.getUTCFullYear();
-    var ny = Date.UTC(y + (now.getUTCMonth() === 0 && now.getUTCDate() === 1 ? 0 : 1), 0, 1);
-    var today = Date.UTC(y, now.getUTCMonth(), now.getUTCDate());
-    return Math.round((ny - today) / 86400000);
+  // Полные дни до 1 января 00:00:00 МСК — тот же Math.floor, что nyLeft в js/main.js.
+  // Календарная разница дат прибавляла лишний день к хвосту текущих суток.
+  function daysLeft(now) {
+    now = now || new Date();
+    var msk = new Date(now.getTime() + 3 * 3600000);
+    if (msk.getUTCMonth() === 0 && msk.getUTCDate() === 1) return 0;
+    var target = Date.UTC(msk.getUTCFullYear() + 1, 0, 1) - 3 * 3600000;
+    var left = Math.floor((target - now.getTime()) / 1000);
+    if (left <= 0) return 0;
+    return Math.floor(left / 86400);
   }
   function plural(n, a, b, c) { var n10 = n % 10, n100 = n % 100; if (n10 === 1 && n100 !== 11) return a; if (n10 >= 2 && n10 <= 4 && (n100 < 10 || n100 >= 20)) return b; return c; }
-  var d = daysLeft(), dtxt = d + ' ' + plural(d, 'день', 'дня', 'дней') + ' до НГ';
+  function countText(now) {
+    var d = daysLeft(now);
+    return d + ' ' + plural(d, 'день', 'дня', 'дней') + ' до НГ';
+  }
 
-  // мини-отсчёт
+  // мини-отсчёт: то же число дней, что у главного таймера, и обновление после полуночи
+  var countEl = null;
   if (isHome) {
     var nav = document.querySelector('header.top .nav');
-    if (nav) { var c = document.createElement('span'); c.className = 'sn-count'; c.textContent = dtxt; nav.insertBefore(c, nav.firstChild); }
+    if (nav) {
+      countEl = document.createElement('span');
+      countEl.className = 'sn-count';
+      countEl.textContent = countText();
+      nav.insertBefore(countEl, nav.firstChild);
+    }
   } else {
     var top = document.querySelector('header.pg-top');
     if (top) {
       var back = top.querySelector('.pg-back');
-      var c2 = document.createElement('span'); c2.className = 'sn-count'; c2.textContent = dtxt;
-      if (back) { back.replaceWith(c2); } else { top.appendChild(c2); }
+      countEl = document.createElement('span');
+      countEl.className = 'sn-count';
+      countEl.textContent = countText();
+      if (back) { back.replaceWith(countEl); } else { top.appendChild(countEl); }
     }
+  }
+  if (countEl) {
+    setInterval(function () {
+      var text = countText();
+      if (countEl.textContent !== text) countEl.textContent = text;
+    }, 1000);
   }
 
   // меню для внутренних страниц

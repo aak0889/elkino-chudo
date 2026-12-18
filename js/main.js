@@ -14,11 +14,14 @@
   window.ElkStore = store;
 
   /* ---------- отсчёт ----------
-     Дни считаем по календарю Европы/Москвы, а не как floor(разница / сутки):
-     после полуночи такой пол срезал текущий день, и 1 декабря показывало 30.
-     1 декабря — 31, 2 декабря — 30, 31 декабря — 1, 1 января — праздник.
-     Часы, минуты и секунды — остаток до ближайшей московской полуночи,
-     когда число дней уменьшится на один. Пояс гостя на это не влияет. */
+     Цель — 1 января 00:00:00 по Москве (постоянный UTC+3).
+     Дни, часы, минуты и секунды — Math.floor от оставшихся секунд до этой
+     полуночи, а не разница календарных дат. Разница дат считала текущие
+     сутки целиком и сверху прибавляла хвост до полуночи: 18 декабря 2026
+     в 20:59 получалось 14 дней 03 часа вместо 13 дней 03 часов.
+     Ровно в полночь 1 января отсчёт на нуле и показывается праздник.
+     Пояс гостя на число не влияет. Плашка в шапке (js/site-nav.js)
+     берёт те же полные дни. */
   var elD = document.getElementById('c-days'), elU = document.getElementById('c-days-unit');
   var elH = document.getElementById('c-h'), elM = document.getElementById('c-m'), elS = document.getElementById('c-s');
   var elL = document.getElementById('count-label');
@@ -72,20 +75,29 @@
     elU.textContent = 'января';
     elH.textContent = elM.textContent = elS.textContent = '00';
   }
+  function nyLeft(now) {
+    var part = moscowParts(now);
+    if (part.m === 1 && part.d === 1) return null;
+    // 1 января 00:00:00 МСК = полночь UTC того же дня минус 3 часа.
+    var target = Date.UTC(part.y + 1, 0, 1) - 3 * 3600000;
+    var left = Math.floor((target - now.getTime()) / 1000);
+    if (left <= 0) return null;
+    return {
+      days: Math.floor(left / 86400),
+      h: Math.floor((left % 86400) / 3600),
+      m: Math.floor((left % 3600) / 60),
+      s: left % 60
+    };
+  }
   function tick() {
-    var part = moscowParts(new Date());
-    if (part.m === 1 && part.d === 1) { celebrate(); return; }
-    var days = Math.round((Date.UTC(part.y + 1, 0, 1) - Date.UTC(part.y, part.m - 1, part.d)) / 86400000);
-    if (days <= 0) { celebrate(); return; }
-    var left = 86400 - (part.h * 3600 + part.mi * 60 + part.s);
-    if (left === 86400) left = 0;
-    var h = Math.floor(left / 3600), m = Math.floor((left % 3600) / 60), s = left % 60;
-    elL.textContent = plural(days, 'до Нового года остался', 'до Нового года осталось', 'до Нового года осталось');
-    elD.textContent = String(days);
-    elU.textContent = plural(days, 'день', 'дня', 'дней');
-    elH.textContent = pad(h);
-    elM.textContent = pad(m);
-    elS.textContent = pad(s);
+    var left = nyLeft(new Date());
+    if (!left) { celebrate(); return; }
+    elL.textContent = plural(left.days, 'до Нового года остался', 'до Нового года осталось', 'до Нового года осталось');
+    elD.textContent = String(left.days);
+    elU.textContent = plural(left.days, 'день', 'дня', 'дней');
+    elH.textContent = pad(left.h);
+    elM.textContent = pad(left.m);
+    elS.textContent = pad(left.s);
   }
   if (elD) { tick(); setInterval(tick, 1000); }
 
